@@ -1,5 +1,5 @@
 {
- "written": "2026-11-29 09:04",
+ "written": "2026-11-29 09:38",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-11-29 09:04",
+  "captured": "2026-11-29 09:37",
   "total": 123,
   "standby": 58,
   "working": 0,
@@ -127,23 +127,23 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.6,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 0.1,
+  "warningsAgeHours": 0.6,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-11-29 09:04",
-  "lastGoodAsof": "2026-11-29 09:04",
+  "lastRun": "2026-11-29 09:37",
+  "lastGoodAsof": "2026-11-29 09:37",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 7,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 0.1
+  "ncmWarningsReadingAgeHours": 0.6
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
