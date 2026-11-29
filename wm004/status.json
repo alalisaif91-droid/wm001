@@ -1,10 +1,10 @@
 {
- "written": "2026-11-29 07:23",
+ "written": "2026-11-29 09:04",
  "tz": "Asia/Dubai",
- "stage": "Routine readiness",
- "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
+ "stage": "Not determined",
+ "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-11-29 07:21",
+ "feedAsof": "2026-11-29 09:02",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -12,22 +12,20 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "none",
-  "text": "The NCM live reader read the warnings list and the ticker and found no warning in force.",
-  "asof": "2026-11-29 07:20",
+  "level": "unknown",
+  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-11-29 09:04: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2661, yellow, sea, wind, from 2026-11-29 08:40 to 2026-11-29 12:40, RAK not touched. Read by the NCM live reader.",
+  "asof": "2026-11-29 09:01",
   "levels": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
   "hazard": [
-   "rain",
-   "fog",
-   "dust",
+   "sea",
    "wind"
   ],
-  "by": "engine",
-  "auto": true
+  "by": "live reader",
+  "auto": false
  },
  "points": [
   {
@@ -88,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-11-29 07:23",
+  "captured": "2026-11-29 09:04",
   "total": 123,
   "standby": 58,
   "working": 0,
@@ -103,7 +101,7 @@
  "console": "https://alalisaif91-droid.github.io/wm001/wm004/console/",
  "hazards": {
   "rain": {
-   "level": "none",
+   "level": "unknown",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
    "ncm": "unknown",
@@ -115,11 +113,11 @@
    }
   },
   "fog": {
-   "level": "none",
+   "level": "unknown",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "none"
+   "ncm": "unknown"
   },
   "dust": {
    "level": "reported only",
@@ -127,25 +125,25 @@
    "stations": []
   }
  },
- "readingQuality": "full",
+ "readingQuality": "degraded",
  "ncmDetail": {
   "ageHours": 0.1,
-  "by": "engine",
+  "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 73.0,
+  "warningsAgeHours": 0.1,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-11-29 07:23",
-  "lastGoodAsof": "2026-11-29 07:23",
-  "readingQuality": "full",
+  "lastRun": "2026-11-29 09:04",
+  "lastGoodAsof": "2026-11-29 09:04",
+  "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 5,
+  "alertCount": 7,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 73.0
+  "ncmWarningsReadingAgeHours": 0.1
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
