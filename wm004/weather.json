@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30 08:03",
+ "asof": "2026-11-30 08:36",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -8,7 +8,7 @@
   "high": 25.0
  },
  "modelLevel": "none",
- "worstMax6": 0.0,
+ "worstMax6": 0.1,
  "pointsRead": 8,
  "pointsTotal": 8,
  "unreadPoints": [],
@@ -26,7 +26,7 @@
    "peakAt": "2026-11-30T08:00",
    "peakMm": 0.0,
    "probMax24": 3,
-   "gustMax24": 26,
+   "gustMax24": 25,
    "hourly": [
     [
      "2026-11-30T08:00",
@@ -634,7 +634,7 @@
    "peakAt": "2026-11-30T08:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 26,
+   "gustMax24": 25,
    "hourly": [
     [
      "2026-11-30T08:00",
@@ -938,7 +938,7 @@
    "peakAt": "2026-11-30T08:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 19,
+   "gustMax24": 18,
    "hourly": [
     [
      "2026-11-30T08:00",
@@ -1235,14 +1235,14 @@
    "lat": 25.6433,
    "lon": 56.0105,
    "next6": 0.0,
-   "next24": 0.0,
-   "next72": 0.0,
+   "next24": 0.1,
+   "next72": 0.1,
    "hoursInWindow": 72,
-   "max6": 0.0,
-   "peakAt": "2026-11-30T08:00",
-   "peakMm": 0.0,
+   "max6": 0.1,
+   "peakAt": "2026-11-30T19:00",
+   "peakMm": 0.1,
    "probMax24": 0,
-   "gustMax24": 14,
+   "gustMax24": 20,
    "hourly": [
     [
      "2026-11-30T08:00",
@@ -1290,7 +1290,7 @@
     ],
     [
      "2026-11-30T19:00",
-     0.0
+     0.1
     ],
     [
      "2026-11-30T20:00",
@@ -1546,7 +1546,7 @@
    "peakAt": "2026-11-30T08:00",
    "peakMm": 0.0,
    "probMax24": 3,
-   "gustMax24": 23,
+   "gustMax24": 19,
    "hourly": [
     [
      "2026-11-30T08:00",
@@ -1850,7 +1850,7 @@
    "peakAt": "2026-11-30T08:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 36,
+   "gustMax24": 34,
    "hourly": [
     [
      "2026-11-30T08:00",
@@ -2154,7 +2154,7 @@
    "peakAt": "2026-11-30T08:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 32,
+   "gustMax24": 34,
    "hourly": [
     [
      "2026-11-30T08:00",
@@ -2468,10 +2468,10 @@
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 30 Nov 08:01, list 8.28 h old.",
+  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 30 Nov 08:35, list 8.84 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-11-30 08:01",
+  "asof": "2026-11-30 08:35",
   "ageHours": 0.02,
   "hazard": [],
   "id": null,
@@ -2479,7 +2479,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-11-30 08:03",
+  "refreshed": "2026-11-30 08:36",
   "reader": {
    "state": "NO WARNING IN FORCE",
    "reason": "list_and_ticker_clear",
@@ -2488,16 +2488,16 @@
    "rak": "not touched",
    "named": false,
    "city": false,
-   "listAgeH": 8.28,
+   "listAgeH": 8.84,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-11-30T04:01:42Z",
+    "lastOk": "2026-11-30T04:35:27Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-11-30 08:01; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-11-30 08:35; it reads the list and the ticker every 30 minutes"
  }
 }
