@@ -2,7 +2,7 @@
  "level": "none",
  "text": "The NCM live reader read the warnings list and the ticker and found no warning in force.",
  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
- "asof": "2026-11-30 06:00",
+ "asof": "2026-11-30 13:00",
  "levels": {
   "rain": "none",
   "fog": "none",
@@ -15,9 +15,9 @@
   "wind"
  ],
  "areas": "all areas",
- "ageHours": 2.1,
- "id": "NCM-20261130-004",
+ "ageHours": 5.2,
+ "id": "NCM-20261130-006",
  "by": "engine",
  "auto": true,
- "writtenAt": "2026-11-30 09:00"
+ "writtenAt": "2026-11-30 18:12"
 }
