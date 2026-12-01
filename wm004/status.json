@@ -1,10 +1,10 @@
 {
- "written": "2026-12-01 03:00",
+ "written": "2026-12-01 04:00",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-11-30 18:12",
+ "feedAsof": "2026-12-01 04:00",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -60,10 +60,10 @@
   },
   {
    "name": "Khatt, Wadi Naqab front (5A)",
-   "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
-   "error": false
+   "next24": null,
+   "next72": null,
+   "max6": null,
+   "error": true
   },
   {
    "name": "Al Jazeera Al Hamra (6A)",
@@ -81,14 +81,14 @@
   },
   {
    "name": "Al Munai (9A)",
-   "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
-   "error": false
+   "next24": null,
+   "next72": null,
+   "max6": null,
+   "error": true
   }
  ],
  "pumps": {
-  "captured": "2026-12-01 02:47",
+  "captured": "2026-12-01 03:47",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -129,22 +129,22 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 1.0,
+  "ageHours": 2.0,
   "by": "engine",
   "kind": "warning",
-  "warningsAgeHours": 30.8,
+  "warningsAgeHours": 31.8,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-01 02:35",
-  "lastGoodAsof": "2026-12-01 02:35",
+  "lastRun": "2026-12-01 03:20",
+  "lastGoodAsof": "2026-12-01 03:20",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 0,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 30.4
+  "ncmWarningsReadingAgeHours": 31.1
  }
 }
