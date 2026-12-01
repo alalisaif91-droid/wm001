@@ -1,5 +1,5 @@
 {
- "written": "2026-12-01 06:00",
+ "written": "2026-12-01 07:00",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
@@ -88,7 +88,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-01 05:47",
+  "captured": "2026-12-01 06:47",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -129,22 +129,22 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 1.6,
   "by": "engine",
   "kind": "warning",
-  "warningsAgeHours": 33.8,
+  "warningsAgeHours": 34.8,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-01 05:35",
-  "lastGoodAsof": "2026-12-01 05:35",
+  "lastRun": "2026-12-01 06:20",
+  "lastGoodAsof": "2026-12-01 06:20",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 0,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 33.4
+  "ncmWarningsReadingAgeHours": 34.1
  }
 }
