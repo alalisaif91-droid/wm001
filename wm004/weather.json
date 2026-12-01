@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01 08:45",
+ "asof": "2026-12-01 09:52",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -7,8 +7,8 @@
   "watch": 10.0,
   "high": 25.0
  },
- "modelLevel": "none",
- "worstMax6": 9.5,
+ "modelLevel": "watch",
+ "worstMax6": 10.0,
  "pointsRead": 8,
  "pointsTotal": 8,
  "unreadPoints": [],
@@ -20,18 +20,14 @@
    "lon": 55.9705,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 3.5,
+   "next72": 3.9,
    "hoursInWindow": 72,
-   "max6": 3.5,
+   "max6": 3.9,
    "peakAt": "2026-12-04T06:00",
    "peakMm": 1.0,
    "probMax24": 0,
    "gustMax24": 27,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -315,6 +311,10 @@
     [
      "2026-12-04T07:00",
      0.7
+    ],
+    [
+     "2026-12-04T08:00",
+     0.4
     ]
    ]
   },
@@ -324,18 +324,14 @@
    "lon": 56.0218,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 9.5,
+   "next72": 10.1,
    "hoursInWindow": 72,
-   "max6": 9.5,
+   "max6": 10.0,
    "peakAt": "2026-12-04T04:00",
    "peakMm": 2.1,
    "probMax24": 0,
    "gustMax24": 21,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -619,6 +615,10 @@
     [
      "2026-12-04T07:00",
      1.6
+    ],
+    [
+     "2026-12-04T08:00",
+     0.6
     ]
    ]
   },
@@ -628,18 +628,14 @@
    "lon": 56.0397,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 3.5,
+   "next72": 3.9,
    "hoursInWindow": 72,
-   "max6": 3.5,
+   "max6": 3.9,
    "peakAt": "2026-12-04T06:00",
    "peakMm": 1.0,
    "probMax24": 0,
    "gustMax24": 27,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -923,6 +919,10 @@
     [
      "2026-12-04T07:00",
      0.7
+    ],
+    [
+     "2026-12-04T08:00",
+     0.4
     ]
    ]
   },
@@ -932,18 +932,14 @@
    "lon": 56.1176,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 3.1,
+   "next72": 3.9,
    "hoursInWindow": 72,
-   "max6": 3.0,
+   "max6": 3.8,
    "peakAt": "2026-12-04T04:00",
    "peakMm": 0.9,
    "probMax24": 0,
    "gustMax24": 22,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -1227,6 +1223,10 @@
     [
      "2026-12-04T07:00",
      0.7
+    ],
+    [
+     "2026-12-04T08:00",
+     0.8
     ]
    ]
   },
@@ -1236,18 +1236,14 @@
    "lon": 56.0105,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 1.1,
+   "next72": 1.4,
    "hoursInWindow": 72,
-   "max6": 1.1,
+   "max6": 1.4,
    "peakAt": "2026-12-04T06:00",
    "peakMm": 0.4,
    "probMax24": 0,
    "gustMax24": 14,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -1531,6 +1527,10 @@
     [
      "2026-12-04T07:00",
      0.4
+    ],
+    [
+     "2026-12-04T08:00",
+     0.3
     ]
    ]
   },
@@ -1540,18 +1540,14 @@
    "lon": 55.7945,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 0.2,
+   "next72": 0.3,
    "hoursInWindow": 72,
-   "max6": 0.2,
+   "max6": 0.3,
    "peakAt": "2026-12-04T07:00",
    "peakMm": 0.2,
    "probMax24": 0,
    "gustMax24": 25,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -1835,6 +1831,10 @@
     [
      "2026-12-04T07:00",
      0.2
+    ],
+    [
+     "2026-12-04T08:00",
+     0.1
     ]
    ]
   },
@@ -1847,15 +1847,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-01T08:00",
+   "peakAt": "2026-12-01T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
    "gustMax24": 27,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -2138,6 +2134,10 @@
     ],
     [
      "2026-12-04T07:00",
+     0.0
+    ],
+    [
+     "2026-12-04T08:00",
      0.0
     ]
    ]
@@ -2151,15 +2151,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-01T08:00",
+   "peakAt": "2026-12-01T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
    "gustMax24": 28,
    "hourly": [
-    [
-     "2026-12-01T08:00",
-     0.0
-    ],
     [
      "2026-12-01T09:00",
      0.0
@@ -2442,6 +2438,10 @@
     ],
     [
      "2026-12-04T07:00",
+     0.0
+    ],
+    [
+     "2026-12-04T08:00",
      0.0
     ]
    ]
@@ -2468,10 +2468,10 @@
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 01 Dec 08:43, list 32.98 h old.",
+  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 01 Dec 09:51, list 34.11 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-01 08:43",
+  "asof": "2026-12-01 09:51",
   "ageHours": 0.02,
   "hazard": [],
   "id": null,
@@ -2479,7 +2479,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-01 08:45",
+  "refreshed": "2026-12-01 09:52",
   "reader": {
    "state": "NO WARNING IN FORCE",
    "reason": "list_and_ticker_clear",
@@ -2488,16 +2488,16 @@
    "rak": "not touched",
    "named": false,
    "city": false,
-   "listAgeH": 32.98,
+   "listAgeH": 34.11,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-01T04:43:49Z",
+    "lastOk": "2026-12-01T05:51:24Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-01 08:43; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-01 09:51; it reads the list and the ticker every 30 minutes"
  }
 }
