@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03 20:51",
+ "asof": "2026-12-03 21:24",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -28,10 +28,6 @@
    "probMax24": 70,
    "gustMax24": 38,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -315,6 +311,10 @@
     [
      "2026-12-06T19:00",
      0.0
+    ],
+    [
+     "2026-12-06T20:00",
+     0.0
     ]
    ]
   },
@@ -332,10 +332,6 @@
    "probMax24": 80,
    "gustMax24": 37,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -619,6 +615,10 @@
     [
      "2026-12-06T19:00",
      0.0
+    ],
+    [
+     "2026-12-06T20:00",
+     0.0
     ]
    ]
   },
@@ -636,10 +636,6 @@
    "probMax24": 73,
    "gustMax24": 38,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -923,6 +919,10 @@
     [
      "2026-12-06T19:00",
      0.0
+    ],
+    [
+     "2026-12-06T20:00",
+     0.0
     ]
    ]
   },
@@ -930,7 +930,7 @@
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "lat": 25.9357,
    "lon": 56.1176,
-   "next6": 0.5,
+   "next6": 0.6,
    "next24": 1.9,
    "next72": 1.9,
    "hoursInWindow": 72,
@@ -940,10 +940,6 @@
    "probMax24": 58,
    "gustMax24": 55,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -1227,6 +1223,10 @@
     [
      "2026-12-06T19:00",
      0.0
+    ],
+    [
+     "2026-12-06T20:00",
+     0.0
     ]
    ]
   },
@@ -1244,10 +1244,6 @@
    "probMax24": 73,
    "gustMax24": 40,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -1531,6 +1527,10 @@
     [
      "2026-12-06T19:00",
      0.0
+    ],
+    [
+     "2026-12-06T20:00",
+     0.0
     ]
    ]
   },
@@ -1548,10 +1548,6 @@
    "probMax24": 75,
    "gustMax24": 47,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -1835,6 +1831,10 @@
     [
      "2026-12-06T19:00",
      0.0
+    ],
+    [
+     "2026-12-06T20:00",
+     0.0
     ]
    ]
   },
@@ -1847,15 +1847,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-03T20:00",
+   "peakAt": "2026-12-03T21:00",
    "peakMm": 0.0,
    "probMax24": 3,
    "gustMax24": 68,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -2138,6 +2134,10 @@
     ],
     [
      "2026-12-06T19:00",
+     0.0
+    ],
+    [
+     "2026-12-06T20:00",
      0.0
     ]
    ]
@@ -2151,15 +2151,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-03T20:00",
+   "peakAt": "2026-12-03T21:00",
    "peakMm": 0.0,
    "probMax24": 0,
    "gustMax24": 68,
    "hourly": [
-    [
-     "2026-12-03T20:00",
-     0.0
-    ],
     [
      "2026-12-03T21:00",
      0.0
@@ -2442,6 +2438,10 @@
     ],
     [
      "2026-12-06T19:00",
+     0.0
+    ],
+    [
+     "2026-12-06T20:00",
      0.0
     ]
    ]
@@ -2467,14 +2467,12 @@
    "dust": "none"
   },
   "inForce": [],
-  "upcoming": [
-   "2673"
-  ],
-  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK not known, read 03 Dec 20:46, list 0.23 h old.",
+  "upcoming": [],
+  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK not known, read 03 Dec 21:23, list 0.84 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-03 20:46",
-  "ageHours": 0.07,
+  "asof": "2026-12-03 21:23",
+  "ageHours": 0.03,
   "hazard": [
    "sea",
    "wind"
@@ -2484,7 +2482,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-03 20:51",
+  "refreshed": "2026-12-03 21:24",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2493,16 +2491,16 @@
    "rak": "not known",
    "named": false,
    "city": null,
-   "listAgeH": 0.23,
+   "listAgeH": 0.84,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-03T16:46:50Z",
+    "lastOk": "2026-12-03T17:23:21Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-03 20:46; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-03 21:23; it reads the list and the ticker every 30 minutes"
  }
 }
