@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04 02:28",
+ "asof": "2026-12-04 03:01",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -18,7 +18,7 @@
    "name": "RAK city (MRF, Sectors 3 and 4)",
    "lat": 25.7549,
    "lon": 55.9705,
-   "next6": 0.0,
+   "next6": 0.2,
    "next24": 1.1,
    "next72": 1.1,
    "hoursInWindow": 72,
@@ -28,10 +28,6 @@
    "probMax24": 93,
    "gustMax24": 40,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.0
@@ -315,6 +311,10 @@
     [
      "2026-12-07T01:00",
      0.0
+    ],
+    [
+     "2026-12-07T02:00",
+     0.0
     ]
    ]
   },
@@ -322,7 +322,7 @@
    "name": "Al Rams (1B)",
    "lat": 25.8713,
    "lon": 56.0218,
-   "next6": 0.0,
+   "next6": 0.2,
    "next24": 1.4,
    "next72": 1.4,
    "hoursInWindow": 72,
@@ -332,10 +332,6 @@
    "probMax24": 95,
    "gustMax24": 38,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.0
@@ -619,6 +615,10 @@
     [
      "2026-12-07T01:00",
      0.0
+    ],
+    [
+     "2026-12-07T02:00",
+     0.0
     ]
    ]
   },
@@ -626,7 +626,7 @@
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
    "lat": 25.7708,
    "lon": 56.0397,
-   "next6": 0.0,
+   "next6": 0.2,
    "next24": 1.1,
    "next72": 1.1,
    "hoursInWindow": 72,
@@ -636,10 +636,6 @@
    "probMax24": 88,
    "gustMax24": 40,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.0
@@ -923,6 +919,10 @@
     [
      "2026-12-07T01:00",
      0.0
+    ],
+    [
+     "2026-12-07T02:00",
+     0.0
     ]
    ]
   },
@@ -940,10 +940,6 @@
    "probMax24": 65,
    "gustMax24": 57,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.1
@@ -1227,6 +1223,10 @@
     [
      "2026-12-07T01:00",
      0.0
+    ],
+    [
+     "2026-12-07T02:00",
+     0.0
     ]
    ]
   },
@@ -1234,7 +1234,7 @@
    "name": "Khatt, Wadi Naqab front (5A)",
    "lat": 25.6433,
    "lon": 56.0105,
-   "next6": 0.0,
+   "next6": 0.4,
    "next24": 1.0,
    "next72": 1.0,
    "hoursInWindow": 72,
@@ -1244,10 +1244,6 @@
    "probMax24": 83,
    "gustMax24": 41,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.0
@@ -1531,6 +1527,10 @@
     [
      "2026-12-07T01:00",
      0.0
+    ],
+    [
+     "2026-12-07T02:00",
+     0.0
     ]
    ]
   },
@@ -1538,7 +1538,7 @@
    "name": "Al Jazeera Al Hamra (6A)",
    "lat": 25.6952,
    "lon": 55.7945,
-   "next6": 0.3,
+   "next6": 1.1,
    "next24": 1.4,
    "next72": 1.4,
    "hoursInWindow": 72,
@@ -1548,10 +1548,6 @@
    "probMax24": 93,
    "gustMax24": 49,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.0
@@ -1835,6 +1831,10 @@
     [
      "2026-12-07T01:00",
      0.0
+    ],
+    [
+     "2026-12-07T02:00",
+     0.0
     ]
    ]
   },
@@ -1847,15 +1847,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-04T02:00",
+   "peakAt": "2026-12-04T03:00",
    "peakMm": 0.0,
    "probMax24": 15,
    "gustMax24": 70,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.0
@@ -2138,6 +2134,10 @@
     ],
     [
      "2026-12-07T01:00",
+     0.0
+    ],
+    [
+     "2026-12-07T02:00",
      0.0
     ]
    ]
@@ -2151,15 +2151,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-04T02:00",
+   "peakAt": "2026-12-04T03:00",
    "peakMm": 0.0,
    "probMax24": 0,
    "gustMax24": 70,
    "hourly": [
-    [
-     "2026-12-04T02:00",
-     0.0
-    ],
     [
      "2026-12-04T03:00",
      0.0
@@ -2442,6 +2438,10 @@
     ],
     [
      "2026-12-07T01:00",
+     0.0
+    ],
+    [
+     "2026-12-07T02:00",
      0.0
     ]
    ]
@@ -2471,10 +2471,10 @@
    "2677"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest yellow, dust, rain, sea, wind, RAK touched, read 04 Dec 02:26, list 0.98 h old.",
+  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 04 Dec 03:00, list 0.05 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-04 02:26",
+  "asof": "2026-12-04 03:00",
   "ageHours": 0.02,
   "hazard": [
    "dust",
@@ -2487,25 +2487,25 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-04 02:28",
+  "refreshed": "2026-12-04 03:01",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
-   "highest": "yellow",
-   "count": 2,
+   "highest": "orange",
+   "count": 3,
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 0.98,
+   "listAgeH": 0.05,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-03T22:26:47Z",
+    "lastOk": "2026-12-03T23:00:35Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-04 02:26; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-04 03:00; it reads the list and the ticker every 30 minutes"
  }
 }
