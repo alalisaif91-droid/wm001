@@ -1,5 +1,5 @@
 {
- "written": "2026-12-03 19:00",
+ "written": "2026-12-03 20:00",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
@@ -12,13 +12,13 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "none",
-  "text": "NCM warning 2666, yellow, dust, wind, from 2026-12-03 10:45 to 2026-12-03 15:00, RAK not touched. Read by the NCM live reader.",
+  "level": "unknown",
+  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-03 19:05: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2666, yellow, dust, wind, from 2026-12-03 10:45 to 2026-12-03 15:00, RAK not touched. Read by the NCM live reader.",
   "asof": "2026-12-03 13:31",
   "levels": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
   "hazard": [
    "dust",
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-03 18:47",
+  "captured": "2026-12-03 19:47",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -104,7 +104,7 @@
    "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
-   "ncm": "none",
+   "ncm": "unknown",
    "stationRainNow": false,
    "proposedVote": {
     "level": "none",
@@ -117,7 +117,7 @@
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "none"
+   "ncm": "unknown"
   },
   "dust": {
    "level": "reported only",
@@ -127,22 +127,22 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 5.5,
+  "ageHours": 6.5,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 5.5,
-  "stale": false
+  "warningsAgeHours": 6.5,
+  "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-03 18:20",
-  "lastGoodAsof": "2026-12-03 18:20",
-  "readingQuality": "full",
+  "lastRun": "2026-12-03 19:50",
+  "lastGoodAsof": "2026-12-03 19:50",
+  "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 0,
+  "alertCount": 2,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 4.8
+  "ncmWarningsReadingAgeHours": 6.3
  }
 }
