@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03 18:00",
+ "asof": "2026-12-03 19:00",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -29,10 +29,6 @@
    "gustMax24": 39,
    "hourly": [
     [
-     "2026-12-03T18:00",
-     0.0
-    ],
-    [
      "2026-12-03T19:00",
      0.0
     ],
@@ -314,6 +310,10 @@
     ],
     [
      "2026-12-06T17:00",
+     0.0
+    ],
+    [
+     "2026-12-06T18:00",
      0.0
     ]
    ]
@@ -333,10 +333,6 @@
    "gustMax24": 39,
    "hourly": [
     [
-     "2026-12-03T18:00",
-     0.0
-    ],
-    [
      "2026-12-03T19:00",
      0.0
     ],
@@ -619,6 +615,10 @@
     [
      "2026-12-06T17:00",
      0.0
+    ],
+    [
+     "2026-12-06T18:00",
+     0.0
     ]
    ]
   },
@@ -636,10 +636,6 @@
    "probMax24": 73,
    "gustMax24": 39,
    "hourly": [
-    [
-     "2026-12-03T18:00",
-     0.0
-    ],
     [
      "2026-12-03T19:00",
      0.0
@@ -923,6 +919,10 @@
     [
      "2026-12-06T17:00",
      0.0
+    ],
+    [
+     "2026-12-06T18:00",
+     0.0
     ]
    ]
   },
@@ -940,10 +940,6 @@
    "probMax24": 58,
    "gustMax24": 50,
    "hourly": [
-    [
-     "2026-12-03T18:00",
-     0.0
-    ],
     [
      "2026-12-03T19:00",
      0.0
@@ -1227,6 +1223,10 @@
     [
      "2026-12-06T17:00",
      0.0
+    ],
+    [
+     "2026-12-06T18:00",
+     0.0
     ]
    ]
   },
@@ -1244,10 +1244,6 @@
    "probMax24": 73,
    "gustMax24": 40,
    "hourly": [
-    [
-     "2026-12-03T18:00",
-     0.0
-    ],
     [
      "2026-12-03T19:00",
      0.0
@@ -1531,6 +1527,10 @@
     [
      "2026-12-06T17:00",
      0.0
+    ],
+    [
+     "2026-12-06T18:00",
+     0.0
     ]
    ]
   },
@@ -1548,10 +1548,6 @@
    "probMax24": 75,
    "gustMax24": 44,
    "hourly": [
-    [
-     "2026-12-03T18:00",
-     0.0
-    ],
     [
      "2026-12-03T19:00",
      0.0
@@ -1835,6 +1831,10 @@
     [
      "2026-12-06T17:00",
      0.0
+    ],
+    [
+     "2026-12-06T18:00",
+     0.0
     ]
    ]
   },
@@ -1847,15 +1847,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-03T18:00",
+   "peakAt": "2026-12-03T19:00",
    "peakMm": 0.0,
    "probMax24": 3,
    "gustMax24": 67,
    "hourly": [
-    [
-     "2026-12-03T18:00",
-     0.0
-    ],
     [
      "2026-12-03T19:00",
      0.0
@@ -2138,6 +2134,10 @@
     ],
     [
      "2026-12-06T17:00",
+     0.0
+    ],
+    [
+     "2026-12-06T18:00",
      0.0
     ]
    ]
@@ -2151,15 +2151,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-03T18:00",
+   "peakAt": "2026-12-03T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
    "gustMax24": 68,
    "hourly": [
-    [
-     "2026-12-03T18:00",
-     0.0
-    ],
     [
      "2026-12-03T19:00",
      0.0
@@ -2443,38 +2439,41 @@
     [
      "2026-12-06T17:00",
      0.0
+    ],
+    [
+     "2026-12-06T18:00",
+     0.0
     ]
    ]
   }
  ],
  "ncm": {
-  "level": "none",
+  "level": "unknown",
   "levels": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
-  "levelAtReading": "none",
+  "levelAtReading": "unknown",
   "levelsAtReading": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
-  "levelInForce": "none",
+  "levelInForce": "unknown",
   "levelsInForce": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest yellow, dust, sea, wind, RAK not known, read 03 Dec 17:27, list 2.96 h old.",
+  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 03 Dec 18:34, list 0.08 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-03 17:27",
-  "ageHours": 0.55,
+  "asof": "2026-12-03 18:34",
+  "ageHours": 0.43,
   "hazard": [
-   "dust",
    "sea",
    "wind"
   ],
@@ -2483,25 +2482,25 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-03 18:00",
+  "refreshed": "2026-12-03 19:00",
   "reader": {
-   "state": "WARNING",
-   "reason": "list_items",
-   "highest": "yellow",
-   "count": 1,
+   "state": "TEXT WARNING",
+   "reason": "ticker_only",
+   "highest": "not read",
+   "count": 0,
    "rak": "not known",
    "named": false,
    "city": null,
-   "listAgeH": 2.96,
+   "listAgeH": 0.08,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-03T13:27:27Z",
+    "lastOk": "2026-12-03T14:34:52Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-03 17:27; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-03 18:34; it reads the list and the ticker every 30 minutes"
  }
 }
