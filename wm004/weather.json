@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04 19:19",
+ "asof": "2026-12-04 19:53",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -8,7 +8,7 @@
   "high": 25.0
  },
  "modelLevel": "none",
- "worstMax6": 0.5,
+ "worstMax6": 0.1,
  "pointsRead": 8,
  "pointsTotal": 8,
  "unreadPoints": [],
@@ -26,7 +26,7 @@
    "peakAt": "2026-12-04T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 24,
+   "gustMax24": 22,
    "hourly": [
     [
      "2026-12-04T19:00",
@@ -322,15 +322,15 @@
    "name": "Al Rams (1B)",
    "lat": 25.8713,
    "lon": 56.0218,
-   "next6": 0.4,
-   "next24": 0.5,
-   "next72": 0.5,
+   "next6": 0.1,
+   "next24": 0.1,
+   "next72": 0.1,
    "hoursInWindow": 72,
-   "max6": 0.5,
-   "peakAt": "2026-12-04T20:00",
+   "max6": 0.1,
+   "peakAt": "2026-12-04T21:00",
    "peakMm": 0.1,
    "probMax24": 0,
-   "gustMax24": 26,
+   "gustMax24": 24,
    "hourly": [
     [
      "2026-12-04T19:00",
@@ -338,7 +338,7 @@
     ],
     [
      "2026-12-04T20:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-04T21:00",
@@ -346,7 +346,7 @@
     ],
     [
      "2026-12-04T22:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-04T23:00",
@@ -354,11 +354,11 @@
     ],
     [
      "2026-12-05T00:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-05T01:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-05T02:00",
@@ -633,8 +633,8 @@
    "max6": 0.0,
    "peakAt": "2026-12-04T19:00",
    "peakMm": 0.0,
-   "probMax24": 3,
-   "gustMax24": 24,
+   "probMax24": 5,
+   "gustMax24": 22,
    "hourly": [
     [
      "2026-12-04T19:00",
@@ -1241,8 +1241,8 @@
    "max6": 0.0,
    "peakAt": "2026-12-04T19:00",
    "peakMm": 0.0,
-   "probMax24": 8,
-   "gustMax24": 25,
+   "probMax24": 5,
+   "gustMax24": 23,
    "hourly": [
     [
      "2026-12-04T19:00",
@@ -1546,7 +1546,7 @@
    "peakAt": "2026-12-04T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 39,
+   "gustMax24": 35,
    "hourly": [
     [
      "2026-12-04T19:00",
@@ -1850,7 +1850,7 @@
    "peakAt": "2026-12-04T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 60,
+   "gustMax24": 53,
    "hourly": [
     [
      "2026-12-04T19:00",
@@ -2154,7 +2154,7 @@
    "peakAt": "2026-12-04T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 58,
+   "gustMax24": 51,
    "hourly": [
     [
      "2026-12-04T19:00",
@@ -2474,7 +2474,7 @@
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
   "asof": "2026-12-04 19:18",
-  "ageHours": 0.02,
+  "ageHours": 0.58,
   "hazard": [
    "sea",
    "wind"
@@ -2484,7 +2484,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-04 19:19",
+  "refreshed": "2026-12-04 19:53",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
