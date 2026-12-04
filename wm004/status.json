@@ -1,20 +1,20 @@
 {
- "written": "2026-12-04 05:53",
+ "written": "2026-12-04 07:33",
  "tz": "Asia/Dubai",
  "stage": "Pre deployment",
  "stageWhy": "The weather alone under the plan triggers: NCM rain colour in force (Reported, official)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-04 05:51",
+ "feedAsof": "2026-12-04 07:32",
  "modelLevel": "none",
- "worstMax6": 1.4,
+ "worstMax6": 1.5,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "orange",
-  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 04 Dec 05:50, list 0.44 h old.",
-  "asof": "2026-12-04 05:50",
+  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 04 Dec 06:58, list 0.16 h old.",
+  "asof": "2026-12-04 06:58",
   "levels": {
    "rain": "orange",
    "fog": "none",
@@ -32,44 +32,44 @@
  "points": [
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
-   "next24": 1.3,
-   "next72": 1.3,
-   "max6": 1.3,
+   "next24": 1.5,
+   "next72": 1.5,
+   "max6": 1.5,
    "error": false
   },
   {
    "name": "Al Rams (1B)",
+   "next24": 1.5,
+   "next72": 1.5,
+   "max6": 1.4,
+   "error": false
+  },
+  {
+   "name": "Al Burairat, Wadi Al Beeh front (2B)",
+   "next24": 1.5,
+   "next72": 1.5,
+   "max6": 1.5,
+   "error": false
+  },
+  {
+   "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 1.4,
    "next72": 1.4,
    "max6": 1.4,
    "error": false
   },
   {
-   "name": "Al Burairat, Wadi Al Beeh front (2B)",
+   "name": "Khatt, Wadi Naqab front (5A)",
    "next24": 1.3,
    "next72": 1.3,
    "max6": 1.3,
    "error": false
   },
   {
-   "name": "Jebel Jais road, Wadi Shehah (1C)",
+   "name": "Al Jazeera Al Hamra (6A)",
    "next24": 1.1,
    "next72": 1.1,
    "max6": 1.1,
-   "error": false
-  },
-  {
-   "name": "Khatt, Wadi Naqab front (5A)",
-   "next24": 1.2,
-   "next72": 1.2,
-   "max6": 1.2,
-   "error": false
-  },
-  {
-   "name": "Al Jazeera Al Hamra (6A)",
-   "next24": 1.2,
-   "next72": 1.2,
-   "max6": 1.2,
    "error": false
   },
   {
@@ -88,7 +88,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-04 05:17",
+  "captured": "2026-12-04 07:33",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -107,7 +107,7 @@
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
    "ncm": "orange",
-   "stationRainNow": false,
+   "stationRainNow": true,
    "proposedVote": {
     "level": "none",
     "aboveRule": false,
@@ -129,7 +129,7 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.6,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -138,14 +138,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-04 05:53",
-  "lastGoodAsof": "2026-12-04 05:53",
+  "lastRun": "2026-12-04 07:33",
+  "lastGoodAsof": "2026-12-04 07:33",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 1.8
+  "ncmWarningsReadingAgeHours": 3.4
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
