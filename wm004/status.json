@@ -1,10 +1,10 @@
 {
- "written": "2026-12-04 04:10",
+ "written": "2026-12-04 05:53",
  "tz": "Asia/Dubai",
  "stage": "Pre deployment",
  "stageWhy": "The weather alone under the plan triggers: NCM rain colour in force (Reported, official)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-04 04:09",
+ "feedAsof": "2026-12-04 05:51",
  "modelLevel": "none",
  "worstMax6": 1.4,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "orange",
-  "text": "NCM warning 2678, orange, dust, rain, wind, from 2026-12-04 02:56 to 2026-12-04 14:00, RAK touched. Read by the NCM live reader.",
-  "asof": "2026-12-04 04:07",
+  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 04 Dec 05:50, list 0.44 h old.",
+  "asof": "2026-12-04 05:50",
   "levels": {
    "rain": "orange",
    "fog": "none",
@@ -23,10 +23,11 @@
   "hazard": [
    "dust",
    "rain",
+   "sea",
    "wind"
   ],
   "by": "live reader",
-  "auto": false
+  "auto": true
  },
  "points": [
   {
@@ -87,7 +88,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-04 04:10",
+  "captured": "2026-12-04 05:17",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -131,20 +132,20 @@
   "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 0.1,
+  "warningsAgeHours": null,
   "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-04 04:10",
-  "lastGoodAsof": "2026-12-04 04:10",
+  "lastRun": "2026-12-04 05:53",
+  "lastGoodAsof": "2026-12-04 05:53",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 0.1
+  "ncmWarningsReadingAgeHours": 1.8
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
