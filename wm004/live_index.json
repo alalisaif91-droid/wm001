@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "tz": "Asia/Dubai",
- "readAt": "2026-12-04 05:17",
- "asof": "2026-12-04 05:17",
+ "readAt": "2026-12-04 05:52",
+ "asof": "2026-12-04 05:52",
  "complaintsHash": "ee7be8f5d22dc317",
  "complaints": {
   "read": "2026-12-04 05:17",
@@ -18,5 +18,7 @@
   "standby": 62,
   "working": 0,
   "noPump": 46
- }
+ },
+ "complaintsError": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+ "pumpsError": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
 }
