@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04 06:25",
+ "asof": "2026-12-04 06:58",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2476,7 +2476,7 @@
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
   "asof": "2026-12-04 06:23",
-  "ageHours": 0.02,
+  "ageHours": 0.58,
   "hazard": [
    "dust",
    "rain",
@@ -2488,7 +2488,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-04 06:25",
+  "refreshed": "2026-12-04 06:58",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
