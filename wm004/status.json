@@ -1,10 +1,10 @@
 {
- "written": "2026-12-05 20:00",
+ "written": "2026-12-05 21:00",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-05 20:00",
+ "feedAsof": "2026-12-05 21:00",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-05 19:47",
+  "captured": "2026-12-05 20:47",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -127,22 +127,22 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 47.0,
+  "ageHours": 48.0,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 47.0,
+  "warningsAgeHours": 48.0,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-05 19:50",
-  "lastGoodAsof": "2026-12-05 19:50",
+  "lastRun": "2026-12-05 20:35",
+  "lastGoodAsof": "2026-12-05 20:35",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 0,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 46.8
+  "ncmWarningsReadingAgeHours": 47.6
  }
 }
