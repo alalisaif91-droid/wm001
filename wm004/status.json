@@ -1,20 +1,20 @@
 {
- "written": "2026-12-05 11:04",
+ "written": "2026-12-05 12:45",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-05 11:03",
+ "feedAsof": "2026-12-05 12:44",
  "modelLevel": "none",
- "worstMax6": 0.0,
+ "worstMax6": 0.2,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 05 Dec 11:02, list 21.03 h old.",
-  "asof": "2026-12-05 11:02",
+  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 05 Dec 12:43, list 22.73 h old.",
+  "asof": "2026-12-05 12:43",
   "levels": {
    "rain": "none",
    "fog": "none",
@@ -38,8 +38,8 @@
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
+   "next72": 0.2,
+   "max6": 0.2,
    "error": false
   },
   {
@@ -52,8 +52,8 @@
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
+   "next72": 0.1,
+   "max6": 0.1,
    "error": false
   },
   {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-05 11:04",
+  "captured": "2026-12-05 12:45",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -104,7 +104,7 @@
    "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
-   "ncm": "none",
+   "ncm": "unknown",
    "stationRainNow": false,
    "proposedVote": {
     "level": "none",
@@ -136,14 +136,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-05 11:04",
-  "lastGoodAsof": "2026-12-05 11:04",
+  "lastRun": "2026-12-05 12:45",
+  "lastGoodAsof": "2026-12-05 12:45",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 23.6
+  "ncmWarningsReadingAgeHours": 25.3
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
