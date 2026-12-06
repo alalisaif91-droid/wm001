@@ -1,10 +1,10 @@
 {
- "written": "2026-12-06 23:32",
+ "written": "2026-12-07 00:06",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-06 23:31",
+ "feedAsof": "2026-12-07 00:04",
  "modelLevel": "none",
  "worstMax6": 3.4,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 23:29, list 14.0 h old.",
-  "asof": "2026-12-06 23:29",
+  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 07 Dec 00:03, list 14.56 h old.",
+  "asof": "2026-12-07 00:03",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-06 23:32",
+  "captured": "2026-12-07 00:06",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -103,7 +103,7 @@
   "rain": {
    "level": "unknown",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
-   "model": "none",
+   "model": "unknown",
    "ncm": "unknown",
    "stationRainNow": false,
    "proposedVote": {
@@ -113,9 +113,9 @@
    }
   },
   "fog": {
-   "level": "none",
+   "level": "unknown",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
-   "forecast": "none",
+   "forecast": "unknown",
    "observed": "none",
    "ncm": "unknown"
   },
@@ -135,15 +135,15 @@
  },
  "highAlerts": [],
  "engine": {
-  "ok": true,
-  "lastRun": "2026-12-06 23:32",
+  "ok": false,
+  "lastRun": "2026-12-07 00:06",
   "lastGoodAsof": "2026-12-06 23:32",
   "readingQuality": "degraded",
-  "pointsRead": 8,
+  "pointsRead": 0,
   "pointsTotal": 8,
-  "alertCount": 6,
-  "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 16.9
+  "alertCount": 19,
+  "modelFailuresInARow": 1,
+  "ncmWarningsReadingAgeHours": 17.4
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
