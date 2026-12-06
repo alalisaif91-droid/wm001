@@ -1,65 +1,66 @@
 {
- "written": "2026-12-06 21:14",
+ "written": "2026-12-06 21:18",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
- "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
+ "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-05 22:00",
+ "feedAsof": "2026-12-06 21:15",
  "modelLevel": "none",
- "worstMax6": 0.0,
+ "worstMax6": 3.4,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "unknown",
-  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-05 21:20: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2706, yellow, fog, from 2026-12-06 01:00 to 2026-12-06 09:30, RAK not touched. Read by the NCM live reader.",
-  "asof": "2026-12-05 21:00",
+  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 20:41, list 11.19 h old.",
+  "asof": "2026-12-06 20:41",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
    "dust": "unknown"
   },
   "hazard": [
-   "fog"
+   "sea",
+   "wind"
   ],
   "by": "live reader",
-  "auto": false
+  "auto": true
  },
  "points": [
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
    "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
+   "next72": 1.1,
+   "max6": 1.1,
    "error": false
   },
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
+   "next72": 3.4,
+   "max6": 3.4,
    "error": false
   },
   {
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
    "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
+   "next72": 1.1,
+   "max6": 1.1,
    "error": false
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
+   "next72": 1.1,
+   "max6": 1.1,
    "error": false
   },
   {
    "name": "Khatt, Wadi Naqab front (5A)",
    "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
+   "next72": 0.1,
+   "max6": 0.1,
    "error": false
   },
   {
@@ -85,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-06 21:12",
+  "captured": "2026-12-06 21:17",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -112,7 +113,7 @@
    }
   },
   "fog": {
-   "level": "unknown",
+   "level": "none",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
@@ -126,22 +127,23 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 24.2,
+  "ageHours": 0.6,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 24.2,
-  "stale": true
+  "warningsAgeHours": null,
+  "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-06 21:12",
-  "lastGoodAsof": "2026-12-06 21:12",
+  "lastRun": "2026-12-06 21:18",
+  "lastGoodAsof": "2026-12-06 21:18",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 2,
+  "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 24.2
- }
+  "ncmWarningsReadingAgeHours": 14.6
+ },
+ "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
