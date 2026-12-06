@@ -1,20 +1,20 @@
 {
- "written": "2026-12-06 16:48",
+ "written": "2026-12-06 17:22",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-06 16:47",
+ "feedAsof": "2026-12-06 17:20",
  "modelLevel": "none",
- "worstMax6": 3.1,
+ "worstMax6": 3.8,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 16:45, list 7.26 h old.",
-  "asof": "2026-12-06 16:45",
+  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 17:19, list 7.82 h old.",
+  "asof": "2026-12-06 17:19",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -31,29 +31,29 @@
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
    "next24": 0.0,
-   "next72": 2.0,
-   "max6": 2.0,
+   "next72": 2.1,
+   "max6": 2.1,
    "error": false
   },
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 3.1,
-   "max6": 3.1,
+   "next72": 3.8,
+   "max6": 3.8,
    "error": false
   },
   {
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
    "next24": 0.0,
-   "next72": 2.0,
-   "max6": 2.0,
+   "next72": 2.1,
+   "max6": 2.1,
    "error": false
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 1.6,
-   "max6": 1.6,
+   "next72": 2.1,
+   "max6": 2.1,
    "error": false
   },
   {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-06 16:48",
+  "captured": "2026-12-06 17:22",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -136,14 +136,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-06 16:48",
-  "lastGoodAsof": "2026-12-06 16:48",
+  "lastRun": "2026-12-06 17:22",
+  "lastGoodAsof": "2026-12-06 17:22",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 10.1
+  "ncmWarningsReadingAgeHours": 10.7
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
