@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07 00:04",
+ "asof": "2026-12-07 00:38",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2468,10 +2468,10 @@
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 07 Dec 00:03, list 14.56 h old.",
+  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 07 Dec 00:37, list 15.12 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-07 00:03",
+  "asof": "2026-12-07 00:37",
   "ageHours": 0.02,
   "hazard": [
    "sea",
@@ -2482,7 +2482,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-07 00:04",
+  "refreshed": "2026-12-07 00:38",
   "reader": {
    "state": "TEXT WARNING",
    "reason": "ticker_only",
@@ -2491,16 +2491,16 @@
    "rak": "not known",
    "named": false,
    "city": null,
-   "listAgeH": 14.56,
+   "listAgeH": 15.12,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-06T20:03:25Z",
+    "lastOk": "2026-12-06T20:37:06Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-07 00:03; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-07 00:37; it reads the list and the ticker every 30 minutes"
  }
 }
