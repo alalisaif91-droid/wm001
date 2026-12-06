@@ -1,10 +1,10 @@
 {
- "written": "2026-12-06 11:12",
+ "written": "2026-12-06 11:45",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-06 11:10",
+ "feedAsof": "2026-12-06 11:44",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 11:09, list 1.65 h old.",
-  "asof": "2026-12-06 11:09",
+  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 11:42, list 2.21 h old.",
+  "asof": "2026-12-06 11:42",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-06 11:11",
+  "captured": "2026-12-06 11:45",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -136,14 +136,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-06 11:11",
-  "lastGoodAsof": "2026-12-06 11:11",
+  "lastRun": "2026-12-06 11:45",
+  "lastGoodAsof": "2026-12-06 11:45",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 4.5
+  "ncmWarningsReadingAgeHours": 5.1
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
