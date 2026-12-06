@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "tz": "Asia/Dubai",
- "readAt": "2026-12-06 06:08",
- "asof": "2026-12-06 06:08",
+ "readAt": "2026-12-06 06:42",
+ "asof": "2026-12-06 06:42",
  "complaintsHash": "ee7be8f5d22dc317",
  "complaints": {
   "read": "2026-12-06 06:08",
@@ -18,5 +18,7 @@
   "standby": 62,
   "working": 0,
   "noPump": 46
- }
+ },
+ "complaintsError": "ValueError: the export does not read as the incident list",
+ "pumpsError": "ValueError: the pump list is not on the page"
 }
