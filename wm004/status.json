@@ -1,20 +1,20 @@
 {
- "written": "2026-12-06 13:26",
+ "written": "2026-12-06 14:00",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-06 13:25",
+ "feedAsof": "2026-12-06 13:58",
  "modelLevel": "none",
- "worstMax6": 0.2,
+ "worstMax6": 0.0,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 13:23, list 3.9 h old.",
-  "asof": "2026-12-06 13:23",
+  "text": "NCM live reader: TEXT WARNING, sea, wind, RAK not known, read 06 Dec 13:57, list 4.46 h old.",
+  "asof": "2026-12-06 13:57",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -66,8 +66,8 @@
   {
    "name": "Al Jazeera Al Hamra (6A)",
    "next24": 0.0,
-   "next72": 0.2,
-   "max6": 0.2,
+   "next72": 0.0,
+   "max6": 0.0,
    "error": false
   },
   {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-06 13:26",
+  "captured": "2026-12-06 14:00",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -136,14 +136,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-06 13:26",
-  "lastGoodAsof": "2026-12-06 13:26",
+  "lastRun": "2026-12-06 14:00",
+  "lastGoodAsof": "2026-12-06 14:00",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 6.8
+  "ncmWarningsReadingAgeHours": 7.3
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
