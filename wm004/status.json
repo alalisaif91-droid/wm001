@@ -1,10 +1,10 @@
 {
- "written": "2026-12-08 02:30",
+ "written": "2026-12-08 03:03",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-08 02:28",
+ "feedAsof": "2026-12-08 03:01",
  "modelLevel": "none",
  "worstMax6": 3.4,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 08 Dec 01:53, list 16.38 h old.",
-  "asof": "2026-12-08 01:53",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 08 Dec 03:00, list 17.51 h old.",
+  "asof": "2026-12-08 03:00",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -53,7 +53,7 @@
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 1.6,
+   "next72": 1.7,
    "max6": 1.5,
    "error": false
   },
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-08 02:29",
+  "captured": "2026-12-08 03:03",
   "total": 109,
   "standby": 65,
   "working": 0,
@@ -128,7 +128,7 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -137,14 +137,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-08 02:29",
-  "lastGoodAsof": "2026-12-08 02:29",
+  "lastRun": "2026-12-08 03:03",
+  "lastGoodAsof": "2026-12-08 03:03",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 24.8
+  "ncmWarningsReadingAgeHours": 25.3
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
