@@ -1,5 +1,5 @@
 {
- "written": "2026-12-07 07:24",
+ "written": "2026-12-07 07:34",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-07 07:23",
+  "captured": "2026-12-07 07:34",
   "total": 108,
   "standby": 62,
   "working": 0,
@@ -128,7 +128,7 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 0.8,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -137,14 +137,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-07 07:23",
-  "lastGoodAsof": "2026-12-07 07:23",
+  "lastRun": "2026-12-07 07:34",
+  "lastGoodAsof": "2026-12-07 07:34",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 5.7
+  "ncmWarningsReadingAgeHours": 5.8
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
