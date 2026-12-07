@@ -1,10 +1,10 @@
 {
- "written": "2026-12-07 08:51",
+ "written": "2026-12-07 09:00",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-07 08:50",
+ "feedAsof": "2026-12-07 09:00",
  "modelLevel": "none",
  "worstMax6": 1.0,
  "thresholds": {
@@ -126,22 +126,22 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.4,
+  "ageHours": 0.5,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 0.4,
+  "warningsAgeHours": 0.6,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-07 08:47",
-  "lastGoodAsof": "2026-12-07 08:47",
+  "lastRun": "2026-12-07 08:50",
+  "lastGoodAsof": "2026-12-07 08:50",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 1,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 0.3
+  "ncmWarningsReadingAgeHours": 0.4
  }
 }
