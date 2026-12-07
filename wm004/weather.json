@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07 21:24",
+ "asof": "2026-12-07 21:58",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -26,7 +26,7 @@
    "peakAt": "2026-12-09T17:00",
    "peakMm": 1.0,
    "probMax24": 0,
-   "gustMax24": 22,
+   "gustMax24": 24,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -330,7 +330,7 @@
    "peakAt": "2026-12-09T17:00",
    "peakMm": 2.2,
    "probMax24": 0,
-   "gustMax24": 18,
+   "gustMax24": 19,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -634,7 +634,7 @@
    "peakAt": "2026-12-09T17:00",
    "peakMm": 1.0,
    "probMax24": 0,
-   "gustMax24": 22,
+   "gustMax24": 24,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -938,7 +938,7 @@
    "peakAt": "2026-12-09T16:00",
    "peakMm": 0.9,
    "probMax24": 0,
-   "gustMax24": 28,
+   "gustMax24": 27,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -1242,7 +1242,7 @@
    "peakAt": "2026-12-09T17:00",
    "peakMm": 0.2,
    "probMax24": 0,
-   "gustMax24": 26,
+   "gustMax24": 23,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -1546,7 +1546,7 @@
    "peakAt": "2026-12-09T16:00",
    "peakMm": 0.2,
    "probMax24": 0,
-   "gustMax24": 19,
+   "gustMax24": 20,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -1850,7 +1850,7 @@
    "peakAt": "2026-12-07T21:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 29,
+   "gustMax24": 31,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -2154,7 +2154,7 @@
    "peakAt": "2026-12-07T21:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 29,
+   "gustMax24": 32,
    "hourly": [
     [
      "2026-12-07T21:00",
@@ -2468,11 +2468,11 @@
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 07 Dec 20:50, list 11.34 h old.",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 07 Dec 21:57, list 12.46 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-07 20:50",
-  "ageHours": 0.57,
+  "asof": "2026-12-07 21:57",
+  "ageHours": 0.02,
   "hazard": [
    "fog",
    "sea",
@@ -2483,7 +2483,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-07 21:24",
+  "refreshed": "2026-12-07 21:58",
   "reader": {
    "state": "TEXT WARNING",
    "reason": "ticker_only",
@@ -2492,16 +2492,16 @@
    "rak": "not known",
    "named": false,
    "city": null,
-   "listAgeH": 11.34,
+   "listAgeH": 12.46,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-07T16:50:16Z",
+    "lastOk": "2026-12-07T17:57:27Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-07 20:50; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-07 21:57; it reads the list and the ticker every 30 minutes"
  }
 }
