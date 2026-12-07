@@ -1,10 +1,10 @@
 {
- "written": "2026-12-08 00:49",
+ "written": "2026-12-08 01:22",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-08 00:47",
+ "feedAsof": "2026-12-08 01:20",
  "modelLevel": "none",
  "worstMax6": 4.1,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 08 Dec 00:35, list 15.09 h old.",
-  "asof": "2026-12-08 00:35",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 08 Dec 01:19, list 15.82 h old.",
+  "asof": "2026-12-08 01:19",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -53,7 +53,7 @@
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 2.6,
+   "next72": 2.7,
    "max6": 2.4,
    "error": false
   },
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-08 00:48",
+  "captured": "2026-12-08 01:21",
   "total": 109,
   "standby": 65,
   "working": 0,
@@ -106,7 +106,7 @@
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
    "ncm": "unknown",
-   "stationRainNow": false,
+   "stationRainNow": null,
    "proposedVote": {
     "level": "none",
     "aboveRule": false,
@@ -114,10 +114,10 @@
    }
   },
   "fog": {
-   "level": "none",
+   "level": "unknown",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
-   "observed": "none",
+   "observed": "unknown",
    "ncm": "unknown"
   },
   "dust": {
@@ -128,7 +128,7 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.2,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -137,14 +137,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-08 00:48",
-  "lastGoodAsof": "2026-12-08 00:48",
+  "lastRun": "2026-12-08 01:22",
+  "lastGoodAsof": "2026-12-08 01:22",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 6,
+  "alertCount": 11,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 23.1
+  "ncmWarningsReadingAgeHours": 23.6
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
