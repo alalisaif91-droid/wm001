@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07 05:41",
+ "asof": "2026-12-07 06:15",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -28,10 +28,6 @@
    "probMax24": 0,
    "gustMax24": 19,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -315,6 +311,10 @@
     [
      "2026-12-10T04:00",
      0.0
+    ],
+    [
+     "2026-12-10T05:00",
+     0.0
     ]
    ]
   },
@@ -332,10 +332,6 @@
    "probMax24": 0,
    "gustMax24": 17,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -619,6 +615,10 @@
     [
      "2026-12-10T04:00",
      0.0
+    ],
+    [
+     "2026-12-10T05:00",
+     0.0
     ]
    ]
   },
@@ -636,10 +636,6 @@
    "probMax24": 0,
    "gustMax24": 19,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -923,6 +919,10 @@
     [
      "2026-12-10T04:00",
      0.0
+    ],
+    [
+     "2026-12-10T05:00",
+     0.0
     ]
    ]
   },
@@ -940,10 +940,6 @@
    "probMax24": 0,
    "gustMax24": 24,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -1227,6 +1223,10 @@
     [
      "2026-12-10T04:00",
      0.0
+    ],
+    [
+     "2026-12-10T05:00",
+     0.0
     ]
    ]
   },
@@ -1244,10 +1244,6 @@
    "probMax24": 0,
    "gustMax24": 23,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -1531,6 +1527,10 @@
     [
      "2026-12-10T04:00",
      0.0
+    ],
+    [
+     "2026-12-10T05:00",
+     0.0
     ]
    ]
   },
@@ -1548,10 +1548,6 @@
    "probMax24": 0,
    "gustMax24": 19,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -1835,6 +1831,10 @@
     [
      "2026-12-10T04:00",
      0.0
+    ],
+    [
+     "2026-12-10T05:00",
+     0.0
     ]
    ]
   },
@@ -1847,15 +1847,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-07T05:00",
+   "peakAt": "2026-12-07T06:00",
    "peakMm": 0.0,
    "probMax24": 0,
    "gustMax24": 33,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -2138,6 +2134,10 @@
     ],
     [
      "2026-12-10T04:00",
+     0.0
+    ],
+    [
+     "2026-12-10T05:00",
      0.0
     ]
    ]
@@ -2151,15 +2151,11 @@
    "next72": 0.0,
    "hoursInWindow": 72,
    "max6": 0.0,
-   "peakAt": "2026-12-07T05:00",
+   "peakAt": "2026-12-07T06:00",
    "peakMm": 0.0,
    "probMax24": 0,
    "gustMax24": 32,
    "hourly": [
-    [
-     "2026-12-07T05:00",
-     0.0
-    ],
     [
      "2026-12-07T06:00",
      0.0
@@ -2442,6 +2438,10 @@
     ],
     [
      "2026-12-10T04:00",
+     0.0
+    ],
+    [
+     "2026-12-10T05:00",
      0.0
     ]
    ]
@@ -2468,10 +2468,10 @@
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest red, fog, sea, wind, RAK not known, read 07 Dec 05:40, list 4.03 h old.",
+  "text": "NCM live reader: WARNING, highest red, fog, sea, wind, RAK not known, read 07 Dec 06:13, list 4.59 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-07 05:40",
+  "asof": "2026-12-07 06:13",
   "ageHours": 0.02,
   "hazard": [
    "fog",
@@ -2483,7 +2483,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-07 05:41",
+  "refreshed": "2026-12-07 06:15",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2492,16 +2492,16 @@
    "rak": "not known",
    "named": false,
    "city": null,
-   "listAgeH": 4.03,
+   "listAgeH": 4.59,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-07T01:40:07Z",
+    "lastOk": "2026-12-07T02:13:51Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-07 05:40; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-07 06:13; it reads the list and the ticker every 30 minutes"
  }
 }
