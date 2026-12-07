@@ -1,5 +1,5 @@
 {
- "written": "2026-12-07 19:11",
+ "written": "2026-12-07 19:34",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-07 19:11",
+  "captured": "2026-12-07 19:34",
   "total": 109,
   "standby": 65,
   "working": 0,
@@ -106,7 +106,7 @@
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
    "ncm": "unknown",
-   "stationRainNow": null,
+   "stationRainNow": false,
    "proposedVote": {
     "level": "none",
     "aboveRule": false,
@@ -114,10 +114,10 @@
    }
   },
   "fog": {
-   "level": "unknown",
+   "level": "none",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
-   "observed": "unknown",
+   "observed": "none",
    "ncm": "unknown"
   },
   "dust": {
@@ -128,7 +128,7 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 1.0,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -137,14 +137,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-07 19:11",
-  "lastGoodAsof": "2026-12-07 19:11",
+  "lastRun": "2026-12-07 19:34",
+  "lastGoodAsof": "2026-12-07 19:34",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 11,
+  "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 17.5
+  "ncmWarningsReadingAgeHours": 17.8
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
