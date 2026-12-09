@@ -1,20 +1,20 @@
 {
- "written": "2026-12-09 17:14",
+ "written": "2026-12-09 18:56",
  "tz": "Asia/Dubai",
  "stage": "Enhanced watch",
  "stageWhy": "The weather alone under the plan triggers: NCM rain colour in force (Reported, official)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-09 17:12",
+ "feedAsof": "2026-12-09 18:53",
  "modelLevel": "none",
- "worstMax6": 3.5,
+ "worstMax6": 3.4,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "yellow",
-  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 09 Dec 17:11, list 2.6 h old.",
-  "asof": "2026-12-09 17:11",
+  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 09 Dec 18:18, list 0.07 h old.",
+  "asof": "2026-12-09 18:18",
   "levels": {
    "rain": "yellow",
    "fog": "none",
@@ -39,9 +39,9 @@
   },
   {
    "name": "Al Rams (1B)",
-   "next24": 3.5,
-   "next72": 3.8,
-   "max6": 3.5,
+   "next24": 3.4,
+   "next72": 3.7,
+   "max6": 3.4,
    "error": false
   },
   {
@@ -88,7 +88,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-09 17:13",
+  "captured": "2026-12-09 18:54",
   "total": 109,
   "standby": 65,
   "working": 0,
@@ -129,7 +129,7 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.6,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -138,14 +138,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-09 17:13",
-  "lastGoodAsof": "2026-12-09 17:13",
+  "lastRun": "2026-12-09 18:54",
+  "lastGoodAsof": "2026-12-09 18:54",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 2.3
+  "ncmWarningsReadingAgeHours": 0.0
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
