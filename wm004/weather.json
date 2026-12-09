@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09 07:06",
+ "asof": "2026-12-09 07:39",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -25,7 +25,7 @@
    "max6": 0.6,
    "peakAt": "2026-12-09T19:00",
    "peakMm": 0.3,
-   "probMax24": 25,
+   "probMax24": 23,
    "gustMax24": 47,
    "hourly": [
     [
@@ -329,7 +329,7 @@
    "max6": 2.2,
    "peakAt": "2026-12-09T19:00",
    "peakMm": 1.2,
-   "probMax24": 65,
+   "probMax24": 53,
    "gustMax24": 50,
    "hourly": [
     [
@@ -633,7 +633,7 @@
    "max6": 0.6,
    "peakAt": "2026-12-09T19:00",
    "peakMm": 0.3,
-   "probMax24": 53,
+   "probMax24": 43,
    "gustMax24": 47,
    "hourly": [
     [
@@ -937,7 +937,7 @@
    "max6": 1.5,
    "peakAt": "2026-12-09T19:00",
    "peakMm": 0.7,
-   "probMax24": 68,
+   "probMax24": 60,
    "gustMax24": 65,
    "hourly": [
     [
@@ -1241,7 +1241,7 @@
    "max6": 0.0,
    "peakAt": "2026-12-09T07:00",
    "peakMm": 0.0,
-   "probMax24": 38,
+   "probMax24": 23,
    "gustMax24": 46,
    "hourly": [
     [
@@ -2470,10 +2470,10 @@
   "upcoming": [
    "2713"
   ],
-  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 09 Dec 07:04, list 0.76 h old.",
+  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 09 Dec 07:38, list 1.33 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-09 07:04",
+  "asof": "2026-12-09 07:38",
   "ageHours": 0.02,
   "hazard": [
    "sea",
@@ -2484,7 +2484,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-09 07:06",
+  "refreshed": "2026-12-09 07:39",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2493,16 +2493,16 @@
    "rak": "touched",
    "named": false,
    "city": null,
-   "listAgeH": 0.76,
+   "listAgeH": 1.33,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-09T03:04:46Z",
+    "lastOk": "2026-12-09T03:38:34Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-09 07:04; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-09 07:38; it reads the list and the ticker every 30 minutes"
  }
 }
