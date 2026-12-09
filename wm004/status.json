@@ -1,8 +1,8 @@
 {
- "written": "2026-12-09 11:00",
+ "written": "2026-12-09 12:00",
  "tz": "Asia/Dubai",
- "stage": "Routine readiness",
- "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
+ "stage": "Not determined",
+ "stageWhy": "The last NCM reading is not current and the NCM reader has been silent for 94 minutes, so no stage is proposed from the weather alone",
  "stageNote": "The stage the record supports; the rain committee sets it",
  "feedAsof": "2026-12-09 08:18",
  "modelLevel": "none",
@@ -12,13 +12,13 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "none",
-  "text": "NCM warning 2713, yellow, sea, wind, from 2026-12-09 08:00 to 2026-12-13 07:00, RAK touched. Read by the NCM live reader.",
+  "level": "unknown",
+  "text": "No current NCM reading: the NCM reader has been silent for 94 minutes.",
   "asof": "2026-12-09 08:12",
   "levels": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
   "hazard": [
    "sea",
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-09 10:47",
+  "captured": "2026-12-09 11:17",
   "total": 109,
   "standby": 65,
   "working": 0,
@@ -104,7 +104,7 @@
    "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
-   "ncm": "none",
+   "ncm": "unknown",
    "stationRainNow": false,
    "proposedVote": {
     "level": "watch",
@@ -117,7 +117,7 @@
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "none"
+   "ncm": "unknown"
   },
   "dust": {
    "level": "reported only",
@@ -127,11 +127,11 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 2.8,
+  "ageHours": 3.8,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 2.8,
-  "stale": false
+  "warningsAgeHours": 3.8,
+  "stale": true
  },
  "highAlerts": [],
  "engine": {
