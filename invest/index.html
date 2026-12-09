@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAK Waste Investment Platform</title>
+<meta name="claude:search" content="An investment platform page from Ras Al Khaimah's Public Services Department inviting investors, operators, technology providers and local businesses to partner on dedicated waste streams. Visitors browse a catalogue of opportunities such as RDF for cement kilns, construction waste recycling, tyres and used cooking oil, then submit an expression of interest through a form. Styled like a teal and sand investment prospectus with a waste-to-value flow. Also called an EOI portal or partner registration page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident public-sector prospectus, calm and precise
+   IDEA: an investment prospectus that reads like a materials catalogue: each waste stream is a "lot"
+   PICTURE: waste-in → facility → value-out flow, the emirate's circular economy at a glance
+   COLOUR and TYPE: deep Gulf teal field, warm sand support, copper accent; Outfit titles, Inter text
+   LAYOUT: teal hero band with figures and flow, catalogue grid with filters, steps, one-column form */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f2,#0b1a1e);--ink:light-dark(#10262b,#e6eeed);--mute:light-dark(#4b6065,#9db1b4);--teal:#0d4f5c;--deep:#08363f;--sand:light-dark(#f1e7d4,#152a2f);--card:light-dark(#ffffff,#11262b);--line:light-dark(#ddd3c0,#27403f);--cu:#c8642d;--cu2:light-dark(#a9501f,#e98a52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}button,input,select,textarea{font:inherit}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--deep);color:#fff;padding:12px max(5vw,16px)}
+.top .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{font-family:Outfit;font-weight:600;font-size:17px;display:flex;gap:10px;align-items:center}
+.brand i{width:26px;height:26px;border-radius:50%;background:conic-gradient(var(--cu) 0 33%,#e9d9b8 0 66%,#5fb3c0 0);display:inline-block}
+.nav{display:flex;gap:6px;flex-wrap:wrap}.nav a{text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px;color:#d6e8ea}.nav a:hover{background:#ffffff1a;color:#fff}
+.hero{background:var(--teal);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:600}
+.hero p.lead{font-size:18px;color:#d9ecee;max-width:34em;margin:16px 0 24px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:24px}
+.figs div{border-top:2px solid #ffffff40;padding-top:8px}.figs b{display:block;font:600 clamp(24px,3vw,32px)/1.1 Outfit;white-space:nowrap}.figs span{font-size:13px;color:#cfe3e5}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:10px;border:0;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.cu{background:var(--cu);color:#fff}.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+.flow{background:var(--deep);border-radius:18px;padding:clamp(16px,2.4vw,26px);box-shadow:0 24px 48px -24px #0009}
+.flow h3{font-size:15px;font-weight:500;color:#cfe3e5;margin-bottom:14px}
+.fh,.fr{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr);align-items:center}
+.fh{font-size:12px;color:#9fc6cc;margin-bottom:6px}
+.fr{margin:8px 0}
+.fr span{background:#ffffff12;border:1px solid #ffffff26;border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.25}
+.fr span.f{background:#ffffff1f}.fr span.o{background:#c8642d2e;border-color:#c8642d80;color:#ffe3d2}
+.fr em{height:2px;background:linear-gradient(90deg,#ffffff40,var(--cu));position:relative}
+.fr em::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left-color:var(--cu)}
+.note{font-size:13px;color:#a8cbd0;margin-top:12px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fr span{font-size:12.5px;padding:7px}}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand"><i aria-hidden="true"></i>PSD · Ras Al Khaimah Waste Investment Platform</div>
+  <nav class="nav scroll"><a href="#opportunities">Opportunities</a><a href="#why">Why RAK</a><a href="#process">How it works</a><a href="#terms">Terms</a><a href="#submit">Submit interest</a></nav>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>Build Ras Al Khaimah's circular economy with us</h1>
+    <p class="lead">The Public Services Department invites investors, operators, technology providers and local businesses to partner on dedicated waste streams, turning what the emirate throws away into fuel, materials and jobs.</p>
+    <div class="figs">
+      <div><b>~1.3m t</b><span>waste generated a year</span></div>
+      <div><b>80%</b><span>is construction waste and municipal solid waste</span></div>
+      <div><b id="oppCount">15</b><span>partnership opportunities</span></div>
+    </div>
+    <p style="margin:0 0 16px;font-size:14.5px;color:#ffe3d2"><b>Submission window closes <span class="closeDate"></span>, 23:59 UAE time.</b></p>
+    <div class="cta"><a class="btn cu" href="#submit">Submit your interest</a><a class="btn ghost" href="#opportunities">Browse opportunities</a></div>
+  </div>
+  <div class="flow" aria-label="How waste becomes value in Ras Al Khaimah">
+    <h3>From waste to value, made in RAK</h3>
+    <div class="fh"><span>Waste in</span><span></span><span>Facility</span><span></span><span>Value out</span></div>
+    <div class="fr"><span>Household &amp; commercial waste</span><em></em><span class="f">MRF + RDF plant</span><em></em><span class="o">Recyclables and fuel for cement kilns</span></div>
+    <div class="fr"><span>Construction &amp; demolition</span><em></em><span class="f">Crushing &amp; screening</span><em></em><span class="o">Recycled aggregate</span></div>
+    <div class="fr"><span>Paper, plastic, metal</span><em></em><span class="f">Sorting &amp; auction</span><em></em><span class="o">Raw material for industry</span></div>
+    <div class="fr"><span>Tyres, wood, used oil</span><em></em><span class="f">Shredding &amp; treatment</span><em></em><span class="o">Fuel, rubber, biodiesel</span></div>
+    <div class="fr"><span>Industrial waste</span><em></em><span class="f">Licensed treatment</span><em></em><span class="o">Safe, compliant disposal</span></div>
+    <p class="note">Figures are indicative, from the RAK Integrated Waste Management Strategy, and subject to feasibility studies.</p>
+  </div>
+</div></section>
+
+<style>
+.sec h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;margin-bottom:8px}
+.sec .sub{color:var(--mute);max-width:46em;margin:0 0 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.lot{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .2s,border-color .2s}
+.lot.sel{border-color:var(--cu);box-shadow:0 0 0 2px var(--cu)}
+.lot .tag{font-size:12.5px;color:var(--cu2);font-weight:600}
+.lot h3{font-size:21px;font-weight:600}
+.lot dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px}
+.lot dt{color:var(--mute)}.lot dd{margin:0}
+.lot p{margin:0;font-size:14.5px;color:var(--mute)}
+.lot .pick{margin-top:auto;align-self:flex-start;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--teal);background:transparent;color:var(--ink);font-weight:600;cursor:pointer}
+.lot.sel .pick{background:var(--cu);border-color:var(--cu);color:#fff}
+.picked{position:sticky;bottom:12px;margin-top:20px;display:none;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--deep);color:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 12px 28px -12px #0008}
+.picked.on{display:flex}
+</style>
+<section id="opportunities" class="sec band"><div class="wrap">
+  <h2>Opportunities by waste stream</h2>
+  <p class="sub">Each stream has its own partnership model. Select the ones you're interested in; they'll be added to your expression of interest.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter by partnership type"></div>
+  <div class="grid" id="grid"></div>
+  <div class="picked" id="picked"><span id="pickedTxt"></span><a class="btn cu" href="#submit">Continue to submission</a></div>
+</div></section>
+
+<style>
+.why{background:var(--sand)}
+.vp{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:8px}
+.vp div{border-top:3px solid var(--cu);padding-top:12px}.vp h3{font-size:19px;font-weight:600;margin-bottom:6px}.vp p{margin:0;color:var(--mute);font-size:15px}
+.steps{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font:600 16px Outfit;margin-bottom:10px}
+.steps b{display:block;font-family:Outfit;font-size:18px;margin-bottom:4px}.steps span{color:var(--mute);font-size:14.5px}
+</style>
+<section id="why" class="sec band why"><div class="wrap">
+  <h2>Why partner with PSD</h2>
+  <p class="sub">PSD controls the emirate's waste flows and is moving from paying to dispose of waste to building a market around it.</p>
+  <div class="vp">
+    <div><h3>Secure feedstock</h3><p>Long-term volume commitments from PSD, the emirate's waste authority, to make projects bankable.</p></div>
+    <div><h3>Ready offtakers</h3><p>Cement kilns for RDF, developers for recycled aggregate, local industry for recyclables.</p></div>
+    <div><h3>Land and access</h3><p>Sites next to PSD facilities, including the new Al Ghaaf landfill and Al Madfaq C&amp;D site.</p></div>
+    <div><h3>Clear deal structures</h3><p>JV, PPP, concession, offtake or service models, tested with the market before any tender.</p></div>
+    <div><h3>Local growth</h3><p>Contracts that open the value chain to RAK-based SMEs and create green jobs.</p></div>
+  </div>
+</div></section>
+
+<section id="process" class="sec band"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">Submitting interest is free and non-binding. It helps PSD shape projects the market can deliver.</p>
+  <ol class="steps">
+    <li><b>Submit interest</b><span>Tell us who you are, which streams you want to work on and how you'd like to partner.</span></li>
+    <li><b>Screening</b><span>PSD reviews submissions and contacts shortlisted parties.</span></li>
+    <li><b>NDA and data</b><span>Shortlisted parties sign an NDA and receive project data.</span></li>
+    <li><b>Market sounding</b><span>One-to-one meetings to test concepts, risks and deal structures.</span></li>
+    <li><b>Formal process</b><span>Projects move to a tender, PPP or concession under PSD's procurement rules.</span></li>
+  </ol>
+</div></section>
+
+<style>
+.formband{background:var(--sand)}
+.fwrap{max-width:760px;margin:0 auto}
+form{display:grid;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px)}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:14px}
+legend{font:600 20px Outfit;margin-bottom:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+label small{color:var(--mute);font-weight:400}
+input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{width:100%;min-height:44px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px}
+textarea{min-height:110px;resize:vertical}
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.checks label,.tick{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;background:var(--bg)}
+.checks input,.tick input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--cu);flex:none}
+.checks label:has(input:checked){border-color:var(--cu)}
+.req{color:var(--cu2)}
+.msg{border-radius:12px;padding:14px 16px;font-size:15px;display:none}
+.msg.on{display:block}.msg.ok{background:#1f7a4d1f;border:1px solid #1f7a4d}.msg.err{background:#c8642d1f;border:1px solid var(--cu)}
+.status{font-size:13px;color:var(--mute)}
+.copybox{display:none;gap:10px}.copybox.on{display:grid}
+.copybox pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;max-height:260px;overflow:auto;margin:0}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.termsbox{max-width:860px;margin:0 auto}
+.closure{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--deep);color:#fff;border-radius:14px;padding:14px 18px;margin:0 0 20px;font-size:15px}
+.closure b{color:#ffe3d2}
+.terms{counter-reset:t;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.terms details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 16px}
+.terms summary{cursor:pointer;font:600 17px Outfit;padding:14px 0;list-style-position:inside}
+.terms details[open] summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+.terms ol{margin:0 0 14px;padding-left:1.4em;display:grid;gap:6px;font-size:14.5px;color:var(--mute)}
+.terms ol ol{list-style:lower-alpha;margin:6px 0 0}
+.terms .hl{border-color:var(--cu)}
+</style>
+<section id="terms" class="sec band"><div class="termsbox">
+  <h2>Terms and conditions</h2>
+  <p class="sub">Version 1.0. Please read these terms before you submit. Submitting an expression of interest (EOI) means the submitting party (the "Applicant") accepts them.</p>
+  <div class="closure"><span>Submission window:</span><b>open now · closes <span class="closeDate"></span>, 23:59 UAE time</b></div>
+  <div class="terms">
+    <details open><summary>1. Purpose</summary><ol>
+      <li>This platform collects expressions of interest from investors, developers and operators in possible waste management projects in Ras Al Khaimah.</li>
+      <li>PSD will use the information received only to study and plan future development projects and opportunities, studied and developed by PSD.</li></ol></details>
+    <details open><summary>2. Non-binding nature</summary><ol>
+      <li>Submitting an EOI does not create any contract, agreement, partnership, commitment or obligation between PSD and the Applicant.</li>
+      <li>An EOI is not a bid, a tender, an offer or an acceptance of an offer.</li>
+      <li>PSD is not obliged to respond to, assess, shortlist or take forward any EOI.</li></ol></details>
+    <details open class="hl"><summary>3. Submission window</summary><ol>
+      <li>EOIs are accepted during a submission window that closes on <b class="closeDate"></b> at 23:59 UAE time (the "Closing Date").</li>
+      <li>PSD may extend, shorten, suspend or reopen the submission window at its sole discretion, and will publish any change on this platform.</li>
+      <li>PSD is not obliged to consider EOIs received or updated after the Closing Date.</li>
+      <li>The closing of the window does not oblige PSD to start any procurement, select any Applicant or proceed with any project, and creates no liability for PSD.</li>
+      <li>After the Closing Date, PSD may keep EOIs on record and consider them for future development projects and opportunities.</li></ol></details>
+    <details open><summary>4. No award, no obligation to proceed</summary><ol>
+      <li>Submitting an EOI does not give the Applicant any right, priority, preference or exclusivity in any future project, tender, concession or partnership.</li>
+      <li>PSD may at any time, at its sole discretion and without giving reasons, decide not to go ahead with any project or opportunity, or to change, suspend or cancel it.</li>
+      <li>PSD will award any future project only through the procurement process that applies, in line with the laws and regulations in force in Ras Al Khaimah and the UAE. Applicants may need to take part in that process separately.</li></ol></details>
+    <details open class="hl"><summary>5. No liability</summary><ol>
+      <li>PSD is not liable to the Applicant or any third party for any cost, expense, loss or damage arising from or connected with:
+        <ol><li>preparing or submitting an EOI;</li><li>any decision by PSD not to proceed with a project, not to award a project, or not to move forward with an investment;</li><li>any change, delay, suspension or cancellation of a project, an opportunity or the submission window;</li><li>the Applicant relying on any information published on this platform.</li></ol></li>
+      <li>The Applicant prepares and submits its EOI at its own cost and risk.</li></ol></details>
+    <details><summary>6. Information provided by PSD</summary><ol>
+      <li>Any information about waste streams, volumes, sites or opportunities that PSD provides is indicative and for information only. PSD gives no representation or warranty about its accuracy or completeness.</li>
+      <li>Applicants should carry out their own independent checks.</li></ol></details>
+    <details><summary>7. Use and confidentiality of information</summary><ol>
+      <li>PSD may use information submitted in an EOI for internal study, planning and preparing future projects, including sharing it with PSD's advisers, consultants and relevant Government entities of Ras Al Khaimah.</li>
+      <li>PSD will make reasonable efforts to keep commercially sensitive information confidential. Applicants should clearly state any information they consider confidential.</li>
+      <li>Submitting an EOI does not transfer any intellectual property rights.</li></ol></details>
+    <details><summary>8. Applicant's confirmation</summary><ol>
+      <li>The information submitted is accurate to the best of the Applicant's knowledge.</li>
+      <li>The person submitting the EOI is authorised to do so on the Applicant's behalf.</li>
+      <li>The Applicant has read, understood and accepted these terms and conditions, including the submission window.</li></ol></details>
+    <details><summary>9. Changes</summary><ol>
+      <li>PSD may change these terms and conditions at any time. The version published on this platform when the EOI is submitted applies.</li></ol></details>
+    <details><summary>10. Governing law</summary><ol>
+      <li>These terms and conditions are governed by the laws of the Emirate of Ras Al Khaimah and the applicable federal laws of the United Arab Emirates. The competent courts of Ras Al Khaimah have exclusive jurisdiction over any dispute.</li></ol></details>
+  </div>
+</div></section>
+
+<section id="submit" class="sec band formband"><div class="fwrap">
+  <h2>Submit your expression of interest</h2>
+  <p class="sub">Non-binding. You can update it until the submission window closes on <b class="closeDate"></b>, 23:59 UAE time. Fields marked <span class="req">*</span> are required.</p>
+  <form id="eoi" novalidate>
+    <fieldset><legend>About your organisation</legend>
+      <div class="two">
+        <label>Company name <span class="req">*</span><input type="text" id="company" required></label>
+        <label>Country of incorporation<input type="text" id="country"></label>
+      </div>
+      <div class="two">
+        <label>Type of organisation <span class="req">*</span>
+          <select id="otype" required><option value="">Choose…</option><option>Strategic operator</option><option>Financial investor / fund</option><option>Technology provider</option><option>Offtaker / industrial user</option><option>Local SME / contractor</option><option>Developer / EPC contractor</option><option>Other</option></select></label>
+        <label>Website<input type="url" id="website" placeholder="https://"></label>
+      </div>
+    </fieldset>
+    <fieldset><legend>Contact person</legend>
+      <div class="two">
+        <label>Full name <span class="req">*</span><input type="text" id="contact" required></label>
+        <label>Position<input type="text" id="position"></label>
+      </div>
+      <div class="two">
+        <label>Email <span class="req">*</span><input type="email" id="email" required></label>
+        <label>Phone<input type="tel" id="phone"></label>
+      </div>
+    </fieldset>
+    <fieldset><legend>Your interest</legend>
+      <div><div style="font-size:14px;font-weight:500;margin-bottom:8px">Waste streams <span class="req">*</span></div><div class="checks" id="streamChecks"></div></div>
+      <div><div style="font-size:14px;font-weight:500;margin-bottom:8px">Preferred partnership model</div><div class="checks" id="modelChecks"></div></div>
+      <div class="two">
+        <label>Indicative investment or contract size
+          <select id="size"><option value="">Choose…</option><option>Under AED 5m</option><option>AED 5–25m</option><option>AED 25–100m</option><option>Over AED 100m</option><option>Service / offtake only</option></select></label>
+        <label>Ready to start
+          <select id="ready"><option value="">Choose…</option><option>Within 6 months</option><option>6–12 months</option><option>12–24 months</option><option>Exploring</option></select></label>
+      </div>
+      <label>Relevant experience and references <small>Similar projects, capacities, countries</small><textarea id="experience"></textarea></label>
+      <label>Your proposed concept <small>What would you build or deliver, and what would you need from PSD?</small><textarea id="concept"></textarea></label>
+    </fieldset>
+    <label class="tick"><input type="checkbox" id="nda"> We are willing to sign a non-disclosure agreement to receive project data.</label>
+    <label class="tick"><input type="checkbox" id="consent" required> <span>We have read and accept the <a href="#terms">Terms and Conditions</a>. We understand this submission is non-binding, creates no obligation for PSD, and that PSD has no liability if no project is awarded or no investment proceeds. <span class="req">*</span></span></label>
+    <label class="tick"><input type="checkbox" id="closure" required> <span>We acknowledge and agree to the submission window, which closes on <b class="closeDate"></b> at 23:59 UAE time, and that PSD may extend, shorten or close it at its discretion. <span class="req">*</span></span></label>
+    <div class="msg" id="msg" role="status" aria-live="polite"></div>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="btn cu" type="submit" id="send">Submit expression of interest</button><span class="status" id="dbStatus">Connecting…</span></div>
+    <div class="copybox" id="copybox">
+      <p style="margin:0;font-size:14.5px">Online submission isn't available in this view. Copy your submission and email it to <b>ricardo.s@psd.rak.ae</b>.</p>
+      <pre id="copyText"></pre>
+      <button class="btn cu" type="button" id="copyBtn" style="justify-self:start">Copy submission</button>
+    </div>
+  </form>
+</div></section>
+
+<style>
+.admin{display:none}.admin.on{display:block}
+.admin table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+.admin th,.admin td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.admin th{font-weight:600;background:var(--sand)}
+.bars{display:grid;gap:6px;margin:12px 0 20px;max-width:640px}
+.bar{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--cu)}
+.bar b{text-align:right}
+footer{background:var(--deep);color:#cfe3e5;font-size:13.5px}footer p{margin:0 0 8px;max-width:70em}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.bar{grid-template-columns:minmax(0,9em) minmax(0,1fr) 2em}}
+</style>
+<section id="admin" class="sec band admin"><div class="wrap">
+  <h2>Submissions received</h2>
+  <p class="sub">Visible to PSD only. <span id="adminCount"></span></p>
+  <div class="bars" id="bars"></div>
+  <div style="display:flex;gap:10px;margin-bottom:12px"><button class="btn cu" type="button" id="csvBtn">Copy all as CSV</button><span class="status" id="csvStatus"></span></div>
+  <div class="scroll"><table class="stack" id="subs"><thead><tr><th>Company</th><th>Type</th><th>Contact</th><th>Streams</th><th>Model</th><th>Size</th><th>Updated</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p><b>Public Services Department – Government of Ras Al Khaimah · Waste Management and Environmental Services</b></p>
+  <p>Use of this platform is subject to the <a href="#terms">Terms and Conditions</a>. Information on this page is indicative and for market-sounding purposes only. It is not an offer, tender or commitment. Any partnership will follow PSD's procurement rules and applicable laws. Capacities are indicative and subject to feasibility studies.</p>
+</div></footer>
+
+<script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+{
+const OPPS=[
+ {id:'mrf',name:'MSW sorting and RDF facility',cat:'Infrastructure JV / PPP',scale:'New MRF line of ~170k t/yr plus an RDF plant',model:'Joint venture or PPP with PSD',offer:'Guaranteed MSW feedstock, site, RDF offtake to RAK cement kilns',status:'Feasibility study and market sounding'},
+ {id:'rdf',name:'RDF co-processing and offtake',cat:'Offtake',scale:'Full RDF output of the planned facility',model:'Long-term offtake agreement',offer:'Consistent RDF quality to an agreed specification',status:'MoUs with RAK cement producers in preparation'},
+ {id:'cdw',name:'Construction and demolition waste recycling',cat:'Infrastructure JV / PPP',scale:'~1m t stockpile and ~1,000 t/day at Al Madfaq; fixed plant of ~700k t/yr envisaged',model:'Processing fee, or minimum payment plus revenue share',offer:'Clean C&D feedstock, site access, offtake from developers',status:'Mobile crushing tender in preparation'},
+ {id:'ihw',name:'Industrial hazardous waste treatment',cat:'Infrastructure JV / PPP',scale:'Treatment facility of ~13k t/yr',model:'Joint venture',offer:'Regulated waste flows, licensing framework',status:'Partner selection to follow feasibility'},
+ {id:'wood',name:'Wood and green waste shredding',cat:'Offtake',scale:'Shredding and baling line of 5–10 t/hour',model:'Offtake agreement or operating partner',offer:'Wood and green waste received at PSD sites',status:'Open to proposals'},
+ {id:'tyres',name:'End-of-life tyres',cat:'Offtake',scale:'All tyres received at PSD landfill',model:'Direct sale or recycling partner',offer:'Steady tyre supply for crumb rubber or tyre-derived fuel',status:'Open to proposals'},
+ {id:'uco',name:'Used cooking oil collection and treatment',cat:'Concession',scale:'Emirate-wide UCO from restaurants and hotels',model:'Licensed concession with royalty to PSD',offer:'Licensing framework that channels UCO to licensed operators',status:'Concession model being set up'},
+ {id:'organics',name:'Hotel food waste: composters and digesters',cat:'Technology and services',scale:'4–5 star hotels first, then mid-size hotels',model:'Equipment supply and service to hotels',offer:'Regulatory push and hotel engagement by PSD',status:'Pilot with large hotels'},
+ {id:'rvm',name:'Reverse vending machines and recycling centres',cat:'Concession',scale:'~22 sites identified: malls, beaches, parks, fuel stations',model:'Concession or sponsorship',offer:'Public locations and awareness campaigns',status:'Open to proposals'},
+ {id:'recyclables',name:'Recyclables purchase',cat:'Offtake',scale:'Paper, plastic and metal from PSD sorting',model:'Bidding on PSD’s recyclables auction platform',offer:'Transparent online auctions',status:'Live: register as a bidder'},
+ {id:'ewaste',name:'E-waste and batteries',cat:'Technology and services',scale:'Emirate-wide collection and drop-off',model:'Treatment partnership',offer:'Collection network and drop-off days',status:'Partnership in place; complementary partners welcome'},
+ {id:'collection',name:'Commercial waste collection',cat:'Concession',scale:'Commercial and industrial generators across RAK',model:'Concession with service-level agreements',offer:'Defined zones, digital proof of service',status:'Model under study'},
+ {id:'digital',name:'Smart waste and e-manifest platform',cat:'Technology and services',scale:'Fleet GPS, bin RFID, weighbridges, tracking from producer to site',model:'Technology partnership or service contract',offer:'Pilot zones and integration with PSD operations',status:'Pilots under way'},
+ {id:'landfill',name:'Landfill operation and after-use',cat:'Infrastructure JV / PPP',scale:'New Al Ghaaf landfill; after-use of closed Al Jazeera site (e.g. solar)',model:'O&M contract or PPP',offer:'Sites and long-term contracts',status:'Al Ghaaf construction from 2027'},
+ {id:'sme',name:'Local SME services',cat:'Local SMEs',scale:'Transport, fleet maintenance, bins, sorting labour, uniforms, IT',model:'Subcontracts and framework agreements',offer:'Local-content scoring in PSD tenders',status:'Register to be contacted'}
+];
+const MODELS=['Joint venture','PPP / concession','BOO / BOT','Offtake agreement','Processing fee / service contract','Technology licence','Subcontract / supply','Open to discussion'];
+const CATS=['All',...new Set(OPPS.map(o=>o.cat))];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const sel=new Set();let cat='All';
+const CLOSE=new Date('2027-03-31T23:59:59+04:00'),CLOSE_LABEL='31 March 2027',TERMS_V='1.0';
+const isClosed=()=>Date.now()>CLOSE.getTime();
+document.querySelectorAll('.closeDate').forEach(e=>e.textContent=CLOSE_LABEL);
+$('oppCount').textContent=OPPS.length;
+
+function renderFilters(){$('filters').innerHTML=CATS.map(c=>`<button type="button" class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}
+function renderGrid(){
+  $('grid').innerHTML=OPPS.filter(o=>cat==='All'||o.cat===cat).map(o=>`<article class="lot${sel.has(o.id)?' sel':''}" data-id="${o.id}">
+   <span class="tag">${esc(o.cat)}</span><h3>${esc(o.name)}</h3>
+   <dl><dt>Scale</dt><dd>${esc(o.scale)}</dd><dt>Model</dt><dd>${esc(o.model)}</dd><dt>PSD offers</dt><dd>${esc(o.offer)}</dd></dl>
+   <p>Status: ${esc(o.status)}</p>
+   <button type="button" class="pick" aria-pressed="${sel.has(o.id)}">${sel.has(o.id)?'Selected ✓':'Add to my interest'}</button></article>`).join('');
+  const n=sel.size;$('picked').classList.toggle('on',n>0);$('pickedTxt').textContent=n+(n===1?' stream selected':' streams selected');
+}
+function renderChecks(){
+  $('streamChecks').innerHTML=OPPS.map(o=>`<label><input type="checkbox" name="stream" value="${o.id}"${sel.has(o.id)?' checked':''}> ${esc(o.name)}</label>`).join('');
+  $('modelChecks').innerHTML=MODELS.map(m=>`<label><input type="checkbox" name="model" value="${esc(m)}"> ${esc(m)}</label>`).join('');
+}
+function syncChecks(){document.querySelectorAll('input[name=stream]').forEach(i=>i.checked=sel.has(i.value))}
+$('filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;renderFilters();renderGrid()});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;const id=b.closest('.lot').dataset.id;sel.has(id)?sel.delete(id):sel.add(id);renderGrid();syncChecks()});
+$('streamChecks').addEventListener('change',e=>{const i=e.target;if(i.name!=='stream')return;i.checked?sel.add(i.value):sel.delete(i.value);renderGrid()});
+renderFilters();renderGrid();renderChecks();
+
+const F=['company','country','otype','website','contact','position','email','phone','size','ready','experience','concept'];
+function collect(){const d={};F.forEach(k=>d[k]=$(k).value.trim());d.streams=[...sel];d.models=[...document.querySelectorAll('input[name=model]:checked')].map(i=>i.value);d.nda=$('nda').checked;d.consent=$('consent').checked;d.closure=$('closure').checked;d.termsVersion=TERMS_V;return d}
+function fill(d){F.forEach(k=>{if(d[k]!=null)$(k).value=d[k]});sel.clear();(d.streams||[]).forEach(s=>sel.add(s));document.querySelectorAll('input[name=model]').forEach(i=>i.checked=(d.models||[]).includes(i.value));$('nda').checked=!!d.nda;$('consent').checked=!!d.consent;$('closure').checked=!!d.closure;renderGrid();syncChecks()}
+function show(t,cls){const m=$('msg');m.textContent=t;m.className='msg on '+cls}
+const name=id=>OPPS.find(o=>o.id===id)?.name||id;
+function asText(d){return `Expression of interest – RAK Waste Investment Platform
+Company: ${d.company}
+Country: ${d.country}
+Type: ${d.otype}
+Website: ${d.website}
+Contact: ${d.contact} (${d.position})
+Email: ${d.email}  Phone: ${d.phone}
+Streams: ${d.streams.map(name).join('; ')}
+Partnership model: ${d.models.join('; ')}
+Indicative size: ${d.size}
+Ready to start: ${d.ready}
+Experience: ${d.experience}
+Concept: ${d.concept}
+Willing to sign NDA: ${d.nda?'Yes':'No'}
+Terms and Conditions (v${TERMS_V}) accepted: ${d.consent?'Yes':'No'}
+Submission window (closes ${CLOSE_LABEL}) acknowledged: ${d.closure?'Yes':'No'}`}
+if(isClosed()){$('send').disabled=true;$('send').textContent='Submission window closed';show('The submission window closed on '+CLOSE_LABEL+'. PSD is no longer accepting expressions of interest through this platform.','err')}
+
+let db=null,uid=null,existed=false;
+const timer=setTimeout(()=>{if(!db)$('dbStatus').textContent='Online submission unavailable here; you can copy your submission instead.'},10000);
+(async()=>{
+  try{
+    if(!window.claude||!window.claude.use){throw 0}
+    const [d,u]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
+    if(!d||!u){throw 0}
+    uid=await u.id();db=d;clearTimeout(timer);
+    $('dbStatus').textContent='Your submission is saved securely to PSD.';
+    try{const s=await db.collection('eoi').doc(uid).get();if(s.exists){existed=true;fill(s.data());$('send').textContent='Update expression of interest';$('dbStatus').textContent='You submitted before. Edit and update below.'}}catch(e){}
+    loadAdmin();
+  }catch(e){clearTimeout(timer);$('dbStatus').textContent='Online submission unavailable here; you can copy your submission instead.'}
+})();
+
+$('eoi').addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(isClosed()){show('The submission window closed on '+CLOSE_LABEL+'. PSD is no longer accepting expressions of interest through this platform.','err');return}
+  const d=collect();
+  const miss=[];if(!d.company)miss.push('company name');if(!d.otype)miss.push('type of organisation');if(!d.contact)miss.push('contact name');if(!/^\S+@\S+\.\S+$/.test(d.email))miss.push('a valid email');if(!d.streams.length)miss.push('at least one waste stream');if(!d.consent)miss.push('acceptance of the Terms and Conditions');if(!d.closure)miss.push('acknowledgement of the submission window');
+  if(miss.length){show('Please add '+miss.join(', ')+'.','err');return}
+  if(!db||!uid){$('copyText').textContent=asText(d);$('copybox').classList.add('on');show('Ready to copy. Online submission is not available in this view.','err');return}
+  $('send').disabled=true;
+  try{const now=new Date().toISOString();d.updatedAt=now;d.acceptedAt=now;d.submittedAt=d.submittedAt||now;
+    await db.collection('eoi').doc(uid).set(d);existed=true;$('send').textContent='Update expression of interest';
+    show('Thank you. Your expression of interest has been received by PSD. You can update it here at any time.','ok');loadAdmin();
+  }catch(err){$('copyText').textContent=asText(d);$('copybox').classList.add('on');show('We could not save online. Please copy your submission and email it instead.','err')}
+  $('send').disabled=false;
+});
+$('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('copyText').textContent);$('copyBtn').textContent='Copied ✓'}catch(e){$('copyBtn').textContent='Select the text above to copy'}});
+
+let rows=[];
+async function loadAdmin(){
+  if(!db)return;
+  try{const snap=await db.collection('eoi').get();rows=snap.docs.map(s=>s.data());}catch(e){return}
+  $('admin').classList.add('on');
+  $('adminCount').textContent=rows.length+(rows.length===1?' submission.':' submissions.');
+  const cnt={};rows.forEach(r=>(r.streams||[]).forEach(s=>cnt[s]=(cnt[s]||0)+1));
+  const max=Math.max(1,...Object.values(cnt));
+  $('bars').innerHTML=Object.keys(cnt).length?OPPS.filter(o=>cnt[o.id]).sort((a,b)=>cnt[b.id]-cnt[a.id]).map(o=>`<div class="bar"><span>${esc(o.name)}</span><i style="width:${cnt[o.id]/max*100}%"></i><b>${cnt[o.id]}</b></div>`).join(''):'<p class="status">No submissions yet.</p>';
+  rows.sort((a,b)=>String(b.updatedAt).localeCompare(String(a.updatedAt)));
+  document.querySelector('#subs tbody').innerHTML=rows.map(r=>`<tr><td><b>${esc(r.company)}</b><br>${esc(r.country)}</td><td>${esc(r.otype)}</td><td>${esc(r.contact)}<br>${esc(r.email)}<br>${esc(r.phone)}</td><td>${esc((r.streams||[]).map(name).join('; '))}</td><td>${esc((r.models||[]).join('; '))}</td><td>${esc(r.size)}</td><td>${esc(String(r.updatedAt||'').slice(0,10))}</td></tr>`).join('');
+}
+$('csvBtn').addEventListener('click',async()=>{
+  const cols=['company','country','otype','website','contact','position','email','phone','streams','models','size','ready','experience','concept','nda','consent','closure','termsVersion','acceptedAt','updatedAt'];
+  const q=v=>'"'+String(Array.isArray(v)?v.map(name).join('; '):v??'').replace(/"/g,'""')+'"';
+  const csv=[cols.join(','),...rows.map(r=>cols.map(c=>q(c==='models'?(r.models||[]).join('; '):r[c])).join(','))].join('\n');
+  try{await navigator.clipboard.writeText(csv);$('csvStatus').textContent='Copied. Paste into Excel.'}catch(e){$('csvStatus').textContent='Copy was blocked by the browser.'}
+});
+}
+</script>
+</body>
+</html>
