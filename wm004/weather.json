@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09 20:00",
+ "asof": "2026-12-09 20:34",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2448,38 +2448,34 @@
   }
  ],
  "ncm": {
-  "level": "yellow",
+  "level": "none",
   "levels": {
-   "rain": "yellow",
+   "rain": "none",
    "fog": "none",
-   "dust": "yellow"
+   "dust": "none"
   },
-  "levelAtReading": "yellow",
+  "levelAtReading": "none",
   "levelsAtReading": {
-   "rain": "yellow",
+   "rain": "none",
    "fog": "none",
-   "dust": "yellow"
+   "dust": "none"
   },
-  "levelInForce": "yellow",
+  "levelInForce": "none",
   "levelsInForce": {
-   "rain": "yellow",
+   "rain": "none",
    "fog": "none",
-   "dust": "yellow"
+   "dust": "none"
   },
   "inForce": [
-   "2713",
-   "2715",
-   "2719"
+   "2713"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 09 Dec 19:59, list 1.76 h old.",
+  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 09 Dec 20:33, list 0.56 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-09 19:59",
+  "asof": "2026-12-09 20:33",
   "ageHours": 0.02,
   "hazard": [
-   "dust",
-   "rain",
    "sea",
    "wind"
   ],
@@ -2488,25 +2484,25 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-09 20:00",
+  "refreshed": "2026-12-09 20:34",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
    "highest": "orange",
-   "count": 6,
+   "count": 3,
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 1.76,
+   "listAgeH": 0.56,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-09T15:59:37Z",
+    "lastOk": "2026-12-09T16:33:40Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-09 19:59; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-09 20:33; it reads the list and the ticker every 30 minutes"
  }
 }
