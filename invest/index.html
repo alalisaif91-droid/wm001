@@ -298,6 +298,26 @@ footer{background:var(--deep);color:#cfe3e5;font-size:13.5px}footer p{margin:0 0
   <p>Use of this platform is subject to the <a href="#terms">Terms and Conditions</a>. Information on this page is indicative and for market-sounding purposes only. It is not an offer, tender or commitment. Any partnership will follow PSD's procurement rules and applicable laws. Capacities are indicative and subject to feasibility studies.</p>
 </div></footer>
 
+<!-- __EOIDB_START__ online records for the public link: the page talks to window.claude; outside Claude this block supplies it -->
+<script>
+if(!window.claude){(()=>{
+  const API='https://wvrydjupojjqilowbvnb.supabase.co/rest/v1/rpc/',KEY='sb_publishable_bISO20ptoG9lA-g6w6D3vw_k30ytU-C',LS='rak_eoi_key_v1';
+  const rpc=async(fn,body)=>{
+    const r=await fetch(API+fn,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify(body)});
+    if(!r.ok){let m='Save failed';try{m=(await r.json()).message||m}catch(e){}throw new Error(m)}
+    return r.json();
+  };
+  let key=null;try{key=localStorage.getItem(LS)}catch(e){}
+  let known=!!key;if(!key)key=crypto.randomUUID();
+  const doc=id=>({
+    get:async()=>{if(!known)return{exists:false,data:()=>null};const d=await rpc('invest_eoi_get',{p_key:id});return{exists:!!d,data:()=>d}},
+    set:async d=>{const r=await rpc('invest_eoi_submit',{p_key:id,p_data:d});d.ref=r.ref;known=true;try{localStorage.setItem(LS,id)}catch(e){}}
+  });
+  const db={collection:()=>({doc,get:async()=>{throw new Error('not available on the public link')}})};
+  window.claude={use:async n=>n==='user'?{id:async()=>key}:n==='db'?db:null};
+})()}
+</script>
+<!-- __EOIDB_END__ -->
 <script>
 new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
 {
@@ -379,7 +399,7 @@ const timer=setTimeout(()=>{if(!db)$('dbStatus').textContent='Online submission 
     if(!d||!u){throw 0}
     uid=await u.id();db=d;clearTimeout(timer);
     $('dbStatus').textContent='Your submission is saved securely to PSD.';
-    try{const s=await db.collection('eoi').doc(uid).get();if(s.exists){existed=true;fill(s.data());$('send').textContent='Update expression of interest';$('dbStatus').textContent='You submitted before. Edit and update below.'}}catch(e){}
+    try{const s=await db.collection('eoi').doc(uid).get();if(s.exists){existed=true;fill(s.data());$('send').textContent='Update expression of interest';$('dbStatus').textContent='You submitted before'+(s.data().ref?' (reference '+s.data().ref+')':'')+'. Edit and update below.'}}catch(e){}
     loadAdmin();
   }catch(e){clearTimeout(timer);$('dbStatus').textContent='Online submission unavailable here; you can copy your submission instead.'}
 })();
@@ -394,7 +414,7 @@ $('eoi').addEventListener('submit',async e=>{
   $('send').disabled=true;
   try{const now=new Date().toISOString();d.updatedAt=now;d.acceptedAt=now;d.submittedAt=d.submittedAt||now;
     await db.collection('eoi').doc(uid).set(d);existed=true;$('send').textContent='Update expression of interest';
-    show('Thank you. Your expression of interest has been received by PSD. You can update it here at any time.','ok');loadAdmin();
+    show('Thank you. Your expression of interest has been received by PSD.'+(d.ref?' Your reference number is '+d.ref+'.':'')+' You can update it here at any time.','ok');loadAdmin();
   }catch(err){$('copyText').textContent=asText(d);$('copybox').classList.add('on');show('We could not save online. Please copy your submission and email it instead.','err')}
   $('send').disabled=false;
 });
