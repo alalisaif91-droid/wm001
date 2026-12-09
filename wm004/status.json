@@ -1,8 +1,8 @@
 {
- "written": "2026-12-09 20:00",
+ "written": "2026-12-09 21:00",
  "tz": "Asia/Dubai",
- "stage": "Enhanced watch",
- "stageWhy": "The weather alone under the plan triggers: NCM rain colour in force (Reported, official)",
+ "stage": "Routine readiness",
+ "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
  "feedAsof": "2026-12-09 08:18",
  "modelLevel": "none",
@@ -12,17 +12,16 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "yellow",
-  "text": "NCM warning 2719, yellow, dust, rain, wind, from 2026-12-09 14:15 to 2026-12-09 20:00, RAK touched. Read by the NCM live reader.",
-  "asof": "2026-12-09 14:22",
+  "level": "none",
+  "text": "NCM warning 2731, yellow, sea, wind, from 2026-12-09 20:00 to 2026-12-12 06:00, RAK not touched. Read by the NCM live reader.",
+  "asof": "2026-12-09 18:53",
   "levels": {
-   "rain": "yellow",
+   "rain": "none",
    "fog": "none",
-   "dust": "yellow"
+   "dust": "none"
   },
   "hazard": [
-   "dust",
-   "rain",
+   "sea",
    "wind"
   ],
   "by": "live reader",
@@ -87,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-09 19:47",
+  "captured": "2026-12-09 20:47",
   "total": 109,
   "standby": 65,
   "working": 0,
@@ -102,10 +101,10 @@
  "console": "https://alalisaif91-droid.github.io/wm001/wm004/console/",
  "hazards": {
   "rain": {
-   "level": "watch",
+   "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
-   "ncm": "yellow",
+   "ncm": "none",
    "stationRainNow": false,
    "proposedVote": {
     "level": "none",
@@ -128,22 +127,22 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 5.6,
+  "ageHours": 2.1,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 1.2,
+  "warningsAgeHours": 2.1,
   "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-09 19:50",
-  "lastGoodAsof": "2026-12-09 19:50",
+  "lastRun": "2026-12-09 20:35",
+  "lastGoodAsof": "2026-12-09 20:35",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 0,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 1.0
+  "ncmWarningsReadingAgeHours": 1.7
  }
 }
