@@ -1,0 +1,19 @@
+# Keeps the submissions database of the investment page awake. A free Supabase project pauses after about a week
+# without a request, and a paused database would turn every submission into the copy and email fallback.
+# The job asks for a record that does not exist: it reads nothing and writes nothing.
+name: Invest database keep awake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */8 * * *'
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Ask the database for a record that does not exist
+        run: |
+          C=$(curl -s -o /tmp/r -w '%{http_code}' -X POST 'https://wvrydjupojjqilowbvnb.supabase.co/rest/v1/rpc/invest_eoi_get' -H 'apikey: sb_publishable_bISO20ptoG9lA-g6w6D3vw_k30ytU-C' -H 'Content-Type: application/json' -d '{"p_key":"00000000-0000-4000-8000-000000000000"}')
+          echo "HTTP $C: $(cat /tmp/r)"
+          test "$C" = "200"

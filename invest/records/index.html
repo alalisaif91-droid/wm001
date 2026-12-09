@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>RAK Waste Investment Platform · Records</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f2,#0b1a1e);--ink:light-dark(#10262b,#e6eeed);--mute:light-dark(#4b6065,#9db1b4);--teal:#0d4f5c;--deep:#08363f;--sand:light-dark(#f1e7d4,#152a2f);--card:light-dark(#ffffff,#11262b);--line:light-dark(#ddd3c0,#27403f);--cu:#c8642d;--cu2:light-dark(#a9501f,#e98a52);--ok:#1f7a4d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.1;margin:0}
+button,input{font:inherit}
+.top{background:var(--deep);color:#fff;padding:14px max(5vw,16px)}
+.top .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{font-family:Outfit;font-weight:600;font-size:17px;display:flex;gap:10px;align-items:center}
+.brand i{width:26px;height:26px;border-radius:50%;background:conic-gradient(var(--cu) 0 33%,#e9d9b8 0 66%,#5fb3c0 0);display:inline-block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:10px;border:0;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.cu{background:var(--cu);color:#fff}.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--teal)}
+.top .btn.line{color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+.btn:disabled{opacity:.6;cursor:default}
+.btn:focus-visible,input:focus-visible,tr:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+.gate{max-width:460px;margin:8vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,32px);display:grid;gap:14px}
+.gate h1{font-size:26px;font-weight:600}
+.gate p{margin:0;color:var(--mute);font-size:15px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input[type=password],input[type=search]{width:100%;min-height:44px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px}
+.msg{border-radius:12px;padding:12px 14px;font-size:15px;display:none}
+.msg.on{display:block}.msg.ok{background:#1f7a4d1f;border:1px solid var(--ok)}.msg.err{background:#c8642d1f;border:1px solid var(--cu)}
+.hide{display:none!important}
+h2{font-size:clamp(24px,3vw,34px);font-weight:600}
+.sub{color:var(--mute);margin:6px 0 20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:24px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.tile b{display:block;font:600 30px/1.1 Outfit}.tile span{font-size:13.5px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-bottom:24px}
+.cols h3{font-size:18px;font-weight:600;margin-bottom:10px}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--cu)}.bar b{text-align:right}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.tools input{flex:1 1 240px;max-width:380px}
+.status{font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--sand);white-space:nowrap}
+tbody tr.row{cursor:pointer}tbody tr.row:hover{background:#c8642d14}
+td.ref{font-weight:600;white-space:nowrap}
+tr.detail td{background:var(--bg)}
+.dl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:6px 14px;margin:0;max-width:900px}
+.dl dt{color:var(--mute)}.dl dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{padding:28px;text-align:center;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><i aria-hidden="true"></i>PSD · Ras Al Khaimah Waste Investment Platform · Records</div>
+  <button class="btn line hide" type="button" id="lock">Lock</button>
+</div></header>
+
+<main class="band"><div class="wrap">
+
+  <form class="gate hide" id="setup" autocomplete="off">
+    <h1>Set the records access code</h1>
+    <p>This link works once. Choose a code of at least 12 characters. PSD staff will type it to open the submissions.</p>
+    <label>New access code<input type="password" id="new1" minlength="12" required autocomplete="new-password"></label>
+    <label>Type it again<input type="password" id="new2" minlength="12" required autocomplete="new-password"></label>
+    <div class="msg" id="setupMsg" role="status" aria-live="polite"></div>
+    <button class="btn cu" type="submit" id="setupBtn">Set access code</button>
+  </form>
+
+  <form class="gate hide" id="gate" autocomplete="off">
+    <h1>Submissions received</h1>
+    <p>For PSD staff only. Enter the records access code.</p>
+    <label>Access code<input type="password" id="code" required autocomplete="off"></label>
+    <div class="msg" id="gateMsg" role="status" aria-live="polite"></div>
+    <button class="btn cu" type="submit" id="gateBtn">Open records</button>
+  </form>
+
+  <section class="hide" id="records">
+    <h2>Submissions received</h2>
+    <p class="sub" id="asOf"></p>
+    <div class="tiles" id="tiles"></div>
+    <div class="cols">
+      <div><h3>Interest by waste stream</h3><div class="bars" id="byStream"></div></div>
+      <div><h3>By type of organisation</h3><div class="bars" id="byType"></div></div>
+    </div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search company, contact, reference" aria-label="Search submissions">
+      <button class="btn cu" type="button" id="csv">Download for Excel</button>
+      <button class="btn line" type="button" id="refresh">Refresh</button>
+      <span class="status" id="toolStatus"></span>
+    </div>
+    <div class="scroll"><table id="tbl"><thead><tr><th>Reference</th><th>Company</th><th>Type</th><th>Contact</th><th>Streams</th><th>Model</th><th>Size</th><th>Received</th><th>Updated</th></tr></thead><tbody></tbody></table></div>
+    <p class="status" style="margin-top:10px">Select a row to read the full submission.</p>
+  </section>
+
+</div></main>
+
+<script>
+{
+const API='https://wvrydjupojjqilowbvnb.supabase.co/rest/v1/rpc/',KEY='sb_publishable_bISO20ptoG9lA-g6w6D3vw_k30ytU-C';
+const STREAMS={mrf:'MSW sorting and RDF facility',rdf:'RDF co-processing and offtake',cdw:'Construction and demolition waste recycling',ihw:'Industrial hazardous waste treatment',wood:'Wood and green waste shredding',tyres:'End-of-life tyres',uco:'Used cooking oil collection and treatment',organics:'Hotel food waste: composters and digesters',rvm:'Reverse vending machines and recycling centres',recyclables:'Recyclables purchase',ewaste:'E-waste and batteries',collection:'Commercial waste collection',digital:'Smart waste and e-manifest platform',landfill:'Landfill operation and after-use',sme:'Local SME services'};
+const REFUSED={trap:'trap field filled',token:'no valid form token',fast:'submitted too quickly',proof:'form check failed',address_limit:'address daily limit',email_limit:'email limit',global_limit:'hourly limit',limit:'update limit'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sname=id=>STREAMS[id]||id;
+const day=t=>{if(!t)return'';const d=new Date(t);return isNaN(d)?'':d.toLocaleString('en-GB',{timeZone:'Asia/Dubai',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})};
+const rpc=async(fn,body)=>{const r=await fetch(API+fn,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify(body)});if(!r.ok)throw new Error('The records service did not answer. Try again.');return r.json()};
+const say=(el,t,cls)=>{el.textContent=t;el.className='msg on '+cls};
+
+let code=null,rows=[],open=null;
+const m=/[#&]setup=([A-Za-z0-9_-]{20,200})/.exec(location.hash);
+const setupToken=m?m[1]:null;
+if(setupToken){try{history.replaceState(null,'',location.pathname)}catch(e){}$('setup').classList.remove('hide')}else $('gate').classList.remove('hide');
+
+$('setup').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const a=$('new1').value,b=$('new2').value;
+  if(a.length<12){say($('setupMsg'),'Use at least 12 characters.','err');return}
+  if(a!==b){say($('setupMsg'),'The two entries do not match.','err');return}
+  $('setupBtn').disabled=true;
+  try{const r=await rpc('invest_admin_setup',{p_setup:setupToken,p_code:a});
+    if(!r.ok){say($('setupMsg'),r.message||'Could not set the code.','err')}
+    else{$('new1').value=$('new2').value='';$('setup').classList.add('hide');$('gate').classList.remove('hide');say($('gateMsg'),'Access code set. Enter it to open the records.','ok');$('code').focus()}
+  }catch(err){say($('setupMsg'),err.message,'err')}
+  $('setupBtn').disabled=false;
+});
+
+async function load(c){
+  const r=await rpc('invest_admin_list',{p_code:c});
+  if(!r.ok)throw new Error(r.message||'Could not open the records.');
+  code=c;rows=r.rows||[];render(r);
+}
+$('gate').addEventListener('submit',async e=>{
+  e.preventDefault();$('gateBtn').disabled=true;
+  try{await load($('code').value);$('code').value='';$('gate').classList.add('hide');$('records').classList.remove('hide');$('lock').classList.remove('hide')}
+  catch(err){say($('gateMsg'),err.message,'err')}
+  $('gateBtn').disabled=false;
+});
+$('lock').addEventListener('click',()=>{code=null;rows=[];document.querySelector('#tbl tbody').innerHTML='';$('records').classList.add('hide');$('lock').classList.add('hide');$('gate').classList.remove('hide');$('gateMsg').className='msg'});
+$('refresh').addEventListener('click',async()=>{$('toolStatus').textContent='Refreshing…';try{await load(code);$('toolStatus').textContent='Up to date.'}catch(err){$('toolStatus').textContent=err.message}});
+$('q').addEventListener('input',()=>table());
+
+function bars(el,counts,label){
+  const keys=Object.keys(counts).sort((a,b)=>counts[b]-counts[a]);const max=Math.max(1,...Object.values(counts));
+  el.innerHTML=keys.length?keys.map(k=>`<div class="bar"><span>${esc(label(k))}</span><i style="width:${counts[k]/max*100}%"></i><b>${counts[k]}</b></div>`).join(''):'<p class="status">No submissions yet.</p>';
+}
+function render(r){
+  $('asOf').textContent='Read from the database at '+day(r.generatedAt)+' UAE time. Visible only with the access code.';
+  const now=Date.now(),week=rows.filter(x=>now-new Date(x.submittedAt)<7*864e5).length,nda=rows.filter(x=>x.nda).length;
+  const why=Object.entries(r.refused||{}).map(([k,n])=>n+' '+(REFUSED[k]||k)).join(', ');
+  $('tiles').innerHTML=[[rows.length,'submissions on record'],[week,'received in the last 7 days'],[nda,'willing to sign an NDA'],[r.refused24h??0,'attempts refused in the last 24 hours'+(why?': '+why:'')]].map(([n,t])=>`<div class="tile"><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join('');
+  const cs={},ct={};rows.forEach(x=>{(x.streams||[]).forEach(s=>cs[s]=(cs[s]||0)+1);ct[x.otype]=(ct[x.otype]||0)+1});
+  bars($('byStream'),cs,sname);bars($('byType'),ct,k=>k);
+  table();
+}
+function table(){
+  const q=$('q').value.trim().toLowerCase();
+  const list=rows.filter(x=>!q||[x.ref,x.company,x.contact,x.email,x.country,x.otype].some(v=>String(v||'').toLowerCase().includes(q)));
+  const tb=document.querySelector('#tbl tbody');
+  if(!list.length){tb.innerHTML=`<tr><td colspan="9" class="empty">${rows.length?'No submission matches the search.':'No submissions yet.'}</td></tr>`;return}
+  tb.innerHTML=list.map(x=>`<tr class="row" tabindex="0" data-id="${esc(x.id)}" aria-expanded="${open===x.id}"><td class="ref">${esc(x.ref)}</td><td><b>${esc(x.company)}</b><br>${esc(x.country)}</td><td>${esc(x.otype)}</td><td>${esc(x.contact)}<br>${esc(x.email)}<br>${esc(x.phone)}</td><td>${esc((x.streams||[]).map(sname).join('; '))}</td><td>${esc((x.models||[]).join('; '))}</td><td>${esc(x.size)}</td><td>${esc(day(x.submittedAt))}</td><td>${esc(x.updates?day(x.updatedAt)+' ('+x.updates+')':'')}</td></tr>`+(open===x.id?`<tr class="detail"><td colspan="9"><dl class="dl">${[['Reference',x.ref],['Company',x.company],['Country of incorporation',x.country],['Type of organisation',x.otype],['Website',x.website],['Contact person',x.contact],['Position',x.position],['Email',x.email],['Phone',x.phone],['Waste streams',(x.streams||[]).map(sname).join('\n')],['Partnership model',(x.models||[]).join('\n')],['Indicative size',x.size],['Ready to start',x.ready],['Experience and references',x.experience],['Proposed concept',x.concept],['Willing to sign an NDA',x.nda?'Yes':'No'],['Terms accepted','Yes, version '+(x.termsVersion||'')+', '+day(x.acceptedAt)],['Submission window acknowledged',x.closure?'Yes':'No'],['First received',day(x.submittedAt)],['Last updated',day(x.updatedAt)+' ('+x.updates+' updates)']].map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></td></tr>`:'')).join('');
+}
+const toggle=tr=>{const id=Number(tr.dataset.id);open=open===id?null:id;table()};
+document.querySelector('#tbl tbody').addEventListener('click',e=>{const tr=e.target.closest('tr.row');if(tr&&!getSelection().toString())toggle(tr)});
+document.querySelector('#tbl tbody').addEventListener('keydown',e=>{const tr=e.target.closest('tr.row');if(tr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggle(tr)}});
+
+$('csv').addEventListener('click',()=>{
+  const cols=[['ref','Reference'],['company','Company'],['country','Country'],['otype','Type'],['website','Website'],['contact','Contact'],['position','Position'],['email','Email'],['phone','Phone'],['streams','Waste streams'],['models','Partnership model'],['size','Indicative size'],['ready','Ready to start'],['experience','Experience'],['concept','Concept'],['nda','NDA'],['consent','Terms accepted'],['closure','Window acknowledged'],['termsVersion','Terms version'],['submittedAt','First received (UAE)'],['acceptedAt','Terms accepted at (UAE)'],['updatedAt','Last updated (UAE)'],['updates','Updates']];
+  const val=(x,k)=>k==='streams'?(x.streams||[]).map(sname).join('; '):k==='models'?(x.models||[]).join('; '):/At$/.test(k)?day(x[k]):typeof x[k]==='boolean'?(x[k]?'Yes':'No'):x[k]??'';
+  /* A cell that starts like a formula is written as text, so a submitted value can never run in Excel. */
+  const cell=v=>{let s=String(v);if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+  const out=[cols.map(c=>cell(c[1])).join(','),...rows.slice().sort((a,b)=>a.id-b.id).map(x=>cols.map(c=>cell(val(x,c[0]))).join(','))].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+out],{type:'text/csv;charset=utf-8'}));
+  a.download='RAK-EOI-records-'+new Date().toISOString().slice(0,10)+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+  $('toolStatus').textContent=rows.length+(rows.length===1?' record downloaded.':' records downloaded.');
+});
+}
+</script>
+</body>
+</html>
