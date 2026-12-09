@@ -302,16 +302,61 @@ footer{background:var(--deep);color:#cfe3e5;font-size:13.5px}footer p{margin:0 0
 <script>
 if(!window.claude){(()=>{
   const API='https://wvrydjupojjqilowbvnb.supabase.co/rest/v1/rpc/',KEY='sb_publishable_bISO20ptoG9lA-g6w6D3vw_k30ytU-C',LS='rak_eoi_key_v1';
+  const UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   const rpc=async(fn,body)=>{
     const r=await fetch(API+fn,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify(body)});
     if(!r.ok){let m='Save failed';try{m=(await r.json()).message||m}catch(e){}throw new Error(m)}
     return r.json();
   };
-  let key=null;try{key=localStorage.getItem(LS)}catch(e){}
-  let known=!!key;if(!key)key=crypto.randomUUID();
+
+  /* Who is this: a personal link (#k=...) first, then the key this browser saved after its own submission. */
+  let key=null,known=false;
+  const m=/[#&]k=([0-9a-f-]{36})/i.exec(location.hash);
+  if(m&&UUID.test(m[1])){key=m[1].toLowerCase();known=true;try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+  if(!key){try{key=localStorage.getItem(LS)}catch(e){}if(key&&UUID.test(key))known=true;else key=crypto.randomUUID()}
+  const keep=()=>{try{localStorage.setItem(LS,key)}catch(e){}};
+
+  /* Form token: asked for at the first touch of the page, solved in the background, single use. */
+  let tk=null;
+  const solve=async salt=>{const enc=new TextEncoder();for(let n=0;;n++){
+    const h=new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(salt+':'+n)));
+    if(h[0]===0&&h[1]===0)return String(n);
+    if(n%1500===0)await new Promise(r=>setTimeout(r))}};
+  const fresh=()=>{const p=(async()=>{
+      const t=await rpc('invest_eoi_token',{});if(!t.ok)throw new Error(t.message||'Save failed');
+      const ready=Date.now()+(t.wait||5)*1000+500;
+      return{token:t.token,nonce:await solve(t.salt),ready}})();
+    p.catch(()=>{});return{at:Date.now(),p}};
+  const ensure=()=>{if(!tk||Date.now()-tk.at>39e6)tk=fresh();return tk};
+  const EV=['pointerdown','keydown','focusin'];
+  const arm=()=>{ensure();EV.forEach(e=>removeEventListener(e,arm,true))};
+  EV.forEach(e=>addEventListener(e,arm,true));
+
+  /* Trap field: hidden from people, filled by form bots. */
+  const trap=document.createElement('div');trap.setAttribute('aria-hidden','true');
+  trap.style.cssText='position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden';
+  trap.innerHTML='<label>Leave this field empty<input type="text" name="contact_me_by_fax_only" tabindex="-1" autocomplete="off"></label>';
+  const hp=trap.querySelector('input');document.getElementById('eoi').appendChild(trap);
+
+  /* Personal link: lets the applicant update from any device. */
+  const box=document.createElement('div');box.className='msg ok';
+  box.innerHTML='<p style="margin:0 0 10px">To update this submission from another device, keep your personal link. Anyone holding this link can edit the submission, so share it only inside your organisation.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><input type="text" readonly aria-label="Personal update link" style="flex:1 1 260px"><button type="button" class="btn cu">Copy link</button></div>';
+  document.getElementById('msg').after(box);
+  const showLink=()=>{box.querySelector('input').value=location.origin+location.pathname+'#k='+key;box.classList.add('on')};
+  box.querySelector('button').addEventListener('click',async e=>{const i=box.querySelector('input');
+    try{await navigator.clipboard.writeText(i.value);e.target.textContent='Copied ✓'}catch(x){i.select();e.target.textContent='Select and copy'}});
+
+  const submit=async(id,d,again)=>{
+    const t=ensure();let c;try{c=await t.p}catch(e){tk=null;throw e}
+    const w=c.ready-Date.now();if(w>0)await new Promise(r=>setTimeout(r,w));
+    tk=null;
+    const r=await rpc('invest_eoi_submit',{p_key:id,p_data:d,p_token:c.token,p_nonce:c.nonce,p_hp:hp.value});
+    if(!r.ok){if(!again&&(r.code==='token'||r.code==='wait'))return submit(id,d,true);throw new Error(r.message||'Save failed')}
+    return r;
+  };
   const doc=id=>({
-    get:async()=>{if(!known)return{exists:false,data:()=>null};const d=await rpc('invest_eoi_get',{p_key:id});return{exists:!!d,data:()=>d}},
-    set:async d=>{const r=await rpc('invest_eoi_submit',{p_key:id,p_data:d});d.ref=r.ref;known=true;try{localStorage.setItem(LS,id)}catch(e){}}
+    get:async()=>{if(!known)return{exists:false,data:()=>null};const d=await rpc('invest_eoi_get',{p_key:id});if(d){keep();showLink()}return{exists:!!d,data:()=>d}},
+    set:async d=>{const r=await submit(id,d);d.ref=r.ref;known=true;keep();showLink();ensure()}
   });
   const db={collection:()=>({doc,get:async()=>{throw new Error('not available on the public link')}})};
   window.claude={use:async n=>n==='user'?{id:async()=>key}:n==='db'?db:null};
