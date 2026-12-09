@@ -1,10 +1,10 @@
 {
- "written": "2026-12-09 04:53",
+ "written": "2026-12-09 06:34",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-09 04:51",
+ "feedAsof": "2026-12-09 06:32",
  "modelLevel": "none",
  "worstMax6": 2.2,
  "thresholds": {
@@ -13,16 +13,19 @@
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 09 Dec 04:50, list 43.33 h old.",
-  "asof": "2026-12-09 04:50",
+  "text": "NCM warning 2713, yellow, sea, wind, from 2026-12-09 08:00 to 2026-12-13 07:00, RAK touched. Read by the NCM live reader.",
+  "asof": "2026-12-09 06:31",
   "levels": {
    "rain": "none",
    "fog": "none",
    "dust": "none"
   },
-  "hazard": [],
+  "hazard": [
+   "sea",
+   "wind"
+  ],
   "by": "live reader",
-  "auto": true
+  "auto": false
  },
  "points": [
   {
@@ -83,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-09 04:53",
+  "captured": "2026-12-09 06:33",
   "total": 109,
   "standby": 65,
   "working": 0,
@@ -101,7 +104,7 @@
    "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
-   "ncm": "unknown",
+   "ncm": "none",
    "stationRainNow": false,
    "proposedVote": {
     "level": "none",
@@ -127,20 +130,20 @@
   "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": null,
+  "warningsAgeHours": 0.0,
   "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-09 04:53",
-  "lastGoodAsof": "2026-12-09 04:53",
+  "lastRun": "2026-12-09 06:33",
+  "lastGoodAsof": "2026-12-09 06:33",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 51.2
+  "ncmWarningsReadingAgeHours": 0.0
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
