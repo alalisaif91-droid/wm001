@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10 01:00",
+ "asof": "2026-12-10 01:38",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -937,7 +937,7 @@
    "max6": 0.9,
    "peakAt": "2026-12-11T03:00",
    "peakMm": 0.2,
-   "probMax24": 0,
+   "probMax24": 3,
    "gustMax24": 48,
    "hourly": [
     [
@@ -2448,56 +2448,61 @@
   }
  ],
  "ncm": {
-  "level": "unknown",
+  "level": "none",
   "levels": {
-   "rain": "unknown",
-   "fog": "unknown",
-   "dust": "unknown"
+   "rain": "none",
+   "fog": "none",
+   "dust": "none"
   },
-  "levelAtReading": "unknown",
+  "levelAtReading": "none",
   "levelsAtReading": {
-   "rain": "unknown",
-   "fog": "unknown",
-   "dust": "unknown"
+   "rain": "none",
+   "fog": "none",
+   "dust": "none"
   },
-  "levelInForce": "unknown",
+  "levelInForce": "none",
   "levelsInForce": {
-   "rain": "unknown",
-   "fog": "unknown",
-   "dust": "unknown"
+   "rain": "none",
+   "fog": "none",
+   "dust": "none"
   },
-  "inForce": [],
+  "inForce": [
+   "2713"
+  ],
   "upcoming": [],
-  "text": "NCM live reader: NO READING (refused), read 10 Dec 00:30. The state of the NCM warnings is not known.",
+  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 10 Dec 01:01, list 5.02 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-10 00:30",
-  "ageHours": 0.5,
-  "hazard": [],
+  "asof": "2026-12-10 01:01",
+  "ageHours": 0.62,
+  "hazard": [
+   "sea",
+   "wind"
+  ],
   "id": null,
-  "stale": true,
+  "stale": false,
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-10 01:00",
+  "refreshed": "2026-12-10 01:38",
   "reader": {
-   "state": "NO READING",
-   "reason": "refused",
-   "highest": "not read",
-   "count": 0,
-   "rak": "not known",
+   "state": "WARNING",
+   "reason": "list_items",
+   "highest": "orange",
+   "count": 3,
+   "rak": "touched",
    "named": false,
-   "city": null,
-   "listAgeH": null,
+   "city": true,
+   "listAgeH": 5.02,
    "limitH": 72,
-   "tickerRead": false,
+   "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-09T19:55:52Z",
-    "consecutiveFailures": 1,
-    "failingSince": "2026-12-09T20:30:19Z"
+    "lastOk": "2026-12-09T21:01:04Z",
+    "consecutiveFailures": 0,
+    "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-10 00:30; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-10 01:01; it reads the list and the ticker every 30 minutes"
  }
 }
