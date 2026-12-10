@@ -1,8 +1,8 @@
 {
  "level": "none",
- "text": "NCM warning 2713, yellow, sea, wind, from 2026-12-09 08:00 to 2026-12-13 07:00, RAK touched. Read by the NCM live reader.",
+ "text": "NCM warning 2731, yellow, sea, wind, from 2026-12-09 20:00 to 2026-12-12 06:00, RAK not touched. Read by the NCM live reader.",
  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
- "asof": "2026-12-09 08:12",
+ "asof": "2026-12-09 18:53",
  "levels": {
   "rain": "none",
   "fog": "none",
@@ -12,10 +12,10 @@
   "sea",
   "wind"
  ],
- "areas": "RAK touched: Greater Tunmb, Lesser Tunmb",
- "ageHours": 0.1,
- "id": "NCM-20261209-002",
+ "areas": "RAK not touched",
+ "ageHours": 13.7,
+ "id": "NCM-20261209-007",
  "by": "live reader",
  "auto": false,
- "writtenAt": "2026-12-09 08:18"
+ "writtenAt": "2026-12-10 09:00"
 }
