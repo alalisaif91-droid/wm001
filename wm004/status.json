@@ -1,10 +1,10 @@
 {
- "written": "2026-12-11 22:00",
+ "written": "2026-12-11 23:41",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-11 21:59",
+ "feedAsof": "2026-12-11 23:39",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 11 Dec 21:57, list 35.01 h old.",
-  "asof": "2026-12-11 21:57",
+  "text": "NCM warning 2731, yellow, sea, wind, from 2026-12-09 20:00 to 2026-12-12 10:00, RAK not touched. Read by the NCM live reader.",
+  "asof": "2026-12-11 23:39",
   "levels": {
    "rain": "none",
    "fog": "none",
@@ -25,7 +25,7 @@
    "wind"
   ],
   "by": "live reader",
-  "auto": true
+  "auto": false
  },
  "points": [
   {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-11 22:00",
+  "captured": "2026-12-11 23:41",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -104,7 +104,7 @@
    "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
-   "ncm": "unknown",
+   "ncm": "none",
    "stationRainNow": false,
    "proposedVote": {
     "level": "none",
@@ -127,23 +127,23 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.0,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": null,
+  "warningsAgeHours": 0.0,
   "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-11 22:00",
-  "lastGoodAsof": "2026-12-11 22:00",
+  "lastRun": "2026-12-11 23:41",
+  "lastGoodAsof": "2026-12-11 23:41",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 51.1
+  "ncmWarningsReadingAgeHours": 0.0
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
