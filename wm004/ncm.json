@@ -2,7 +2,7 @@
  "level": "none",
  "text": "The NCM warnings page shows warning colours (yellow) that nobody has logged yet, first seen 2026-12-12 21:20, and no person has logged a reading naming rain, fog, dust since: the rain, fog, dust level(s) are unknown, not none, until the page is read and logged by the weather desk. Last logged reading: The NCM live reader read the warnings list and the ticker and found no warning in force.",
  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
- "asof": "2026-12-13 13:01",
+ "asof": "2026-12-13 16:01",
  "levels": {
   "rain": "none",
   "fog": "none",
@@ -15,8 +15,8 @@
   "wind"
  ],
  "areas": "all areas",
- "ageHours": 3.0,
- "id": "NCM-20261213-004",
+ "ageHours": 1.0,
+ "id": "NCM-20261213-005",
  "by": "engine",
  "auto": true,
  "pageShows": {
@@ -35,5 +35,5 @@
   "namedHazards": [],
   "note": "The NCM warnings page shows warning colours (yellow) that nobody has logged yet, first seen 2026-12-12 21:20, and no person has logged a reading naming rain, fog, dust since: the rain, fog, dust level(s) are unknown, not none, until the page is read and logged by the weather desk"
  },
- "writtenAt": "2026-12-13 16:00"
+ "writtenAt": "2026-12-13 17:00"
 }
