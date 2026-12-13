@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-13 16:00",
+ "asof": "2026-12-13 16:36",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -26,7 +26,7 @@
    "peakAt": "2026-12-13T16:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 21,
+   "gustMax24": 22,
    "hourly": [
     [
      "2026-12-13T16:00",
@@ -634,7 +634,7 @@
    "peakAt": "2026-12-13T16:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 21,
+   "gustMax24": 22,
    "hourly": [
     [
      "2026-12-13T16:00",
@@ -1242,7 +1242,7 @@
    "peakAt": "2026-12-13T16:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 23,
+   "gustMax24": 24,
    "hourly": [
     [
      "2026-12-13T16:00",
@@ -1546,7 +1546,7 @@
    "peakAt": "2026-12-13T16:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 23,
+   "gustMax24": 21,
    "hourly": [
     [
      "2026-12-13T16:00",
@@ -2468,18 +2468,18 @@
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 13 Dec 15:27, list 8.32 h old.",
+  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 13 Dec 16:35, list 9.45 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-13 15:27",
-  "ageHours": 0.55,
+  "asof": "2026-12-13 16:35",
+  "ageHours": 0.02,
   "hazard": [],
   "id": null,
   "stale": false,
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-13 16:00",
+  "refreshed": "2026-12-13 16:36",
   "reader": {
    "state": "NO WARNING IN FORCE",
    "reason": "list_and_ticker_clear",
@@ -2488,16 +2488,16 @@
    "rak": "not touched",
    "named": false,
    "city": false,
-   "listAgeH": 8.32,
+   "listAgeH": 9.45,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-13T11:27:54Z",
+    "lastOk": "2026-12-13T12:35:29Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-13 15:27; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-13 16:35; it reads the list and the ticker every 30 minutes"
  }
 }
