@@ -1,10 +1,10 @@
 {
- "written": "2026-12-13 07:00",
+ "written": "2026-12-13 08:00",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-12 22:00",
+ "feedAsof": "2026-12-13 07:41",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,27 +13,29 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "The NCM warnings page shows warning colours (yellow) that nobody has logged yet, first seen 2026-12-12 21:20, and no person has logged a reading naming rain, fog, dust since: the rain, fog, dust level(s) are unknown, not none, until the page is read and logged by the weather desk. Last logged reading: NCM warning 2731, yellow, sea, wind, from 2026-12-09 20:00 to 2026-12-12 06:00, RAK not touched. Read by the NCM live reader.",
-  "asof": "2026-12-09 18:53",
+  "text": "The NCM warnings page shows warning colours (yellow) that nobody has logged yet, first seen 2026-12-12 21:20, and no person has logged a reading naming rain, fog, dust since: the rain, fog, dust level(s) are unknown, not none, until the page is read and logged by the weather desk. Last logged reading: The NCM live reader read the warnings list and the ticker and found no warning in force.",
+  "asof": "2026-12-13 07:01",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
    "dust": "unknown"
   },
   "hazard": [
-   "sea",
+   "rain",
+   "fog",
+   "dust",
    "wind"
   ],
-  "by": "live reader",
-  "auto": false
+  "by": "engine",
+  "auto": true
  },
  "points": [
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
-   "next24": null,
-   "next72": null,
-   "max6": null,
-   "error": true
+   "next24": 0.0,
+   "next72": 0.0,
+   "max6": 0.0,
+   "error": false
   },
   {
    "name": "Al Rams (1B)",
@@ -44,10 +46,10 @@
   },
   {
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
-   "next24": null,
-   "next72": null,
-   "max6": null,
-   "error": true
+   "next24": 0.0,
+   "next72": 0.0,
+   "max6": 0.0,
+   "error": false
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
@@ -86,7 +88,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-13 06:47",
+  "captured": "2026-12-13 07:47",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -127,22 +129,22 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 84.1,
-  "by": "live reader",
+  "ageHours": 1.0,
+  "by": "engine",
   "kind": "warning",
-  "warningsAgeHours": 84.2,
+  "warningsAgeHours": 85.2,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-13 06:20",
-  "lastGoodAsof": "2026-12-13 06:20",
+  "lastRun": "2026-12-13 07:50",
+  "lastGoodAsof": "2026-12-13 07:50",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 2,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 83.5
+  "ncmWarningsReadingAgeHours": 85.0
  }
 }
