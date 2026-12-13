@@ -1,5 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta http-equiv="Cache-Control" content="no-store"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0B2545"><title>Animal Welfare Centre Records</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Animal Welfare"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 :root{--ground:#0B2545;--panel:#10304F;--panel-2:#0D2742;--line:#2A4A6B;--ink:#F3F5F8;--ink-soft:#B9C6D4;--accent:#D4B46A;--accent-wash:rgba(212,180,106,.18);--sans:Calibri,Carlito,"Segoe UI",sans-serif}
 html,body{margin:0;height:100%;background:var(--ground);color:var(--ink);font-family:var(--sans)}
@@ -21,7 +23,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
 <button type="submit">Open</button><div class="g-msg" id="wma-gate-msg" aria-live="polite"></div><div class="bar"><i id="wma-bar"></i></div></form></div>
 <script>
 (function(){
-  var META={"rounds":1000000,"approx":27949};
+  var META={"rounds":1000000,"approx":27965};
   var form=document.querySelector("form"), inp=document.getElementById("wma-gate-in"), msg=document.getElementById("wma-gate-msg"), bar=document.getElementById("wma-bar");
   var n=0, wait=0, busy=false;
   function fetchBin(name, from, span){
@@ -72,5 +74,6 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
   });
   document.getElementById("wma-show").addEventListener("change", function(ev){ if(ev.target.checked) inp.classList.add("shown"); else inp.classList.remove("shown"); });
   setTimeout(function(){ try{ inp.focus(); }catch(e){} }, 30);
+  if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
 </script></body></html>
