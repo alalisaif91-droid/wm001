@@ -45,7 +45,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
     if(!window.crypto||!crypto.subtle){ msg.textContent="This browser cannot check the access code. Use Chrome, Edge or Safari."; return; }
     busy=true; msg.textContent="Checking the code"; bar.style.width="5%";
     var key=null;
-    fetchBin("k.bin",5,5).then(function(k){
+    fetchBin("k.bin?v=14b53cb67079",5,5).then(function(k){
       var cnt=k[0], SL=76;
       function slot(i){
         if(i>=cnt) throw new Error("bad code");
@@ -58,7 +58,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
       return slot(0);
     }).then(function(k2){
       key=k2; msg.textContent="Loading";
-      return fetchBin("app.bin",10,60);
+      return fetchBin("app.bin?v=14b53cb67079",10,60);
     }).then(function(ct){
       msg.textContent="Opening"; bar.style.width="75%";
       return crypto.subtle.decrypt({name:"AES-GCM", iv:ct.subarray(0,12)}, key, ct.subarray(12)).catch(function(){ throw new Error("The code was accepted but the file did not decrypt. Press Ctrl+F5 once and try again."); });
