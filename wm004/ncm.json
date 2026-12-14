@@ -1,20 +1,23 @@
 {
  "level": "none",
- "text": "NCM warning 2742, red, fog, from 2026-12-14 06:16 to 2026-12-14 09:30, RAK not touched. Read by the NCM live reader.",
+ "text": "The NCM live reader read the warnings list and the ticker and found no warning in force.",
  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
- "asof": "2026-12-14 07:01",
+ "asof": "2026-12-14 09:58",
  "levels": {
   "rain": "none",
   "fog": "none",
   "dust": "none"
  },
  "hazard": [
-  "fog"
+  "rain",
+  "fog",
+  "dust",
+  "wind"
  ],
- "areas": "RAK not touched",
+ "areas": "all areas",
  "ageHours": 3.0,
- "id": "NCM-20261214-003",
- "by": "live reader",
- "auto": false,
- "writtenAt": "2026-12-14 10:00"
+ "id": "NCM-20261214-004",
+ "by": "engine",
+ "auto": true,
+ "writtenAt": "2026-12-14 13:00"
 }
