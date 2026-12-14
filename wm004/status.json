@@ -1,10 +1,10 @@
 {
- "written": "2026-12-14 08:54",
+ "written": "2026-12-14 10:00",
  "tz": "Asia/Dubai",
- "stage": "Routine readiness",
- "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
+ "stage": "Not determined",
+ "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-14 08:52",
+ "feedAsof": "2026-12-14 10:00",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,18 +13,18 @@
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: WARNING, highest red, fog, RAK not known, read 14 Dec 08:50, list 1.08 h old.",
-  "asof": "2026-12-14 08:50",
+  "text": "NCM warning 2742, red, fog, from 2026-12-14 06:16 to 2026-12-14 09:30, RAK not touched. Read by the NCM live reader.",
+  "asof": "2026-12-14 07:01",
   "levels": {
    "rain": "none",
-   "fog": "unknown",
+   "fog": "none",
    "dust": "none"
   },
   "hazard": [
    "fog"
   ],
   "by": "live reader",
-  "auto": true
+  "auto": false
  },
  "points": [
   {
@@ -57,10 +57,10 @@
   },
   {
    "name": "Khatt, Wadi Naqab front (5A)",
-   "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
-   "error": false
+   "next24": null,
+   "next72": null,
+   "max6": null,
+   "error": true
   },
   {
    "name": "Al Jazeera Al Hamra (6A)",
@@ -71,10 +71,10 @@
   },
   {
    "name": "Showkah and Kadrah (8A)",
-   "next24": 0.0,
-   "next72": 0.0,
-   "max6": 0.0,
-   "error": false
+   "next24": null,
+   "next72": null,
+   "max6": null,
+   "error": true
   },
   {
    "name": "Al Munai (9A)",
@@ -85,7 +85,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-14 08:53",
+  "captured": "2026-12-14 09:47",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -100,11 +100,11 @@
  "console": "https://alalisaif91-droid.github.io/wm001/wm004/console/",
  "hazards": {
   "rain": {
-   "level": "none",
+   "level": "unknown",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
-   "model": "none",
+   "model": "unknown",
    "ncm": "none",
-   "stationRainNow": false,
+   "stationRainNow": null,
    "proposedVote": {
     "level": "none",
     "aboveRule": false,
@@ -112,11 +112,11 @@
    }
   },
   "fog": {
-   "level": "none",
+   "level": "unknown",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
-   "forecast": "none",
-   "observed": "none",
-   "ncm": "unknown"
+   "forecast": "unknown",
+   "observed": "unknown",
+   "ncm": "none"
   },
   "dust": {
    "level": "reported only",
@@ -124,25 +124,24 @@
    "stations": []
   }
  },
- "readingQuality": "full",
+ "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 3.0,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": null,
+  "warningsAgeHours": 3.0,
   "stale": false
  },
  "highAlerts": [],
  "engine": {
-  "ok": true,
-  "lastRun": "2026-12-14 08:53",
-  "lastGoodAsof": "2026-12-14 08:53",
-  "readingQuality": "full",
-  "pointsRead": 8,
+  "ok": false,
+  "lastRun": "2026-12-14 09:35",
+  "lastGoodAsof": "2026-12-14 07:41",
+  "readingQuality": "degraded",
+  "pointsRead": 0,
   "pointsTotal": 8,
-  "alertCount": 5,
-  "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 1.9
- },
- "writer": "GitHub standby: the plan registers are read on the laptop only"
+  "alertCount": 13,
+  "modelFailuresInARow": 1,
+  "ncmWarningsReadingAgeHours": 2.6
+ }
 }

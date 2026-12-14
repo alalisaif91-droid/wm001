@@ -1,39 +1,20 @@
 {
  "level": "none",
- "text": "The NCM warnings page shows warning colours (yellow) that nobody has logged yet, first seen 2026-12-12 21:20, and no person has logged a reading naming rain, fog, dust since: the rain, fog, dust level(s) are unknown, not none, until the page is read and logged by the weather desk. Last logged reading: The NCM live reader read the warnings list and the ticker and found no warning in force.",
+ "text": "NCM warning 2742, red, fog, from 2026-12-14 06:16 to 2026-12-14 09:30, RAK not touched. Read by the NCM live reader.",
  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
- "asof": "2026-12-13 16:01",
+ "asof": "2026-12-14 07:01",
  "levels": {
   "rain": "none",
   "fog": "none",
   "dust": "none"
  },
  "hazard": [
-  "rain",
-  "fog",
-  "dust",
-  "wind"
+  "fog"
  ],
- "areas": "all areas",
- "ageHours": 1.0,
- "id": "NCM-20261213-005",
- "by": "engine",
- "auto": true,
- "pageShows": {
-  "state": "warnings",
-  "colours": [
-   "yellow"
-  ],
-  "since": "2026-12-12 21:20",
-  "seen": "2026-12-12 21:20",
-  "pending": true,
-  "pendingHazards": [
-   "rain",
-   "fog",
-   "dust"
-  ],
-  "namedHazards": [],
-  "note": "The NCM warnings page shows warning colours (yellow) that nobody has logged yet, first seen 2026-12-12 21:20, and no person has logged a reading naming rain, fog, dust since: the rain, fog, dust level(s) are unknown, not none, until the page is read and logged by the weather desk"
- },
- "writtenAt": "2026-12-13 17:00"
+ "areas": "RAK not touched",
+ "ageHours": 3.0,
+ "id": "NCM-20261214-003",
+ "by": "live reader",
+ "auto": false,
+ "writtenAt": "2026-12-14 10:00"
 }
