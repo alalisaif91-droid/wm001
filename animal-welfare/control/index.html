@@ -23,7 +23,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
 <button type="submit">Open</button><div class="g-msg" id="wma-gate-msg" aria-live="polite"></div><div class="bar"><i id="wma-bar"></i></div></form></div>
 <script>
 (function(){
-  var META={"rounds":1000000,"approx":33492};
+  var META={"rounds":1000000,"approx":35185};
   var form=document.querySelector("form"), inp=document.getElementById("wma-gate-in"), msg=document.getElementById("wma-gate-msg"), bar=document.getElementById("wma-bar");
   var n=0, wait=0, busy=false;
   function fetchBin(name, from, span){
@@ -45,7 +45,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
     if(!window.crypto||!crypto.subtle){ msg.textContent="This browser cannot check the access code. Use Chrome, Edge or Safari."; return; }
     busy=true; msg.textContent="Checking the code"; bar.style.width="5%";
     var key=null;
-    fetchBin("k.bin?v=33b5407f966b",5,5).then(function(k){
+    fetchBin("k.bin?v=dcfc77e63145",5,5).then(function(k){
       var cnt=k[0], SL=76;
       function slot(i){
         if(i>=cnt) throw new Error("bad code");
@@ -58,7 +58,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
       return slot(0);
     }).then(function(k2){
       key=k2; msg.textContent="Loading";
-      return fetchBin("app.bin?v=33b5407f966b",10,60);
+      return fetchBin("app.bin?v=dcfc77e63145",10,60);
     }).then(function(ct){
       msg.textContent="Opening"; bar.style.width="75%";
       return crypto.subtle.decrypt({name:"AES-GCM", iv:ct.subarray(0,12)}, key, ct.subarray(12)).catch(function(){ throw new Error("The code was accepted but the file did not decrypt. Press Ctrl+F5 once and try again."); });
