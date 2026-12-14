@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-14 09:25",
+ "asof": "2026-12-14 09:59",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2451,55 +2451,53 @@
   "level": "none",
   "levels": {
    "rain": "none",
-   "fog": "unknown",
+   "fog": "none",
    "dust": "none"
   },
   "levelAtReading": "none",
   "levelsAtReading": {
    "rain": "none",
-   "fog": "unknown",
+   "fog": "none",
    "dust": "none"
   },
   "levelInForce": "none",
   "levelsInForce": {
    "rain": "none",
-   "fog": "unknown",
+   "fog": "none",
    "dust": "none"
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest red, fog, RAK not known, read 14 Dec 09:14, list 1.48 h old.",
+  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 14 Dec 09:58, list 0.47 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-14 09:14",
-  "ageHours": 0.18,
-  "hazard": [
-   "fog"
-  ],
+  "asof": "2026-12-14 09:58",
+  "ageHours": 0.03,
+  "hazard": [],
   "id": null,
   "stale": false,
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-14 09:25",
+  "refreshed": "2026-12-14 09:59",
   "reader": {
-   "state": "WARNING",
-   "reason": "list_items",
-   "highest": "red",
-   "count": 2,
-   "rak": "not known",
+   "state": "NO WARNING IN FORCE",
+   "reason": "list_and_ticker_clear",
+   "highest": "none",
+   "count": 0,
+   "rak": "not touched",
    "named": false,
-   "city": null,
-   "listAgeH": 1.48,
+   "city": false,
+   "listAgeH": 0.47,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-14T05:14:55Z",
+    "lastOk": "2026-12-14T05:58:08Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-14 09:14; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-14 09:58; it reads the list and the ticker every 30 minutes"
  }
 }
