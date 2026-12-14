@@ -1,10 +1,10 @@
 {
- "written": "2026-12-15 02:51",
+ "written": "2026-12-15 03:25",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
- "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
+ "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-15 02:50",
+ "feedAsof": "2026-12-15 03:19",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -12,19 +12,21 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "unknown",
-  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 02:17: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2754, yellow, fog, from 2026-12-15 03:00 to 2026-12-15 09:00, RAK not touched. Read by the NCM live reader.",
-  "asof": "2026-12-15 02:15",
+  "level": "none",
+  "text": "NCM live reader: WARNING, highest yellow, fog, sea, wind, RAK not known, read 15 Dec 03:10, list 1.67 h old.",
+  "asof": "2026-12-15 03:10",
   "levels": {
-   "rain": "unknown",
+   "rain": "none",
    "fog": "unknown",
-   "dust": "unknown"
+   "dust": "none"
   },
   "hazard": [
-   "fog"
+   "fog",
+   "sea",
+   "wind"
   ],
   "by": "live reader",
-  "auto": false
+  "auto": true
  },
  "points": [
   {
@@ -85,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-15 02:51",
+  "captured": "2026-12-15 03:25",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -104,7 +106,7 @@
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
    "ncm": "unknown",
-   "stationRainNow": false,
+   "stationRainNow": null,
    "proposedVote": {
     "level": "none",
     "aboveRule": false,
@@ -115,7 +117,7 @@
    "level": "unknown",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
-   "observed": "none",
+   "observed": "unknown",
    "ncm": "unknown"
   },
   "dust": {
@@ -126,23 +128,23 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 0.3,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 0.6,
-  "stale": true
+  "warningsAgeHours": null,
+  "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-15 02:51",
-  "lastGoodAsof": "2026-12-15 02:51",
+  "lastRun": "2026-12-15 03:25",
+  "lastGoodAsof": "2026-12-15 03:25",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 7,
+  "alertCount": 11,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 0.6
+  "ncmWarningsReadingAgeHours": 1.2
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
