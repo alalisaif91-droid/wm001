@@ -1,10 +1,10 @@
 {
- "written": "2026-12-15 14:38",
+ "written": "2026-12-15 13:31",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-15 14:36",
+ "feedAsof": "2026-12-15 13:29",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 15 Dec 14:35, list 5.59 h old.",
-  "asof": "2026-12-15 14:35",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 15 Dec 13:29, list 4.48 h old.",
+  "asof": "2026-12-15 13:29",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-15 14:38",
+  "captured": "2026-12-15 13:30",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -104,7 +104,7 @@
   "rain": {
    "level": "unknown",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
-   "model": "none",
+   "model": "unknown",
    "ncm": "unknown",
    "stationRainNow": false,
    "proposedVote": {
@@ -114,9 +114,9 @@
    }
   },
   "fog": {
-   "level": "none",
+   "level": "unknown",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
-   "forecast": "none",
+   "forecast": "unknown",
    "observed": "none",
    "ncm": "unknown"
   },
@@ -128,7 +128,7 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.0,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -136,15 +136,15 @@
  },
  "highAlerts": [],
  "engine": {
-  "ok": true,
-  "lastRun": "2026-12-15 14:38",
-  "lastGoodAsof": "2026-12-15 14:38",
+  "ok": false,
+  "lastRun": "2026-12-15 13:31",
+  "lastGoodAsof": "2026-12-15 12:57",
   "readingQuality": "degraded",
-  "pointsRead": 8,
+  "pointsRead": 0,
   "pointsTotal": 8,
-  "alertCount": 6,
-  "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 7.3
+  "alertCount": 13,
+  "modelFailuresInARow": 1,
+  "ncmWarningsReadingAgeHours": 6.2
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
