@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "tz": "Asia/Dubai",
- "readAt": "2026-12-15 12:23",
- "asof": "2026-12-15 12:23",
+ "readAt": "2026-12-15 12:57",
+ "asof": "2026-12-15 12:57",
  "complaintsHash": "ee7be8f5d22dc317",
  "complaints": {
-  "read": "2026-12-15 11:49",
+  "read": "2026-12-15 12:57",
   "count": 1495,
   "open": 0,
   "newest": "2026-11-18 10:40",
@@ -13,12 +13,10 @@
  },
  "pumpsHash": "83fd6cf099acfbe4",
  "pumps": {
-  "captured": "2026-12-15 11:49",
+  "captured": "2026-12-15 12:57",
   "total": 108,
   "standby": 65,
   "working": 0,
   "noPump": 43
- },
- "complaintsError": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
- "pumpsError": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ }
 }
