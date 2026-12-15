@@ -1,10 +1,10 @@
 {
- "written": "2026-12-15 12:00",
+ "written": "2026-12-15 12:24",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
- "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
+ "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-15 08:02",
+ "feedAsof": "2026-12-15 12:22",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,18 +13,20 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2754, yellow, fog, from 2026-12-15 03:00 to 2026-12-15 09:00, RAK not touched. Read by the NCM live reader.",
-  "asof": "2026-12-15 07:51",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 15 Dec 12:21, list 3.36 h old.",
+  "asof": "2026-12-15 12:21",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
    "dust": "unknown"
   },
   "hazard": [
-   "fog"
+   "fog",
+   "sea",
+   "wind"
   ],
   "by": "live reader",
-  "auto": false
+  "auto": true
  },
  "points": [
   {
@@ -85,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-15 11:47",
+  "captured": "2026-12-15 11:49",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -112,7 +114,7 @@
    }
   },
   "fog": {
-   "level": "unknown",
+   "level": "none",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
@@ -126,22 +128,23 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 4.2,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 4.1,
-  "stale": true
+  "warningsAgeHours": null,
+  "stale": false
  },
  "highAlerts": [],
  "engine": {
-  "ok": false,
-  "lastRun": "2026-12-15 11:35",
-  "lastGoodAsof": "2026-12-15 10:50",
-  "readingQuality": "none",
-  "pointsRead": 0,
+  "ok": true,
+  "lastRun": "2026-12-15 12:23",
+  "lastGoodAsof": "2026-12-15 12:23",
+  "readingQuality": "degraded",
+  "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 14,
-  "modelFailuresInARow": 1,
-  "ncmWarningsReadingAgeHours": 3.7
- }
+  "alertCount": 6,
+  "modelFailuresInARow": 0,
+  "ncmWarningsReadingAgeHours": 5.1
+ },
+ "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
