@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15 15:00",
+ "asof": "2026-12-15 15:44",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2449,43 +2449,16 @@
  ],
  "ncm": {
   "level": "unknown",
-  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2754, yellow, fog, from 2026-12-15 03:00 to 2026-12-15 09:00, RAK not touched. Read by the NCM live reader.",
-  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
-  "asof": "2026-12-15 07:51",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
    "dust": "unknown"
   },
-  "hazard": [
-   "fog"
-  ],
-  "areas": "RAK not touched",
-  "ageHours": 7.2,
-  "id": "NCM-20261215-003",
-  "by": "live reader",
-  "auto": false,
-  "pageShows": {
-   "state": "warnings",
-   "colours": [],
-   "since": "2026-12-15 07:59",
-   "seen": "2026-12-15 14:35",
-   "pending": true,
-   "pendingHazards": [
-    "rain",
-    "fog",
-    "dust"
-   ],
-   "namedHazards": [],
-   "note": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force"
-  },
-  "writtenAt": "2026-12-15 15:00",
-  "stale": true,
-  "levelAtReading": "none",
+  "levelAtReading": "unknown",
   "levelsAtReading": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
   "levelInForce": "unknown",
   "levelsInForce": {
@@ -2495,8 +2468,40 @@
   },
   "inForce": [],
   "upcoming": [],
-  "via": "laptop reading, wm004/ncm.json",
-  "refreshed": "2026-12-15 15:00",
-  "note": "the colours are those of the reading at 2026-12-15 07:51, 7.2 h old; this feed cannot read the NCM log, so nothing is claimed to be in force now; the NCM warnings page shows a colour nobody has logged"
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 15 Dec 15:43, list 6.72 h old.",
+  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
+  "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
+  "asof": "2026-12-15 15:43",
+  "ageHours": 0.02,
+  "hazard": [
+   "fog",
+   "sea",
+   "wind"
+  ],
+  "id": null,
+  "stale": false,
+  "by": "live reader",
+  "auto": true,
+  "kind": "warning",
+  "refreshed": "2026-12-15 15:44",
+  "reader": {
+   "state": "TEXT WARNING",
+   "reason": "ticker_only",
+   "highest": "not read",
+   "count": 0,
+   "rak": "not known",
+   "named": false,
+   "city": null,
+   "listAgeH": 6.72,
+   "limitH": 72,
+   "tickerRead": true,
+   "health": {
+    "lastOk": "2026-12-15T11:43:21Z",
+    "consecutiveFailures": 0,
+    "failingSince": null
+   },
+   "status": "Reported"
+  },
+  "note": "the colours are those of the NCM live reader at 2026-12-15 15:43; it reads the list and the ticker every 30 minutes"
  }
 }
