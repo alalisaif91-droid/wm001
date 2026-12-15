@@ -1,20 +1,20 @@
 {
- "written": "2026-12-15 18:00",
+ "written": "2026-12-15 18:34",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-15 17:59",
+ "feedAsof": "2026-12-15 18:32",
  "modelLevel": "none",
- "worstMax6": 0.9,
+ "worstMax6": 1.0,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 15 Dec 17:58, list 8.98 h old.",
-  "asof": "2026-12-15 17:58",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 15 Dec 18:32, list 9.53 h old.",
+  "asof": "2026-12-15 18:32",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -32,22 +32,22 @@
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
    "next24": 0.0,
-   "next72": 0.5,
-   "max6": 0.5,
+   "next72": 0.6,
+   "max6": 0.6,
    "error": false
   },
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 0.9,
-   "max6": 0.9,
+   "next72": 1.0,
+   "max6": 1.0,
    "error": false
   },
   {
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
    "next24": 0.0,
-   "next72": 0.5,
-   "max6": 0.5,
+   "next72": 0.6,
+   "max6": 0.6,
    "error": false
   },
   {
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-15 18:00",
+  "captured": "2026-12-15 18:34",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -137,14 +137,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-15 18:00",
-  "lastGoodAsof": "2026-12-15 18:00",
+  "lastRun": "2026-12-15 18:34",
+  "lastGoodAsof": "2026-12-15 18:34",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 10.7
+  "ncmWarningsReadingAgeHours": 11.3
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
