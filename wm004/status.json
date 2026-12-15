@@ -1,5 +1,5 @@
 {
- "written": "2026-12-15 15:00",
+ "written": "2026-12-15 15:12",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
@@ -50,10 +50,10 @@
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": null,
-   "next72": null,
-   "max6": null,
-   "error": true
+   "next24": 0.0,
+   "next72": 0.0,
+   "max6": 0.0,
+   "error": false
   },
   {
    "name": "Khatt, Wadi Naqab front (5A)",
@@ -71,10 +71,10 @@
   },
   {
    "name": "Showkah and Kadrah (8A)",
-   "next24": null,
-   "next72": null,
-   "max6": null,
-   "error": true
+   "next24": 0.0,
+   "next72": 0.0,
+   "max6": 0.0,
+   "error": false
   },
   {
    "name": "Al Munai (9A)",
@@ -85,7 +85,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-15 14:47",
+  "captured": "2026-12-15 15:11",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -112,7 +112,7 @@
    }
   },
   "fog": {
-   "level": "unknown",
+   "level": "none",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
@@ -126,22 +126,23 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 7.2,
+  "ageHours": 7.4,
   "by": "live reader",
-  "kind": "warning",
-  "warningsAgeHours": 7.1,
+  "kind": null,
+  "warningsAgeHours": null,
   "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-15 14:35",
-  "lastGoodAsof": "2026-12-15 14:35",
+  "lastRun": "2026-12-15 15:11",
+  "lastGoodAsof": "2026-12-15 15:11",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 2,
+  "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 6.7
- }
+  "ncmWarningsReadingAgeHours": 7.9
+ },
+ "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
