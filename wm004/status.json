@@ -1,30 +1,32 @@
 {
- "written": "2026-12-16 06:00",
+ "written": "2026-12-16 06:22",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
- "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
+ "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-16 05:00",
+ "feedAsof": "2026-12-16 06:20",
  "modelLevel": "none",
- "worstMax6": 0.0,
+ "worstMax6": 0.3,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
-  "level": "unknown",
-  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2760, red, fog, from 2026-12-16 02:25 to 2026-12-16 09:00, RAK not touched. Read by the NCM live reader.",
-  "asof": "2026-12-16 02:23",
+  "level": "none",
+  "text": "NCM live reader: WARNING, highest red, fog, sea, wind, RAK not known, read 16 Dec 06:19, list 0.21 h old.",
+  "asof": "2026-12-16 06:19",
   "levels": {
-   "rain": "unknown",
-   "fog": "none",
-   "dust": "unknown"
+   "rain": "none",
+   "fog": "unknown",
+   "dust": "none"
   },
   "hazard": [
-   "fog"
+   "fog",
+   "sea",
+   "wind"
   ],
   "by": "live reader",
-  "auto": false
+  "auto": true
  },
  "points": [
   {
@@ -36,10 +38,10 @@
   },
   {
    "name": "Al Rams (1B)",
-   "next24": null,
-   "next72": null,
-   "max6": null,
-   "error": true
+   "next24": 0.0,
+   "next72": 0.3,
+   "max6": 0.3,
+   "error": false
   },
   {
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
@@ -57,10 +59,10 @@
   },
   {
    "name": "Khatt, Wadi Naqab front (5A)",
-   "next24": null,
-   "next72": null,
-   "max6": null,
-   "error": true
+   "next24": 0.0,
+   "next72": 0.0,
+   "max6": 0.0,
+   "error": false
   },
   {
    "name": "Al Jazeera Al Hamra (6A)",
@@ -85,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-16 05:47",
+  "captured": "2026-12-16 06:21",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -116,7 +118,7 @@
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "none"
+   "ncm": "unknown"
   },
   "dust": {
    "level": "reported only",
@@ -126,22 +128,23 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 3.6,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 3.6,
-  "stale": true
+  "warningsAgeHours": null,
+  "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-16 05:35",
-  "lastGoodAsof": "2026-12-16 05:35",
+  "lastRun": "2026-12-16 06:21",
+  "lastGoodAsof": "2026-12-16 06:21",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 1,
+  "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 3.2
- }
+  "ncmWarningsReadingAgeHours": 4.0
+ },
+ "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
