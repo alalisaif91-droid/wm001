@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta http-equiv="Cache-Control" content="no-store"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0B2545"><title>Al Jazeerah Landfill, cap 3D model</title>
+<meta name="robots" content="noindex,nofollow"><meta http-equiv="Cache-Control" content="no-store"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0B2545"><title>Al Jazeerah, cap 3D model</title>
 <style>
 :root{--ground:#0B2545;--panel:#10304F;--panel-2:#0D2742;--line:#2A4A6B;--ink:#F3F5F8;--ink-soft:#B9C6D4;--accent:#D4B46A;--accent-wash:rgba(212,180,106,.18);--sans:Calibri,Carlito,"Segoe UI",sans-serif}
 html,body{margin:0;height:100%;background:var(--ground);color:var(--ink);font-family:var(--sans)}
@@ -15,7 +15,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
 .bar{height:4px;background:var(--panel-2);border-radius:2px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
 </style></head><body>
 <div id="wma-gate" role="dialog" aria-modal="true" aria-label="Access code"><form class="g-box" autocomplete="off">
-<h1>Al Jazeerah Landfill</h1><p>The cap to the original design, 3D model. Enter the access code.</p>
+<h1>Al Jazeerah</h1><p>The cap to the original design, 3D model. Enter the access code.</p>
 <input id="wma-gate-in" type="text" maxlength="64" aria-label="Access code" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus>
 <label class="shw"><input type="checkbox" id="wma-show"> Show the code I type</label>
 <button type="submit">Open</button><div class="g-msg" id="wma-gate-msg" aria-live="polite"></div><div class="bar"><i id="wma-bar"></i></div></form></div>
@@ -43,7 +43,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
     if(!window.crypto||!crypto.subtle){ msg.textContent="This browser cannot check the access code. Use Chrome, Edge or Safari."; return; }
     busy=true; msg.textContent="Checking the code"; bar.style.width="5%";
     var key=null, R=Date.now().toString(36)+Math.random().toString(36).slice(2,8);
-    fetchBin("k.bin?v=05a6b2f425c4&r="+R,5,5).then(function(k){
+    fetchBin("k.bin?v=afcea23f39fc&r="+R,5,5).then(function(k){
       var cnt=k[0], SL=76;
       function slot(i){
         if(i>=cnt) throw new Error("bad code");
@@ -56,7 +56,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
       return slot(0);
     }).then(function(k2){
       key=k2; msg.textContent="Loading";
-      return fetchBin("app.bin?v=05a6b2f425c4&r="+R,10,60);
+      return fetchBin("app.bin?v=afcea23f39fc&r="+R,10,60);
     }).then(function(ct){
       msg.textContent="Opening"; bar.style.width="75%";
       return crypto.subtle.decrypt({name:"AES-GCM", iv:ct.subarray(0,12)}, key, ct.subarray(12)).catch(function(){ throw new Error("The code was accepted but the file did not decrypt. Press Ctrl+F5 once and try again."); });
@@ -68,7 +68,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
       busy=false; bar.style.width="0";
       if(String(e.message)==="bad code"){
         fetch(location.pathname+"?r="+Date.now(),{cache:"no-store"}).then(function(r){ return r.text(); }).then(function(t){
-          var m=t.match(/k.bin?v=([0-9a-f]+)/); if(m&&m[1]!=="05a6b2f425c4"){ msg.textContent="A newer version is out. Opening it now; enter the code again."; setTimeout(function(){ location.replace(location.pathname+"?r="+Date.now()); },900); }
+          var m=t.match(/k.bin?v=([0-9a-f]+)/); if(m&&m[1]!=="afcea23f39fc"){ msg.textContent="A newer version is out. Opening it now; enter the code again."; setTimeout(function(){ location.replace(location.pathname+"?r="+Date.now()); },900); }
         }).catch(function(){});
         n++; try{ inp.select(); }catch(e2){} msg.textContent="Access code not recognised. Tick Show the code and check the characters and the keyboard language (English)."; if(n>=5){ wait=Date.now()+30000; msg.textContent="Too many attempts. Wait 30 seconds."; n=0; } }
       else { msg.textContent=e.message||"Could not open the app. Press Ctrl+F5 and try again."; if(window.console) console.error(e); }
