@@ -1,32 +1,30 @@
 {
- "written": "2026-12-17 02:01",
+ "written": "2026-12-17 02:35",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
- "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
+ "stageWhy": "The NCM warnings page shows a warning colour that nobody has logged, so no stage is proposed from the weather alone",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-17 01:59",
+ "feedAsof": "2026-12-17 02:33",
  "modelLevel": "none",
- "worstMax6": 1.7,
+ "worstMax6": 1.8,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 17 Dec 01:58, list 14.97 h old.",
-  "asof": "2026-12-17 01:58",
+  "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 02:17: the rain, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2789, yellow, fog, from 2026-12-17 02:15 to 2026-12-17 10:00, RAK not touched. Read by the NCM live reader.",
+  "asof": "2026-12-17 02:31",
   "levels": {
    "rain": "unknown",
-   "fog": "unknown",
+   "fog": "none",
    "dust": "unknown"
   },
   "hazard": [
-   "fog",
-   "sea",
-   "wind"
+   "fog"
   ],
   "by": "live reader",
-  "auto": true
+  "auto": false
  },
  "points": [
   {
@@ -39,8 +37,8 @@
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 0.9,
-   "max6": 0.5,
+   "next72": 0.4,
+   "max6": 0.3,
    "error": false
   },
   {
@@ -53,8 +51,8 @@
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 1.7,
-   "max6": 1.7,
+   "next72": 1.9,
+   "max6": 1.8,
    "error": false
   },
   {
@@ -87,7 +85,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-17 02:00",
+  "captured": "2026-12-17 02:34",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -118,7 +116,7 @@
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "unknown"
+   "ncm": "none"
   },
   "dust": {
    "level": "reported only",
@@ -131,20 +129,20 @@
   "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": null,
-  "stale": false
+  "warningsAgeHours": 0.1,
+  "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-17 02:00",
-  "lastGoodAsof": "2026-12-17 02:00",
+  "lastRun": "2026-12-17 02:34",
+  "lastGoodAsof": "2026-12-17 02:34",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 15.2
+  "ncmWarningsReadingAgeHours": 0.1
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
