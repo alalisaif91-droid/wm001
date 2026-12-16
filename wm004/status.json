@@ -1,20 +1,20 @@
 {
- "written": "2026-12-16 06:55",
+ "written": "2026-12-16 07:29",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-16 06:54",
+ "feedAsof": "2026-12-16 07:27",
  "modelLevel": "none",
- "worstMax6": 0.3,
+ "worstMax6": 0.8,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: WARNING, highest red, fog, sea, wind, RAK not known, read 16 Dec 06:52, list 0.03 h old.",
-  "asof": "2026-12-16 06:52",
+  "text": "NCM live reader: WARNING, highest red, fog, sea, wind, RAK not known, read 16 Dec 07:26, list 0.56 h old.",
+  "asof": "2026-12-16 07:26",
   "levels": {
    "rain": "none",
    "fog": "unknown",
@@ -39,8 +39,8 @@
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 0.3,
-   "max6": 0.3,
+   "next72": 0.8,
+   "max6": 0.8,
    "error": false
   },
   {
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-16 06:55",
+  "captured": "2026-12-16 07:29",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -137,14 +137,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-16 06:55",
-  "lastGoodAsof": "2026-12-16 06:55",
+  "lastRun": "2026-12-16 07:29",
+  "lastGoodAsof": "2026-12-16 07:29",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 4.5
+  "ncmWarningsReadingAgeHours": 5.1
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
