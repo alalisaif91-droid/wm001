@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-16 19:14",
+ "asof": "2026-12-16 19:48",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -8,7 +8,7 @@
   "high": 25.0
  },
  "modelLevel": "none",
- "worstMax6": 0.3,
+ "worstMax6": 0.4,
  "pointsRead": 8,
  "pointsTotal": 8,
  "unreadPoints": [],
@@ -20,13 +20,13 @@
    "lon": 55.9705,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 0.0,
+   "next72": 0.1,
    "hoursInWindow": 72,
-   "max6": 0.0,
-   "peakAt": "2026-12-16T19:00",
-   "peakMm": 0.0,
+   "max6": 0.1,
+   "peakAt": "2026-12-18T15:00",
+   "peakMm": 0.1,
    "probMax24": 0,
-   "gustMax24": 20,
+   "gustMax24": 22,
    "hourly": [
     [
      "2026-12-16T19:00",
@@ -206,7 +206,7 @@
     ],
     [
      "2026-12-18T15:00",
-     0.0
+     0.1
     ],
     [
      "2026-12-18T16:00",
@@ -324,13 +324,13 @@
    "lon": 56.0218,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 0.3,
+   "next72": 0.4,
    "hoursInWindow": 72,
-   "max6": 0.3,
+   "max6": 0.4,
    "peakAt": "2026-12-18T15:00",
-   "peakMm": 0.2,
+   "peakMm": 0.4,
    "probMax24": 0,
-   "gustMax24": 17,
+   "gustMax24": 18,
    "hourly": [
     [
      "2026-12-16T19:00",
@@ -506,11 +506,11 @@
     ],
     [
      "2026-12-18T14:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-18T15:00",
-     0.2
+     0.4
     ],
     [
      "2026-12-18T16:00",
@@ -628,13 +628,13 @@
    "lon": 56.0397,
    "next6": 0.0,
    "next24": 0.0,
-   "next72": 0.0,
+   "next72": 0.1,
    "hoursInWindow": 72,
-   "max6": 0.0,
-   "peakAt": "2026-12-16T19:00",
-   "peakMm": 0.0,
+   "max6": 0.1,
+   "peakAt": "2026-12-18T15:00",
+   "peakMm": 0.1,
    "probMax24": 0,
-   "gustMax24": 20,
+   "gustMax24": 22,
    "hourly": [
     [
      "2026-12-16T19:00",
@@ -814,7 +814,7 @@
     ],
     [
      "2026-12-18T15:00",
-     0.0
+     0.1
     ],
     [
      "2026-12-18T16:00",
@@ -938,7 +938,7 @@
    "peakAt": "2026-12-16T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 32,
+   "gustMax24": 31,
    "hourly": [
     [
      "2026-12-16T19:00",
@@ -1242,7 +1242,7 @@
    "peakAt": "2026-12-16T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 23,
+   "gustMax24": 24,
    "hourly": [
     [
      "2026-12-16T19:00",
@@ -1546,7 +1546,7 @@
    "peakAt": "2026-12-16T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 21,
+   "gustMax24": 23,
    "hourly": [
     [
      "2026-12-16T19:00",
@@ -1850,7 +1850,7 @@
    "peakAt": "2026-12-16T19:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 25,
+   "gustMax24": 26,
    "hourly": [
     [
      "2026-12-16T19:00",
@@ -2468,11 +2468,11 @@
   },
   "inForce": [],
   "upcoming": [],
-  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 16 Dec 19:14, list 8.23 h old.",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 16 Dec 19:47, list 8.79 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-16 19:14",
-  "ageHours": 0.01,
+  "asof": "2026-12-16 19:47",
+  "ageHours": 0.02,
   "hazard": [
    "fog",
    "sea",
@@ -2483,7 +2483,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-16 19:14",
+  "refreshed": "2026-12-16 19:48",
   "reader": {
    "state": "TEXT WARNING",
    "reason": "ticker_only",
@@ -2492,16 +2492,16 @@
    "rak": "not known",
    "named": false,
    "city": null,
-   "listAgeH": 8.23,
+   "listAgeH": 8.79,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-16T15:14:05Z",
+    "lastOk": "2026-12-16T15:47:25Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-16 19:14; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-16 19:47; it reads the list and the ticker every 30 minutes"
  }
 }
