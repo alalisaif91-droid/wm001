@@ -1,12 +1,12 @@
 {
- "written": "2026-12-16 13:06",
+ "written": "2026-12-16 13:39",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-16 13:04",
+ "feedAsof": "2026-12-16 13:37",
  "modelLevel": "none",
- "worstMax6": 0.8,
+ "worstMax6": 0.3,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
@@ -39,8 +39,8 @@
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 0.8,
-   "max6": 0.8,
+   "next72": 0.3,
+   "max6": 0.3,
    "error": false
   },
   {
@@ -87,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-16 13:05",
+  "captured": "2026-12-16 13:39",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -128,7 +128,7 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.6,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -137,14 +137,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-16 13:05",
-  "lastGoodAsof": "2026-12-16 13:05",
+  "lastRun": "2026-12-16 13:39",
+  "lastGoodAsof": "2026-12-16 13:39",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 2.3
+  "ncmWarningsReadingAgeHours": 2.9
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
