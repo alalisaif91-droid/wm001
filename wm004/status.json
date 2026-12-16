@@ -1,10 +1,10 @@
 {
- "written": "2026-12-16 21:32",
+ "written": "2026-12-16 22:04",
  "tz": "Asia/Dubai",
  "stage": "Not determined",
  "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-16 21:29",
+ "feedAsof": "2026-12-16 22:03",
  "modelLevel": "none",
  "worstMax6": 0.4,
  "thresholds": {
@@ -13,14 +13,18 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (refused), read 16 Dec 20:55. The state of the NCM warnings is not known.",
-  "asof": "2026-12-16 20:55",
+  "text": "NCM live reader: TEXT WARNING, fog, sea, wind, RAK not known, read 16 Dec 22:02, list 11.05 h old.",
+  "asof": "2026-12-16 22:02",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
    "dust": "unknown"
   },
-  "hazard": [],
+  "hazard": [
+   "fog",
+   "sea",
+   "wind"
+  ],
   "by": "live reader",
   "auto": true
  },
@@ -35,7 +39,7 @@
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 0.4,
+   "next72": 0.6,
    "max6": 0.4,
    "error": false
   },
@@ -83,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-16 21:30",
+  "captured": "2026-12-16 22:04",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -124,23 +128,23 @@
  },
  "readingQuality": "degraded",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 0.0,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
-  "stale": true
+  "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-16 21:31",
-  "lastGoodAsof": "2026-12-16 21:31",
+  "lastRun": "2026-12-16 22:04",
+  "lastGoodAsof": "2026-12-16 22:04",
   "readingQuality": "degraded",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 10.7
+  "ncmWarningsReadingAgeHours": 11.3
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
