@@ -1,8 +1,8 @@
 {
  "level": "none",
- "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2754, yellow, fog, from 2026-12-15 03:00 to 2026-12-15 09:00, RAK not touched. Read by the NCM live reader.",
+ "text": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force. Last logged reading: NCM warning 2760, red, fog, from 2026-12-16 02:25 to 2026-12-16 09:00, RAK not touched. Read by the NCM live reader.",
  "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
- "asof": "2026-12-15 07:51",
+ "asof": "2026-12-16 02:23",
  "levels": {
   "rain": "none",
   "fog": "none",
@@ -12,23 +12,24 @@
   "fog"
  ],
  "areas": "RAK not touched",
- "ageHours": 7.2,
- "id": "NCM-20261215-003",
+ "ageHours": 2.6,
+ "id": "NCM-20261216-001",
  "by": "live reader",
  "auto": false,
  "pageShows": {
   "state": "warnings",
   "colours": [],
   "since": "2026-12-15 07:59",
-  "seen": "2026-12-15 14:35",
+  "seen": "2026-12-16 04:50",
   "pending": true,
   "pendingHazards": [
    "rain",
-   "fog",
    "dust"
   ],
-  "namedHazards": [],
-  "note": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, fog, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force"
+  "namedHazards": [
+   "fog"
+  ],
+  "note": "The NCM reader reads a warning whose colour or hazard it could not read, first seen 2026-12-15 07:59: the rain, dust level(s) are unknown, not none, until the reader reads a colour for it or reads no warning in force"
  },
- "writtenAt": "2026-12-15 15:00"
+ "writtenAt": "2026-12-16 05:00"
 }
