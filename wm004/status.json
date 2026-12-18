@@ -1,20 +1,20 @@
 {
- "written": "2026-12-18 21:18",
+ "written": "2026-12-18 22:59",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-18 21:16",
+ "feedAsof": "2026-12-18 22:58",
  "modelLevel": "none",
- "worstMax6": 0.7,
+ "worstMax6": 1.0,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 18 Dec 21:15, list 11.94 h old.",
-  "asof": "2026-12-18 21:15",
+  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 18 Dec 22:57, list 13.63 h old.",
+  "asof": "2026-12-18 22:57",
   "levels": {
    "rain": "none",
    "fog": "none",
@@ -37,9 +37,9 @@
   },
   {
    "name": "Al Rams (1B)",
-   "next24": 0.0,
-   "next72": 0.1,
-   "max6": 0.1,
+   "next24": 0.1,
+   "next72": 0.2,
+   "max6": 0.2,
    "error": false
   },
   {
@@ -51,9 +51,9 @@
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": 0.3,
-   "next72": 1.2,
-   "max6": 0.7,
+   "next24": 0.8,
+   "next72": 1.7,
+   "max6": 1.0,
    "error": false
   },
   {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-18 21:17",
+  "captured": "2026-12-18 22:58",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -127,7 +127,7 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.0,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -136,14 +136,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-18 21:18",
-  "lastGoodAsof": "2026-12-18 21:18",
+  "lastRun": "2026-12-18 22:58",
+  "lastGoodAsof": "2026-12-18 22:58",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 7,
+  "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 11.9
+  "ncmWarningsReadingAgeHours": 13.5
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
