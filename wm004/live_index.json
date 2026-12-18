@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "tz": "Asia/Dubai",
- "readAt": "2026-12-18 10:02",
- "asof": "2026-12-18 10:02",
+ "readAt": "2026-12-18 10:36",
+ "asof": "2026-12-18 10:36",
  "complaintsHash": "ee7be8f5d22dc317",
  "complaints": {
   "read": "2026-12-18 10:02",
@@ -18,5 +18,7 @@
   "standby": 65,
   "working": 0,
   "noPump": 43
- }
+ },
+ "complaintsError": "HTTPError: HTTP Error 403: Forbidden",
+ "pumpsError": "HTTPError: HTTP Error 403: Forbidden"
 }
