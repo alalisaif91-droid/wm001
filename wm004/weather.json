@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19 20:19",
+ "asof": "2026-12-19 20:53",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -8,7 +8,7 @@
   "high": 25.0
  },
  "modelLevel": "none",
- "worstMax6": 0.9,
+ "worstMax6": 1.6,
  "pointsRead": 8,
  "pointsTotal": 8,
  "unreadPoints": [],
@@ -26,7 +26,7 @@
    "peakAt": "2026-12-19T20:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 51,
+   "gustMax24": 46,
    "hourly": [
     [
      "2026-12-19T20:00",
@@ -322,27 +322,27 @@
    "name": "Al Rams (1B)",
    "lat": 25.8713,
    "lon": 56.0218,
-   "next6": 0.3,
+   "next6": 0.4,
    "next24": 0.4,
    "next72": 0.4,
    "hoursInWindow": 72,
-   "max6": 0.3,
+   "max6": 0.4,
    "peakAt": "2026-12-19T21:00",
-   "peakMm": 0.2,
+   "peakMm": 0.3,
    "probMax24": 5,
-   "gustMax24": 61,
+   "gustMax24": 54,
    "hourly": [
     [
      "2026-12-19T20:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-19T21:00",
-     0.2
+     0.3
     ],
     [
      "2026-12-19T22:00",
-     0.0
+     0.1
     ],
     [
      "2026-12-19T23:00",
@@ -358,7 +358,7 @@
     ],
     [
      "2026-12-20T02:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-20T03:00",
@@ -634,7 +634,7 @@
    "peakAt": "2026-12-19T20:00",
    "peakMm": 0.0,
    "probMax24": 30,
-   "gustMax24": 51,
+   "gustMax24": 46,
    "hourly": [
     [
      "2026-12-19T20:00",
@@ -930,15 +930,15 @@
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "lat": 25.9357,
    "lon": 56.1176,
-   "next6": 0.9,
-   "next24": 1.1,
-   "next72": 1.1,
+   "next6": 1.6,
+   "next24": 2.0,
+   "next72": 2.0,
    "hoursInWindow": 72,
-   "max6": 0.9,
+   "max6": 1.6,
    "peakAt": "2026-12-19T21:00",
-   "peakMm": 0.3,
+   "peakMm": 0.5,
    "probMax24": 53,
-   "gustMax24": 78,
+   "gustMax24": 70,
    "hourly": [
     [
      "2026-12-19T20:00",
@@ -946,15 +946,15 @@
     ],
     [
      "2026-12-19T21:00",
-     0.3
+     0.5
     ],
     [
      "2026-12-19T22:00",
-     0.2
+     0.5
     ],
     [
      "2026-12-19T23:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-20T00:00",
@@ -962,7 +962,7 @@
     ],
     [
      "2026-12-20T01:00",
-     0.1
+     0.4
     ],
     [
      "2026-12-20T02:00",
@@ -970,11 +970,11 @@
     ],
     [
      "2026-12-20T03:00",
-     0.0
+     0.3
     ],
     [
      "2026-12-20T04:00",
-     0.1
+     0.0
     ],
     [
      "2026-12-20T05:00",
@@ -1242,7 +1242,7 @@
    "peakAt": "2026-12-19T20:00",
    "peakMm": 0.0,
    "probMax24": 15,
-   "gustMax24": 46,
+   "gustMax24": 45,
    "hourly": [
     [
      "2026-12-19T20:00",
@@ -1850,7 +1850,7 @@
    "peakAt": "2026-12-19T20:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 66,
+   "gustMax24": 65,
    "hourly": [
     [
      "2026-12-19T20:00",
@@ -2154,7 +2154,7 @@
    "peakAt": "2026-12-19T20:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 68,
+   "gustMax24": 67,
    "hourly": [
     [
      "2026-12-19T20:00",
@@ -2470,11 +2470,11 @@
    "2795"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 19 Dec 20:18, list 3.51 h old.",
+  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 19 Dec 20:52, list 4.07 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-19 20:18",
-  "ageHours": 0.02,
+  "asof": "2026-12-19 20:52",
+  "ageHours": 0.03,
   "hazard": [
    "sea",
    "wind"
@@ -2484,7 +2484,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-19 20:19",
+  "refreshed": "2026-12-19 20:53",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2493,16 +2493,16 @@
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 3.51,
+   "listAgeH": 4.07,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-19T16:18:11Z",
+    "lastOk": "2026-12-19T16:52:00Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-19 20:18; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-19 20:52; it reads the list and the ticker every 30 minutes"
  }
 }
