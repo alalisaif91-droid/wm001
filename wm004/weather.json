@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19 19:12",
+ "asof": "2026-12-19 19:45",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -633,7 +633,7 @@
    "max6": 0.0,
    "peakAt": "2026-12-19T19:00",
    "peakMm": 0.0,
-   "probMax24": 35,
+   "probMax24": 30,
    "gustMax24": 51,
    "hourly": [
     [
@@ -937,7 +937,7 @@
    "max6": 0.9,
    "peakAt": "2026-12-19T21:00",
    "peakMm": 0.3,
-   "probMax24": 48,
+   "probMax24": 53,
    "gustMax24": 78,
    "hourly": [
     [
@@ -1241,7 +1241,7 @@
    "max6": 0.0,
    "peakAt": "2026-12-19T19:00",
    "peakMm": 0.0,
-   "probMax24": 23,
+   "probMax24": 15,
    "gustMax24": 46,
    "hourly": [
     [
@@ -1545,7 +1545,7 @@
    "max6": 0.0,
    "peakAt": "2026-12-19T19:00",
    "peakMm": 0.0,
-   "probMax24": 0,
+   "probMax24": 3,
    "gustMax24": 61,
    "hourly": [
     [
@@ -2474,7 +2474,7 @@
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
   "asof": "2026-12-19 19:10",
-  "ageHours": 0.03,
+  "ageHours": 0.59,
   "hazard": [
    "sea",
    "wind"
@@ -2484,7 +2484,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-19 19:12",
+  "refreshed": "2026-12-19 19:45",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
