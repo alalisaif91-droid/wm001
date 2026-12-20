@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "tz": "Asia/Dubai",
- "readAt": "2026-12-20 05:21",
- "asof": "2026-12-20 05:21",
+ "readAt": "2026-12-20 05:54",
+ "asof": "2026-12-20 05:54",
  "complaintsHash": "ee7be8f5d22dc317",
  "complaints": {
-  "read": "2026-12-20 04:47",
+  "read": "2026-12-20 05:54",
   "count": 1495,
   "open": 0,
   "newest": "2026-11-18 10:40",
@@ -13,12 +13,10 @@
  },
  "pumpsHash": "83fd6cf099acfbe4",
  "pumps": {
-  "captured": "2026-12-20 04:47",
+  "captured": "2026-12-20 05:54",
   "total": 108,
   "standby": 65,
   "working": 0,
   "noPump": 43
- },
- "complaintsError": "HTTPError: HTTP Error 403: Forbidden",
- "pumpsError": "HTTPError: HTTP Error 403: Forbidden"
+ }
 }
