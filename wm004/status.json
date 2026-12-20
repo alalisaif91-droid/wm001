@@ -1,10 +1,10 @@
 {
- "written": "2026-12-21 00:24",
+ "written": "2026-12-21 00:29",
  "tz": "Asia/Dubai",
- "stage": "Not determined",
- "stageWhy": "The weather could not be read well enough at the last run, so no stage is proposed from it",
+ "stage": "Routine readiness",
+ "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-20 23:20",
+ "feedAsof": "2026-12-21 00:27",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK not known, read 20 Dec 23:18, list 1.89 h old.",
-  "asof": "2026-12-20 23:18",
+  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK not known, read 21 Dec 00:25, list 3.02 h old.",
+  "asof": "2026-12-21 00:25",
   "levels": {
    "rain": "none",
    "fog": "none",
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-21 00:24",
+  "captured": "2026-12-21 00:28",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -101,9 +101,9 @@
  "console": "https://alalisaif91-droid.github.io/wm001/wm004/console/",
  "hazards": {
   "rain": {
-   "level": "unknown",
+   "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
-   "model": "unknown",
+   "model": "none",
    "ncm": "none",
    "stationRainNow": false,
    "proposedVote": {
@@ -113,9 +113,9 @@
    }
   },
   "fog": {
-   "level": "unknown",
+   "level": "none",
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
-   "forecast": "unknown",
+   "forecast": "none",
    "observed": "none",
    "ncm": "none"
   },
@@ -125,9 +125,9 @@
    "stations": []
   }
  },
- "readingQuality": "degraded",
+ "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 1.1,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -135,15 +135,15 @@
  },
  "highAlerts": [],
  "engine": {
-  "ok": false,
-  "lastRun": "2026-12-21 00:24",
-  "lastGoodAsof": "2026-12-20 22:13",
-  "readingQuality": "degraded",
-  "pointsRead": 0,
+  "ok": true,
+  "lastRun": "2026-12-21 00:28",
+  "lastGoodAsof": "2026-12-21 00:28",
+  "readingQuality": "full",
+  "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 18,
-  "modelFailuresInARow": 1,
-  "ncmWarningsReadingAgeHours": 2.2
+  "alertCount": 5,
+  "modelFailuresInARow": 0,
+  "ncmWarningsReadingAgeHours": 2.3
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
