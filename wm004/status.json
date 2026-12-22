@@ -1,10 +1,10 @@
 {
- "written": "2026-12-22 14:46",
+ "written": "2026-12-22 16:28",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-22 14:44",
+ "feedAsof": "2026-12-22 16:26",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -12,18 +12,15 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "none",
-  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK not touched, read 22 Dec 14:44, list 5.79 h old.",
-  "asof": "2026-12-22 14:44",
+  "level": "unknown",
+  "text": "NCM live reader: NO READING (refused), read 22 Dec 16:25. The state of the NCM warnings is not known.",
+  "asof": "2026-12-22 16:25",
   "levels": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
-  "hazard": [
-   "sea",
-   "wind"
-  ],
+  "hazard": [],
   "by": "live reader",
   "auto": true
  },
@@ -86,7 +83,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-22 14:46",
+  "captured": "2026-12-22 16:27",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -104,7 +101,7 @@
    "level": "none",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "none",
-   "ncm": "none",
+   "ncm": "unknown",
    "stationRainNow": false,
    "proposedVote": {
     "level": "none",
@@ -117,7 +114,7 @@
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "none"
+   "ncm": "unknown"
   },
   "dust": {
    "level": "reported only",
@@ -127,23 +124,23 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.0,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
-  "stale": false
+  "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-22 14:46",
-  "lastGoodAsof": "2026-12-22 14:46",
+  "lastRun": "2026-12-22 16:27",
+  "lastGoodAsof": "2026-12-22 16:27",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 5.1
+  "ncmWarningsReadingAgeHours": 6.8
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
