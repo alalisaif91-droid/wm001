@@ -1,10 +1,10 @@
 {
- "written": "2026-12-24 11:15",
+ "written": "2026-12-24 12:57",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-24 11:13",
+ "feedAsof": "2026-12-24 12:54",
  "modelLevel": "none",
  "worstMax6": 0.0,
  "thresholds": {
@@ -13,15 +13,20 @@
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 24 Dec 11:13, list 13.22 h old.",
-  "asof": "2026-12-24 11:13",
+  "text": "The NCM live reader read the warnings list and the ticker and found no warning in force.",
+  "asof": "2026-12-24 12:53",
   "levels": {
    "rain": "none",
    "fog": "none",
    "dust": "none"
   },
-  "hazard": [],
-  "by": "live reader",
+  "hazard": [
+   "rain",
+   "fog",
+   "dust",
+   "wind"
+  ],
+  "by": "engine",
   "auto": true
  },
  "points": [
@@ -83,7 +88,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-24 11:14",
+  "captured": "2026-12-24 12:56",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -124,23 +129,23 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.0,
-  "by": "live reader",
+  "ageHours": 0.1,
+  "by": "engine",
   "kind": "warning",
-  "warningsAgeHours": null,
-  "stale": false
+  "warningsAgeHours": 37.8,
+  "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-24 11:15",
-  "lastGoodAsof": "2026-12-24 11:15",
+  "lastRun": "2026-12-24 12:56",
+  "lastGoodAsof": "2026-12-24 12:56",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 36.1
+  "ncmWarningsReadingAgeHours": 37.8
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
