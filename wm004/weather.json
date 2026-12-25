@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25 09:10",
+ "asof": "2026-12-25 09:44",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -26,7 +26,7 @@
    "peakAt": "2026-12-25T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 28,
+   "gustMax24": 26,
    "hourly": [
     [
      "2026-12-25T09:00",
@@ -330,7 +330,7 @@
    "peakAt": "2026-12-25T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 24,
+   "gustMax24": 23,
    "hourly": [
     [
      "2026-12-25T09:00",
@@ -634,7 +634,7 @@
    "peakAt": "2026-12-25T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 28,
+   "gustMax24": 26,
    "hourly": [
     [
      "2026-12-25T09:00",
@@ -1242,7 +1242,7 @@
    "peakAt": "2026-12-25T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 25,
+   "gustMax24": 24,
    "hourly": [
     [
      "2026-12-25T09:00",
@@ -1546,7 +1546,7 @@
    "peakAt": "2026-12-25T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 40,
+   "gustMax24": 38,
    "hourly": [
     [
      "2026-12-25T09:00",
@@ -1850,7 +1850,7 @@
    "peakAt": "2026-12-25T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 39,
+   "gustMax24": 41,
    "hourly": [
     [
      "2026-12-25T09:00",
@@ -2154,7 +2154,7 @@
    "peakAt": "2026-12-25T09:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 40,
+   "gustMax24": 42,
    "hourly": [
     [
      "2026-12-25T09:00",
@@ -2470,10 +2470,10 @@
    "2818"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 25 Dec 09:09, list 0.77 h old.",
+  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 25 Dec 09:43, list 1.33 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-25 09:09",
+  "asof": "2026-12-25 09:43",
   "ageHours": 0.02,
   "hazard": [
    "sea",
@@ -2484,7 +2484,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-25 09:10",
+  "refreshed": "2026-12-25 09:44",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2493,16 +2493,16 @@
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 0.77,
+   "listAgeH": 1.33,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-25T05:09:11Z",
+    "lastOk": "2026-12-25T05:43:00Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-25 09:09; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-25 09:43; it reads the list and the ticker every 30 minutes"
  }
 }
