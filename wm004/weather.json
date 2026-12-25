@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25 19:18",
+ "asof": "2026-12-25 19:51",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2470,11 +2470,11 @@
    "2818"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 25 Dec 18:42, list 10.33 h old.",
+  "text": "NCM live reader: WARNING, highest yellow, sea, wind, RAK touched, read 25 Dec 19:50, list 11.46 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2026-12-25 18:42",
-  "ageHours": 0.59,
+  "asof": "2026-12-25 19:50",
+  "ageHours": 0.02,
   "hazard": [
    "sea",
    "wind"
@@ -2484,7 +2484,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-25 19:18",
+  "refreshed": "2026-12-25 19:51",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2493,16 +2493,16 @@
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 10.33,
+   "listAgeH": 11.46,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2026-12-25T14:42:46Z",
+    "lastOk": "2026-12-25T15:50:32Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2026-12-25 18:42; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2026-12-25 19:50; it reads the list and the ticker every 30 minutes"
  }
 }
