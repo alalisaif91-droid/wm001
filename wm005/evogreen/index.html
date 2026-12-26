@@ -21,7 +21,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
 <button type="submit">Open</button><div class="g-msg" id="wma-gate-msg" aria-live="polite"></div><div class="bar"><i id="wma-bar"></i></div></form></div>
 <script>
 (function(){
-  var META={"rounds":1000000,"approx":724874};
+  var META={"rounds":1000000,"approx":725901};
   var form=document.querySelector("form"), inp=document.getElementById("wma-gate-in"), msg=document.getElementById("wma-gate-msg"), bar=document.getElementById("wma-bar");
   var n=0, wait=0, busy=false;
   function fetchBin(name, from, span){
@@ -43,7 +43,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
     if(!window.crypto||!crypto.subtle){ msg.textContent="This browser cannot check the access code. Use Chrome, Edge or Safari."; return; }
     busy=true; msg.textContent="Checking the code"; bar.style.width="5%";
     var key=null, R=Date.now().toString(36)+Math.random().toString(36).slice(2,8);
-    fetchBin("k.bin?v=d68cf7b61012&r="+R,5,5).then(function(k){
+    fetchBin("k.bin?v=b4181e6d5987&r="+R,5,5).then(function(k){
       var cnt=k[0], SL=76;
       function slot(i){
         if(i>=cnt) throw new Error("bad code");
@@ -56,7 +56,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
       return slot(0);
     }).then(function(k2){
       key=k2; msg.textContent="Loading";
-      return fetchBin("app.bin?v=d68cf7b61012&r="+R,10,60);
+      return fetchBin("app.bin?v=b4181e6d5987&r="+R,10,60);
     }).then(function(ct){
       msg.textContent="Opening"; bar.style.width="75%";
       return crypto.subtle.decrypt({name:"AES-GCM", iv:ct.subarray(0,12)}, key, ct.subarray(12)).catch(function(){ throw new Error("The code was accepted but the file did not decrypt. Press Ctrl+F5 once and try again."); });
@@ -68,7 +68,7 @@ button{margin-top:12px;width:100%;font:inherit;font-size:14px;font-weight:700;pa
       busy=false; bar.style.width="0";
       if(String(e.message)==="bad code"){
         fetch(location.pathname+"?r="+Date.now(),{cache:"no-store"}).then(function(r){ return r.text(); }).then(function(t){
-          var m=t.match(/k.bin?v=([0-9a-f]+)/); if(m&&m[1]!=="d68cf7b61012"){ msg.textContent="A newer version is out. Opening it now; enter the code again."; setTimeout(function(){ location.replace(location.pathname+"?r="+Date.now()); },900); }
+          var m=t.match(/k.bin?v=([0-9a-f]+)/); if(m&&m[1]!=="b4181e6d5987"){ msg.textContent="A newer version is out. Opening it now; enter the code again."; setTimeout(function(){ location.replace(location.pathname+"?r="+Date.now()); },900); }
         }).catch(function(){});
         n++; try{ inp.select(); }catch(e2){} msg.textContent="Access code not recognised. Tick Show the code and check the characters and the keyboard language (English)."; if(n>=5){ wait=Date.now()+30000; msg.textContent="Too many attempts. Wait 30 seconds."; n=0; } }
       else { msg.textContent=e.message||"Could not open the app. Press Ctrl+F5 and try again."; if(window.console) console.error(e); }
