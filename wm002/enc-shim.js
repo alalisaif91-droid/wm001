@@ -15,7 +15,9 @@
     w.write(buf); w.close();
     return new Response(ds.readable).arrayBuffer();
   }
-  function unseal(url, key) {
+  var sealed = {};
+  function unseal(url, key) { return sealed[url] || (sealed[url] = unseal1(url, key)); }
+  function unseal1(url, key) {
     return of(url, { cache: "force-cache" }).then(function (r) {
       if (!r.ok) { throw new TypeError("sealed file " + url + " " + r.status); }
       return r.arrayBuffer();
@@ -43,6 +45,17 @@
     }
     return cache[url].then(function (buf) { return new Response(buf.slice(0), { status: 200, headers: { "Content-Type": ctype(name) } }); });
   };
+  /* 27 Dec 2026: the opening needs these one after the other; they are asked for together, so a far reader does not wait for each in turn */
+  (function () {
+    var P = W.parent, enc = P && P.__WMA_ENC, key = P && P.__WMA_KEY, i, L;
+    if (!enc || !key) { return; }
+    function quiet(p) { p.then(function () { }, function () { }); }
+    L = ["frame-body", "wm001-twin.js", "twin-map.js", "twin-atlas.js", "twin-2d.js", "twin-fleet.js"];
+    for (i = 0; i < L.length; i++) { if (enc[L[i]]) { quiet(unseal(enc[L[i]] + ".enc", key)); } }
+    L = ["twin_basemap.json", "twin_data.json", "wm001_twin_data.json"];
+    for (i = 0; i < L.length; i++) { if (enc[L[i]]) { quiet(W.fetch("omcc-source/" + L[i])); } }
+    if (P.__WMA_GROUND) { quiet(of(P.__WMA_GROUND).then(function (r) { return r.arrayBuffer(); })); }
+  })();
   /* a sealed code file: fetched, decrypted, unzipped and run as an inline script, then next() */
   W.__wmaCode = function (name, next) {
     var P = W.parent, enc = P && P.__WMA_ENC, key = P && P.__WMA_KEY;
