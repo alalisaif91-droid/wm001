@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-28 22:04",
+ "asof": "2026-12-28 22:38",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -26,7 +26,7 @@
    "peakAt": "2026-12-28T22:00",
    "peakMm": 0.0,
    "probMax24": 3,
-   "gustMax24": 23,
+   "gustMax24": 26,
    "hourly": [
     [
      "2026-12-28T22:00",
@@ -330,7 +330,7 @@
    "peakAt": "2026-12-28T22:00",
    "peakMm": 0.0,
    "probMax24": 3,
-   "gustMax24": 18,
+   "gustMax24": 20,
    "hourly": [
     [
      "2026-12-28T22:00",
@@ -634,7 +634,7 @@
    "peakAt": "2026-12-28T22:00",
    "peakMm": 0.0,
    "probMax24": 3,
-   "gustMax24": 23,
+   "gustMax24": 26,
    "hourly": [
     [
      "2026-12-28T22:00",
@@ -1242,7 +1242,7 @@
    "peakAt": "2026-12-28T22:00",
    "peakMm": 0.0,
    "probMax24": 0,
-   "gustMax24": 23,
+   "gustMax24": 26,
    "hourly": [
     [
      "2026-12-28T22:00",
@@ -1546,7 +1546,7 @@
    "peakAt": "2026-12-31T20:00",
    "peakMm": 0.2,
    "probMax24": 5,
-   "gustMax24": 20,
+   "gustMax24": 24,
    "hourly": [
     [
      "2026-12-28T22:00",
@@ -1850,7 +1850,7 @@
    "peakAt": "2026-12-31T18:00",
    "peakMm": 0.5,
    "probMax24": 0,
-   "gustMax24": 24,
+   "gustMax24": 26,
    "hourly": [
     [
      "2026-12-28T22:00",
@@ -2154,7 +2154,7 @@
    "peakAt": "2026-12-31T18:00",
    "peakMm": 0.3,
    "probMax24": 3,
-   "gustMax24": 26,
+   "gustMax24": 25,
    "hourly": [
     [
      "2026-12-28T22:00",
@@ -2472,14 +2472,14 @@
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
   "asof": "2026-12-28 22:03",
-  "ageHours": 0.02,
+  "ageHours": 0.58,
   "hazard": [],
   "id": null,
   "stale": false,
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-28 22:04",
+  "refreshed": "2026-12-28 22:38",
   "reader": {
    "state": "NO WARNING IN FORCE",
    "reason": "list_and_ticker_clear",
