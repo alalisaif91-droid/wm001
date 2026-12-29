@@ -1,10 +1,10 @@
 {
- "written": "2026-12-29 09:40",
+ "written": "2026-12-29 11:20",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-29 09:37",
+ "feedAsof": "2026-12-29 11:19",
  "modelLevel": "none",
  "worstMax6": 1.9,
  "thresholds": {
@@ -12,13 +12,13 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "none",
-  "text": "NCM live reader: NO WARNING IN FORCE, RAK not touched, read 29 Dec 09:03, list 70.55 h old.",
-  "asof": "2026-12-29 09:03",
+  "level": "unknown",
+  "text": "NCM live reader: NO READING (list_old), read 29 Dec 10:43. The state of the NCM warnings is not known.",
+  "asof": "2026-12-29 10:43",
   "levels": {
-   "rain": "none",
-   "fog": "none",
-   "dust": "none"
+   "rain": "unknown",
+   "fog": "unknown",
+   "dust": "unknown"
   },
   "hazard": [],
   "by": "live reader",
@@ -70,8 +70,8 @@
   {
    "name": "Showkah and Kadrah (8A)",
    "next24": 0.0,
-   "next72": 0.1,
-   "max6": 0.1,
+   "next72": 0.2,
+   "max6": 0.2,
    "error": false
   },
   {
@@ -83,7 +83,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-29 09:39",
+  "captured": "2026-12-29 11:20",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -114,7 +114,7 @@
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "none"
+   "ncm": "unknown"
   },
   "dust": {
    "level": "reported only",
@@ -128,19 +128,19 @@
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
-  "stale": false
+  "stale": true
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-29 09:39",
-  "lastGoodAsof": "2026-12-29 09:39",
+  "lastRun": "2026-12-29 11:20",
+  "lastGoodAsof": "2026-12-29 11:20",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 5,
+  "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 95.9
+  "ncmWarningsReadingAgeHours": 97.6
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
