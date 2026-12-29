@@ -1,20 +1,20 @@
 {
- "written": "2026-12-29 22:02",
+ "written": "2026-12-29 23:43",
  "tz": "Asia/Dubai",
  "stage": "Enhanced watch",
  "stageWhy": "The weather alone under the plan triggers: worst 6 h burst at any point (ensemble median); model level (plan rule unless the proposed vote is applied)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-29 22:00",
+ "feedAsof": "2026-12-29 23:41",
  "modelLevel": "watch",
- "worstMax6": 10.3,
+ "worstMax6": 10.4,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 29 Dec 21:59. The state of the NCM warnings is not known.",
-  "asof": "2026-12-29 21:59",
+  "text": "NCM live reader: NO READING (list_old), read 29 Dec 23:40. The state of the NCM warnings is not known.",
+  "asof": "2026-12-29 23:40",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -28,42 +28,42 @@
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
    "next24": 0.0,
-   "next72": 6.8,
+   "next72": 7.2,
    "max6": 5.0,
    "error": false
   },
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 13.5,
-   "max6": 10.3,
+   "next72": 14.6,
+   "max6": 10.4,
    "error": false
   },
   {
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
    "next24": 0.0,
-   "next72": 6.8,
+   "next72": 7.2,
    "max6": 5.0,
    "error": false
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 10.8,
+   "next72": 10.9,
    "max6": 7.4,
    "error": false
   },
   {
    "name": "Khatt, Wadi Naqab front (5A)",
    "next24": 0.0,
-   "next72": 4.1,
+   "next72": 4.3,
    "max6": 2.1,
    "error": false
   },
   {
    "name": "Al Jazeera Al Hamra (6A)",
    "next24": 0.0,
-   "next72": 4.2,
+   "next72": 4.3,
    "max6": 2.1,
    "error": false
   },
@@ -83,7 +83,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-29 22:01",
+  "captured": "2026-12-29 23:43",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -133,14 +133,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-29 22:01",
-  "lastGoodAsof": "2026-12-29 22:01",
+  "lastRun": "2026-12-29 23:43",
+  "lastGoodAsof": "2026-12-29 23:43",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 108.3
+  "ncmWarningsReadingAgeHours": 110.0
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
