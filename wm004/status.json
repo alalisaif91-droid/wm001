@@ -1,10 +1,10 @@
 {
- "written": "2026-12-30 06:28",
+ "written": "2026-12-30 08:09",
  "tz": "Asia/Dubai",
  "stage": "Enhanced watch",
  "stageWhy": "The weather alone under the plan triggers: worst 6 h burst at any point (ensemble median); model level (plan rule unless the proposed vote is applied)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-30 06:26",
+ "feedAsof": "2026-12-30 08:07",
  "modelLevel": "none",
  "worstMax6": 5.8,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 30 Dec 06:25. The state of the NCM warnings is not known.",
-  "asof": "2026-12-30 06:25",
+  "text": "NCM live reader: NO READING (list_old), read 30 Dec 08:06. The state of the NCM warnings is not known.",
+  "asof": "2026-12-30 08:06",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -35,7 +35,7 @@
   {
    "name": "Al Rams (1B)",
    "next24": 0.0,
-   "next72": 11.8,
+   "next72": 12.0,
    "max6": 5.8,
    "error": false
   },
@@ -49,7 +49,7 @@
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "next24": 0.0,
-   "next72": 12.6,
+   "next72": 13.0,
    "max6": 3.5,
    "error": false
   },
@@ -83,7 +83,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-30 06:27",
+  "captured": "2026-12-30 08:09",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -133,14 +133,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-30 06:28",
-  "lastGoodAsof": "2026-12-30 06:28",
+  "lastRun": "2026-12-30 08:09",
+  "lastGoodAsof": "2026-12-30 08:09",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 116.8
+  "ncmWarningsReadingAgeHours": 118.4
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
