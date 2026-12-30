@@ -1,10 +1,10 @@
 {
- "written": "2026-12-30 16:35",
+ "written": "2026-12-30 18:17",
  "tz": "Asia/Dubai",
  "stage": "Enhanced watch",
  "stageWhy": "The weather alone under the plan triggers: rain in 24 h at the worst point (ensemble median, the heaviest 24 hours that begin within the next 24 hours); worst 6 h burst at any point (ensemble median); model level (plan rule unless the proposed vote is applied)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-30 16:34",
+ "feedAsof": "2026-12-30 18:15",
  "modelLevel": "watch",
  "worstMax6": 14.1,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 30 Dec 16:32. The state of the NCM warnings is not known.",
-  "asof": "2026-12-30 16:32",
+  "text": "NCM live reader: NO READING (list_old), read 30 Dec 18:14. The state of the NCM warnings is not known.",
+  "asof": "2026-12-30 18:14",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -83,7 +83,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-30 16:35",
+  "captured": "2026-12-30 18:16",
   "total": 108,
   "standby": 66,
   "working": 0,
@@ -133,14 +133,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-30 16:35",
-  "lastGoodAsof": "2026-12-30 16:35",
+  "lastRun": "2026-12-30 18:16",
+  "lastGoodAsof": "2026-12-30 18:16",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 6,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 126.9
+  "ncmWarningsReadingAgeHours": 128.6
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
