@@ -1,10 +1,10 @@
 {
- "written": "2026-12-30 18:17",
+ "written": "2026-12-30 19:58",
  "tz": "Asia/Dubai",
- "stage": "Enhanced watch",
- "stageWhy": "The weather alone under the plan triggers: rain in 24 h at the worst point (ensemble median, the heaviest 24 hours that begin within the next 24 hours); worst 6 h burst at any point (ensemble median); model level (plan rule unless the proposed vote is applied)",
+ "stage": "Pre deployment",
+ "stageWhy": "The weather alone under the plan triggers: rain in 24 h at the worst point (ensemble median, the heaviest 24 hours that begin within the next 24 hours)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-30 18:15",
+ "feedAsof": "2026-12-30 19:56",
  "modelLevel": "watch",
  "worstMax6": 14.1,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 30 Dec 18:14. The state of the NCM warnings is not known.",
-  "asof": "2026-12-30 18:14",
+  "text": "NCM live reader: NO READING (list_old), read 30 Dec 19:55. The state of the NCM warnings is not known.",
+  "asof": "2026-12-30 19:55",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -62,7 +62,7 @@
   },
   {
    "name": "Al Jazeera Al Hamra (6A)",
-   "next24": 0.0,
+   "next24": 0.2,
    "next72": 5.8,
    "max6": 5.1,
    "error": false
@@ -83,7 +83,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-30 18:16",
+  "captured": "2026-12-30 19:57",
   "total": 108,
   "standby": 66,
   "working": 0,
@@ -98,7 +98,7 @@
  "console": "https://alalisaif91-droid.github.io/wm001/wm004/console/",
  "hazards": {
   "rain": {
-   "level": "watch",
+   "level": "high",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "watch",
    "ncm": "unknown",
@@ -133,14 +133,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-30 18:16",
-  "lastGoodAsof": "2026-12-30 18:16",
+  "lastRun": "2026-12-30 19:57",
+  "lastGoodAsof": "2026-12-30 19:57",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 6,
+  "alertCount": 7,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 128.6
+  "ncmWarningsReadingAgeHours": 130.2
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
