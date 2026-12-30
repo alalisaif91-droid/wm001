@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "tz": "Asia/Dubai",
- "readAt": "2026-12-30 04:13",
- "asof": "2026-12-30 04:13",
+ "readAt": "2026-12-30 04:46",
+ "asof": "2026-12-30 04:46",
  "complaintsHash": "ee7be8f5d22dc317",
  "complaints": {
   "read": "2026-12-30 04:13",
@@ -13,10 +13,11 @@
  },
  "pumpsHash": "83fd6cf099acfbe4",
  "pumps": {
-  "captured": "2026-12-30 04:13",
+  "captured": "2026-12-30 04:46",
   "total": 108,
   "standby": 65,
   "working": 0,
   "noPump": 43
- }
+ },
+ "complaintsError": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
 }
