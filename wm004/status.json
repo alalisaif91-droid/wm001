@@ -1,10 +1,10 @@
 {
- "written": "2026-12-31 01:01",
+ "written": "2026-12-31 02:43",
  "tz": "Asia/Dubai",
  "stage": "Pre deployment",
  "stageWhy": "The weather alone under the plan triggers: rain in 24 h at the worst point (ensemble median, the heaviest 24 hours that begin within the next 24 hours)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-31 00:26",
+ "feedAsof": "2026-12-31 02:41",
  "modelLevel": "watch",
  "worstMax6": 11.1,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 31 Dec 00:25. The state of the NCM warnings is not known.",
-  "asof": "2026-12-31 00:25",
+  "text": "NCM live reader: NO READING (list_old), read 31 Dec 02:40. The state of the NCM warnings is not known.",
+  "asof": "2026-12-31 02:40",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -34,7 +34,7 @@
   },
   {
    "name": "Al Rams (1B)",
-   "next24": 0.1,
+   "next24": 0.2,
    "next72": 17.5,
    "max6": 11.1,
    "error": false
@@ -48,7 +48,7 @@
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": 0.9,
+   "next24": 1.1,
    "next72": 14.1,
    "max6": 5.1,
    "error": false
@@ -83,7 +83,7 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-31 01:01",
+  "captured": "2026-12-31 02:42",
   "total": 108,
   "standby": 65,
   "working": 0,
@@ -124,7 +124,7 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -133,14 +133,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-31 01:01",
-  "lastGoodAsof": "2026-12-31 01:01",
+  "lastRun": "2026-12-31 02:42",
+  "lastGoodAsof": "2026-12-31 02:42",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 7,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 135.3
+  "ncmWarningsReadingAgeHours": 137.0
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
