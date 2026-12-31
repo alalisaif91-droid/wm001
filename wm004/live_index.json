@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "tz": "Asia/Dubai",
- "readAt": "2026-12-31 16:13",
- "asof": "2026-12-31 16:13",
+ "readAt": "2026-12-31 16:46",
+ "asof": "2026-12-31 16:46",
  "complaintsHash": "ee7be8f5d22dc317",
  "complaints": {
-  "read": "2026-12-31 16:13",
+  "read": "2026-12-31 16:46",
   "count": 1495,
   "open": 0,
   "newest": "2026-11-18 10:40",
@@ -13,7 +13,7 @@
  },
  "pumpsHash": "e82d8772b59a0fce",
  "pumps": {
-  "captured": "2026-12-31 16:13",
+  "captured": "2026-12-31 16:46",
   "total": 82,
   "standby": 67,
   "working": 0,
