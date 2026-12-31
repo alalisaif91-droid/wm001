@@ -1,10 +1,10 @@
 {
- "written": "2026-12-31 06:05",
+ "written": "2026-12-31 07:47",
  "tz": "Asia/Dubai",
  "stage": "Pre deployment",
  "stageWhy": "The weather alone under the plan triggers: rain in 24 h at the worst point (ensemble median, the heaviest 24 hours that begin within the next 24 hours)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-31 06:03",
+ "feedAsof": "2026-12-31 07:45",
  "modelLevel": "watch",
  "worstMax6": 16.7,
  "thresholds": {
@@ -13,8 +13,8 @@
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 31 Dec 05:28. The state of the NCM warnings is not known.",
-  "asof": "2026-12-31 05:28",
+  "text": "NCM live reader: NO READING (list_old), read 31 Dec 07:44. The state of the NCM warnings is not known.",
+  "asof": "2026-12-31 07:44",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -34,7 +34,7 @@
   },
   {
    "name": "Al Rams (1B)",
-   "next24": 0.3,
+   "next24": 0.4,
    "next72": 22.5,
    "max6": 16.7,
    "error": false
@@ -48,7 +48,7 @@
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": 0.6,
+   "next24": 0.7,
    "next72": 19.1,
    "max6": 9.2,
    "error": false
@@ -62,7 +62,7 @@
   },
   {
    "name": "Al Jazeera Al Hamra (6A)",
-   "next24": 0.6,
+   "next24": 0.7,
    "next72": 5.3,
    "max6": 3.3,
    "error": false
@@ -83,11 +83,11 @@
   }
  ],
  "pumps": {
-  "captured": "2026-12-31 06:05",
-  "total": 108,
-  "standby": 65,
+  "captured": "2026-12-31 07:46",
+  "total": 107,
+  "standby": 66,
   "working": 0,
-  "noPump": 42
+  "noPump": 40
  },
  "actions": {
   "total": 30,
@@ -124,7 +124,7 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.6,
+  "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
   "warningsAgeHours": null,
@@ -133,14 +133,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-31 06:05",
-  "lastGoodAsof": "2026-12-31 06:05",
+  "lastRun": "2026-12-31 07:46",
+  "lastGoodAsof": "2026-12-31 07:46",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 7,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 140.4
+  "ncmWarningsReadingAgeHours": 142.1
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
