@@ -1,20 +1,20 @@
 {
- "written": "2026-12-31 14:32",
+ "written": "2026-12-31 16:13",
  "tz": "Asia/Dubai",
  "stage": "Pre deployment",
  "stageWhy": "The weather alone under the plan triggers: rain in 24 h at the worst point (ensemble median, the heaviest 24 hours that begin within the next 24 hours)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2026-12-31 14:30",
+ "feedAsof": "2026-12-31 16:12",
  "modelLevel": "watch",
- "worstMax6": 14.8,
+ "worstMax6": 12.1,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 31 Dec 14:29. The state of the NCM warnings is not known.",
-  "asof": "2026-12-31 14:29",
+  "text": "NCM live reader: NO READING (list_old), read 31 Dec 16:10. The state of the NCM warnings is not known.",
+  "asof": "2026-12-31 16:10",
   "levels": {
    "rain": "unknown",
    "fog": "unknown",
@@ -27,63 +27,63 @@
  "points": [
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
-   "next24": 0.7,
-   "next72": 14.5,
-   "max6": 9.0,
-   "error": false
-  },
-  {
-   "name": "Al Rams (1B)",
-   "next24": 1.0,
-   "next72": 22.3,
-   "max6": 14.8,
-   "error": false
-  },
-  {
-   "name": "Al Burairat, Wadi Al Beeh front (2B)",
-   "next24": 0.7,
-   "next72": 14.5,
-   "max6": 9.0,
-   "error": false
-  },
-  {
-   "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": 1.4,
-   "next72": 20.0,
-   "max6": 8.4,
-   "error": false
-  },
-  {
-   "name": "Khatt, Wadi Naqab front (5A)",
-   "next24": 1.4,
-   "next72": 7.8,
+   "next24": 3.9,
+   "next72": 10.1,
    "max6": 5.1,
    "error": false
   },
   {
+   "name": "Al Rams (1B)",
+   "next24": 5.7,
+   "next72": 21.5,
+   "max6": 12.1,
+   "error": false
+  },
+  {
+   "name": "Al Burairat, Wadi Al Beeh front (2B)",
+   "next24": 3.9,
+   "next72": 10.1,
+   "max6": 5.1,
+   "error": false
+  },
+  {
+   "name": "Jebel Jais road, Wadi Shehah (1C)",
+   "next24": 7.4,
+   "next72": 17.5,
+   "max6": 9.2,
+   "error": false
+  },
+  {
+   "name": "Khatt, Wadi Naqab front (5A)",
+   "next24": 2.1,
+   "next72": 6.3,
+   "max6": 4.5,
+   "error": false
+  },
+  {
    "name": "Al Jazeera Al Hamra (6A)",
-   "next24": 0.6,
-   "next72": 7.8,
-   "max6": 5.7,
+   "next24": 3.4,
+   "next72": 6.6,
+   "max6": 4.1,
    "error": false
   },
   {
    "name": "Showkah and Kadrah (8A)",
-   "next24": 1.5,
-   "next72": 2.7,
-   "max6": 1.7,
+   "next24": 1.1,
+   "next72": 4.8,
+   "max6": 3.7,
    "error": false
   },
   {
    "name": "Al Munai (9A)",
-   "next24": 1.9,
-   "next72": 2.9,
-   "max6": 2.0,
+   "next24": 0.9,
+   "next72": 3.5,
+   "max6": 2.6,
    "error": false
   }
  ],
  "pumps": {
-  "captured": "2026-12-31 14:31",
+  "captured": "2026-12-31 16:13",
   "total": 82,
   "standby": 67,
   "working": 0,
@@ -133,14 +133,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2026-12-31 14:31",
-  "lastGoodAsof": "2026-12-31 14:31",
+  "lastRun": "2026-12-31 16:13",
+  "lastGoodAsof": "2026-12-31 16:13",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 8,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 148.8
+  "ncmWarningsReadingAgeHours": 150.5
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
