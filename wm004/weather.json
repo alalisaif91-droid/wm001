@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-31 13:23",
+ "asof": "2026-12-31 13:48",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -25,7 +25,7 @@
    "max6": 9.0,
    "peakAt": "2027-01-01T20:00",
    "peakMm": 2.2,
-   "probMax24": 38,
+   "probMax24": 53,
    "gustMax24": 22,
    "hourly": [
     [
@@ -329,7 +329,7 @@
    "max6": 14.8,
    "peakAt": "2027-01-01T20:00",
    "peakMm": 3.8,
-   "probMax24": 35,
+   "probMax24": 53,
    "gustMax24": 19,
    "hourly": [
     [
@@ -633,7 +633,7 @@
    "max6": 9.0,
    "peakAt": "2027-01-01T20:00",
    "peakMm": 2.2,
-   "probMax24": 35,
+   "probMax24": 45,
    "gustMax24": 22,
    "hourly": [
     [
@@ -937,7 +937,7 @@
    "max6": 8.4,
    "peakAt": "2027-01-01T16:00",
    "peakMm": 1.8,
-   "probMax24": 50,
+   "probMax24": 63,
    "gustMax24": 41,
    "hourly": [
     [
@@ -1241,7 +1241,7 @@
    "max6": 5.1,
    "peakAt": "2027-01-01T20:00",
    "peakMm": 1.9,
-   "probMax24": 30,
+   "probMax24": 38,
    "gustMax24": 24,
    "hourly": [
     [
@@ -1545,7 +1545,7 @@
    "max6": 5.7,
    "peakAt": "2027-01-01T20:00",
    "peakMm": 2.0,
-   "probMax24": 28,
+   "probMax24": 50,
    "gustMax24": 20,
    "hourly": [
     [
@@ -1849,7 +1849,7 @@
    "max6": 1.7,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 0.9,
-   "probMax24": 25,
+   "probMax24": 23,
    "gustMax24": 28,
    "hourly": [
     [
@@ -2153,7 +2153,7 @@
    "max6": 2.0,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 1.2,
-   "probMax24": 25,
+   "probMax24": 23,
    "gustMax24": 23,
    "hourly": [
     [
@@ -2472,14 +2472,14 @@
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
   "asof": "2026-12-31 13:21",
-  "ageHours": 0.03,
+  "ageHours": 0.45,
   "hazard": [],
   "id": null,
   "stale": true,
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2026-12-31 13:23",
+  "refreshed": "2026-12-31 13:48",
   "reader": {
    "state": "NO READING",
    "reason": "list_old",
