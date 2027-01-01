@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01 16:19",
+ "asof": "2027-01-01 16:44",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2472,11 +2472,11 @@
    "2821"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 01 Jan 16:15, list 0.05 h old.",
+  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 01 Jan 16:38, list 0.15 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2027-01-01 16:15",
-  "ageHours": 0.08,
+  "asof": "2027-01-01 16:38",
+  "ageHours": 0.1,
   "hazard": [
    "dust",
    "rain",
@@ -2488,25 +2488,25 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2027-01-01 16:19",
+  "refreshed": "2027-01-01 16:44",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
    "highest": "orange",
-   "count": 3,
+   "count": 4,
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 0.05,
+   "listAgeH": 0.15,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2027-01-01T12:15:03Z",
+    "lastOk": "2027-01-01T12:38:09Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2027-01-01 16:15; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2027-01-01 16:38; it reads the list and the ticker every 30 minutes"
  }
 }
