@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01 19:08",
+ "asof": "2027-01-01 19:39",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -25,7 +25,7 @@
    "max6": 4.1,
    "peakAt": "2027-01-01T22:00",
    "peakMm": 0.9,
-   "probMax24": 85,
+   "probMax24": 80,
    "gustMax24": 42,
    "hourly": [
     [
@@ -633,7 +633,7 @@
    "max6": 4.1,
    "peakAt": "2027-01-01T22:00",
    "peakMm": 0.9,
-   "probMax24": 95,
+   "probMax24": 90,
    "gustMax24": 42,
    "hourly": [
     [
@@ -1241,7 +1241,7 @@
    "max6": 1.0,
    "peakAt": "2027-01-01T23:00",
    "peakMm": 0.3,
-   "probMax24": 88,
+   "probMax24": 78,
    "gustMax24": 47,
    "hourly": [
     [
@@ -1849,7 +1849,7 @@
    "max6": 0.7,
    "peakAt": "2027-01-01T19:00",
    "peakMm": 0.3,
-   "probMax24": 48,
+   "probMax24": 53,
    "gustMax24": 73,
    "hourly": [
     [
@@ -2153,7 +2153,7 @@
    "max6": 1.1,
    "peakAt": "2027-01-01T19:00",
    "peakMm": 0.6,
-   "probMax24": 38,
+   "probMax24": 63,
    "gustMax24": 73,
    "hourly": [
     [
@@ -2472,11 +2472,11 @@
    "2821"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 01 Jan 19:06, list 0.14 h old.",
+  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 01 Jan 19:36, list 0.63 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2027-01-01 19:06",
-  "ageHours": 0.02,
+  "asof": "2027-01-01 19:36",
+  "ageHours": 0.05,
   "hazard": [
    "dust",
    "rain",
@@ -2488,7 +2488,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2027-01-01 19:08",
+  "refreshed": "2027-01-01 19:39",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2497,16 +2497,16 @@
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 0.14,
+   "listAgeH": 0.63,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2027-01-01T15:06:56Z",
+    "lastOk": "2027-01-01T15:36:41Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2027-01-01 19:06; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2027-01-01 19:36; it reads the list and the ticker every 30 minutes"
  }
 }
