@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01 07:21",
+ "asof": "2027-01-01 07:54",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -25,7 +25,7 @@
    "max6": 6.3,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 1.3,
-   "probMax24": 98,
+   "probMax24": 93,
    "gustMax24": 46,
    "hourly": [
     [
@@ -329,7 +329,7 @@
    "max6": 12.7,
    "peakAt": "2027-01-01T21:00",
    "peakMm": 2.7,
-   "probMax24": 98,
+   "probMax24": 95,
    "gustMax24": 48,
    "hourly": [
     [
@@ -633,7 +633,7 @@
    "max6": 6.3,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 1.3,
-   "probMax24": 98,
+   "probMax24": 93,
    "gustMax24": 46,
    "hourly": [
     [
@@ -937,7 +937,7 @@
    "max6": 9.2,
    "peakAt": "2027-01-01T12:00",
    "peakMm": 2.7,
-   "probMax24": 100,
+   "probMax24": 95,
    "gustMax24": 83,
    "hourly": [
     [
@@ -1241,7 +1241,7 @@
    "max6": 4.7,
    "peakAt": "2027-01-01T15:00",
    "peakMm": 1.4,
-   "probMax24": 95,
+   "probMax24": 93,
    "gustMax24": 51,
    "hourly": [
     [
@@ -1545,7 +1545,7 @@
    "max6": 3.7,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 1.1,
-   "probMax24": 93,
+   "probMax24": 90,
    "gustMax24": 58,
    "hourly": [
     [
@@ -1849,7 +1849,7 @@
    "max6": 6.2,
    "peakAt": "2027-01-01T15:00",
    "peakMm": 2.3,
-   "probMax24": 83,
+   "probMax24": 88,
    "gustMax24": 53,
    "hourly": [
     [
@@ -2472,14 +2472,14 @@
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
   "asof": "2027-01-01 07:19",
-  "ageHours": 0.02,
+  "ageHours": 0.59,
   "hazard": [],
   "id": null,
   "stale": true,
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2027-01-01 07:21",
+  "refreshed": "2027-01-01 07:54",
   "reader": {
    "state": "NO READING",
    "reason": "list_old",
