@@ -1,10 +1,10 @@
 {
- "written": "2027-01-01 07:23",
+ "written": "2027-01-01 09:04",
  "tz": "Asia/Dubai",
  "stage": "Pre deployment",
  "stageWhy": "The weather alone under the plan triggers: rain in 24 h at the worst point (ensemble median, the heaviest 24 hours that begin within the next 24 hours)",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2027-01-01 07:21",
+ "feedAsof": "2027-01-01 09:02",
  "modelLevel": "watch",
  "worstMax6": 12.7,
  "thresholds": {
@@ -12,17 +12,21 @@
   "high": 25.0
  },
  "ncm": {
-  "level": "unknown",
-  "text": "NCM live reader: NO READING (list_old), read 01 Jan 07:19. The state of the NCM warnings is not known.",
-  "asof": "2027-01-01 07:19",
+  "level": "yellow",
+  "text": "NCM warning 2821, yellow, dust, rain, wind, from 2027-01-01 09:00 to 2027-01-02 00:00, RAK touched. Read by the NCM live reader.",
+  "asof": "2027-01-01 09:01",
   "levels": {
-   "rain": "unknown",
-   "fog": "unknown",
-   "dust": "unknown"
+   "rain": "yellow",
+   "fog": "none",
+   "dust": "yellow"
   },
-  "hazard": [],
+  "hazard": [
+   "dust",
+   "rain",
+   "wind"
+  ],
   "by": "live reader",
-  "auto": true
+  "auto": false
  },
  "points": [
   {
@@ -34,7 +38,7 @@
   },
   {
    "name": "Al Rams (1B)",
-   "next24": 22.0,
+   "next24": 22.1,
    "next72": 22.1,
    "max6": 12.7,
    "error": false
@@ -48,7 +52,7 @@
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": 19.7,
+   "next24": 20.0,
    "next72": 20.0,
    "max6": 9.2,
    "error": false
@@ -83,7 +87,7 @@
   }
  ],
  "pumps": {
-  "captured": "2027-01-01 07:22",
+  "captured": "2027-01-01 09:03",
   "total": 83,
   "standby": 68,
   "working": 0,
@@ -101,7 +105,7 @@
    "level": "high",
    "label": "Model forecast (Proposed), with the NCM colour (official) and the station reports (Reported)",
    "model": "watch",
-   "ncm": "unknown",
+   "ncm": "yellow",
    "stationRainNow": false,
    "proposedVote": {
     "level": "high",
@@ -114,7 +118,7 @@
    "label": "Model forecast (Proposed ladder), with the station reports (Reported) and the NCM colour (official)",
    "forecast": "none",
    "observed": "none",
-   "ncm": "unknown"
+   "ncm": "none"
   },
   "dust": {
    "level": "reported only",
@@ -127,20 +131,20 @@
   "ageHours": 0.1,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": null,
-  "stale": true
+  "warningsAgeHours": 0.0,
+  "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2027-01-01 07:22",
-  "lastGoodAsof": "2027-01-01 07:22",
+  "lastRun": "2027-01-01 09:03",
+  "lastGoodAsof": "2027-01-01 09:03",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
-  "alertCount": 8,
+  "alertCount": 7,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 165.7
+  "ncmWarningsReadingAgeHours": 0.0
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
