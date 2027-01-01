@@ -1,20 +1,20 @@
 {
- "written": "2027-01-02 00:13",
+ "written": "2027-01-02 01:55",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2027-01-02 00:11",
+ "feedAsof": "2027-01-02 01:39",
  "modelLevel": "none",
- "worstMax6": 2.9,
+ "worstMax6": 2.4,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "none",
-  "text": "NCM warning 2844, orange, sea, wind, from 2027-01-02 00:20 to 2027-01-02 19:00, RAK not touched. Read by the NCM live reader.",
-  "asof": "2027-01-02 00:10",
+  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 02 Jan 01:36, list 1.44 h old.",
+  "asof": "2027-01-02 01:36",
   "levels": {
    "rain": "none",
    "fog": "none",
@@ -25,49 +25,49 @@
    "wind"
   ],
   "by": "live reader",
-  "auto": false
+  "auto": true
  },
  "points": [
   {
    "name": "RAK city (MRF, Sectors 3 and 4)",
-   "next24": 0.9,
-   "next72": 0.9,
-   "max6": 0.9,
-   "error": false
-  },
-  {
-   "name": "Al Rams (1B)",
-   "next24": 3.0,
-   "next72": 3.0,
-   "max6": 2.9,
-   "error": false
-  },
-  {
-   "name": "Al Burairat, Wadi Al Beeh front (2B)",
-   "next24": 0.9,
-   "next72": 0.9,
-   "max6": 0.9,
-   "error": false
-  },
-  {
-   "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": 2.9,
-   "next72": 2.9,
-   "max6": 2.4,
-   "error": false
-  },
-  {
-   "name": "Khatt, Wadi Naqab front (5A)",
    "next24": 0.5,
    "next72": 0.5,
    "max6": 0.5,
    "error": false
   },
   {
+   "name": "Al Rams (1B)",
+   "next24": 1.8,
+   "next72": 1.8,
+   "max6": 1.8,
+   "error": false
+  },
+  {
+   "name": "Al Burairat, Wadi Al Beeh front (2B)",
+   "next24": 0.5,
+   "next72": 0.5,
+   "max6": 0.5,
+   "error": false
+  },
+  {
+   "name": "Jebel Jais road, Wadi Shehah (1C)",
+   "next24": 2.5,
+   "next72": 2.5,
+   "max6": 2.4,
+   "error": false
+  },
+  {
+   "name": "Khatt, Wadi Naqab front (5A)",
+   "next24": 0.4,
+   "next72": 0.4,
+   "max6": 0.4,
+   "error": false
+  },
+  {
    "name": "Al Jazeera Al Hamra (6A)",
-   "next24": 0.2,
-   "next72": 0.2,
-   "max6": 0.2,
+   "next24": 0.0,
+   "next72": 0.0,
+   "max6": 0.0,
    "error": false
   },
   {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2027-01-02 00:12",
+  "captured": "2027-01-02 01:54",
   "total": 83,
   "standby": 68,
   "working": 0,
@@ -127,23 +127,23 @@
  },
  "readingQuality": "full",
  "ncmDetail": {
-  "ageHours": 0.1,
+  "ageHours": 0.3,
   "by": "live reader",
   "kind": "warning",
-  "warningsAgeHours": 0.0,
+  "warningsAgeHours": null,
   "stale": false
  },
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2027-01-02 00:12",
-  "lastGoodAsof": "2027-01-02 00:12",
+  "lastRun": "2027-01-02 01:54",
+  "lastGoodAsof": "2027-01-02 01:54",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 0.0
+  "ncmWarningsReadingAgeHours": 1.7
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
