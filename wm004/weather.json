@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01 11:50",
+ "asof": "2027-01-01 12:25",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -7,8 +7,8 @@
   "watch": 10.0,
   "high": 25.0
  },
- "modelLevel": "high",
- "worstMax6": 25.3,
+ "modelLevel": "watch",
+ "worstMax6": 21.6,
  "pointsRead": 8,
  "pointsTotal": 8,
  "unreadPoints": [],
@@ -18,20 +18,16 @@
    "name": "RAK city (MRF, Sectors 3 and 4)",
    "lat": 25.7549,
    "lon": 55.9705,
-   "next6": 11.9,
-   "next24": 17.3,
-   "next72": 17.3,
+   "next6": 10.4,
+   "next24": 15.8,
+   "next72": 15.8,
    "hoursInWindow": 72,
-   "max6": 11.9,
+   "max6": 10.4,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 4.7,
    "probMax24": 93,
    "gustMax24": 38,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     1.5
-    ],
     [
      "2027-01-01T12:00",
      2.4
@@ -315,6 +311,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   },
@@ -322,20 +322,16 @@
    "name": "Al Rams (1B)",
    "lat": 25.8713,
    "lon": 56.0218,
-   "next6": 15.0,
-   "next24": 26.5,
-   "next72": 26.5,
+   "next6": 13.1,
+   "next24": 24.5,
+   "next72": 24.5,
    "hoursInWindow": 72,
-   "max6": 15.0,
+   "max6": 13.1,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 6.2,
    "probMax24": 95,
    "gustMax24": 50,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     2.0
-    ],
     [
      "2027-01-01T12:00",
      3.6
@@ -619,6 +615,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   },
@@ -626,20 +626,16 @@
    "name": "Al Burairat, Wadi Al Beeh front (2B)",
    "lat": 25.7708,
    "lon": 56.0397,
-   "next6": 11.9,
-   "next24": 17.3,
-   "next72": 17.3,
+   "next6": 10.4,
+   "next24": 15.8,
+   "next72": 15.8,
    "hoursInWindow": 72,
-   "max6": 11.9,
+   "max6": 10.4,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 4.7,
    "probMax24": 93,
    "gustMax24": 38,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     1.5
-    ],
     [
      "2027-01-01T12:00",
      2.4
@@ -923,6 +919,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   },
@@ -930,20 +930,16 @@
    "name": "Jebel Jais road, Wadi Shehah (1C)",
    "lat": 25.9357,
    "lon": 56.1176,
-   "next6": 25.3,
-   "next24": 32.3,
-   "next72": 32.3,
+   "next6": 21.6,
+   "next24": 28.6,
+   "next72": 28.6,
    "hoursInWindow": 72,
-   "max6": 25.3,
+   "max6": 21.6,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 9.4,
    "probMax24": 95,
    "gustMax24": 70,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     3.7
-    ],
     [
      "2027-01-01T12:00",
      6.7
@@ -1227,6 +1223,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   },
@@ -1234,20 +1234,16 @@
    "name": "Khatt, Wadi Naqab front (5A)",
    "lat": 25.6433,
    "lon": 56.0105,
-   "next6": 8.0,
-   "next24": 9.7,
-   "next72": 9.7,
+   "next6": 7.2,
+   "next24": 8.9,
+   "next72": 8.9,
    "hoursInWindow": 72,
-   "max6": 8.0,
+   "max6": 7.2,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 2.6,
    "probMax24": 93,
-   "gustMax24": 40,
+   "gustMax24": 42,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     0.8
-    ],
     [
      "2027-01-01T12:00",
      1.7
@@ -1531,6 +1527,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   },
@@ -1538,20 +1538,16 @@
    "name": "Al Jazeera Al Hamra (6A)",
    "lat": 25.6952,
    "lon": 55.7945,
-   "next6": 6.9,
-   "next24": 9.4,
-   "next72": 9.4,
+   "next6": 5.8,
+   "next24": 8.3,
+   "next72": 8.3,
    "hoursInWindow": 72,
-   "max6": 6.9,
+   "max6": 5.8,
    "peakAt": "2027-01-01T13:00",
    "peakMm": 3.0,
    "probMax24": 90,
    "gustMax24": 49,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     1.1
-    ],
     [
      "2027-01-01T12:00",
      1.3
@@ -1835,6 +1831,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   },
@@ -1842,7 +1842,7 @@
    "name": "Showkah and Kadrah (8A)",
    "lat": 25.0925,
    "lon": 56.1193,
-   "next6": 5.4,
+   "next6": 5.7,
    "next24": 5.8,
    "next72": 5.8,
    "hoursInWindow": 72,
@@ -1850,12 +1850,8 @@
    "peakAt": "2027-01-01T15:00",
    "peakMm": 2.3,
    "probMax24": 88,
-   "gustMax24": 66,
+   "gustMax24": 69,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     0.0
-    ],
     [
      "2027-01-01T12:00",
      0.0
@@ -2139,6 +2135,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   },
@@ -2146,7 +2146,7 @@
    "name": "Al Munai (9A)",
    "lat": 24.9231,
    "lon": 56.1496,
-   "next6": 3.9,
+   "next6": 4.4,
    "next24": 4.6,
    "next72": 4.6,
    "hoursInWindow": 72,
@@ -2154,12 +2154,8 @@
    "peakAt": "2027-01-01T15:00",
    "peakMm": 2.0,
    "probMax24": 75,
-   "gustMax24": 66,
+   "gustMax24": 70,
    "hourly": [
-    [
-     "2027-01-01T11:00",
-     0.0
-    ],
     [
      "2027-01-01T12:00",
      0.0
@@ -2443,6 +2439,10 @@
     [
      "2027-01-04T10:00",
      0.0
+    ],
+    [
+     "2027-01-04T11:00",
+     0.0
     ]
    ]
   }
@@ -2471,11 +2471,11 @@
    "2821"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest yellow, dust, rain, sea, wind, RAK touched, read 01 Jan 11:48, list 3.5 h old.",
+  "text": "NCM live reader: WARNING, highest yellow, dust, rain, sea, wind, RAK touched, read 01 Jan 12:23, list 4.08 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2027-01-01 11:48",
-  "ageHours": 0.02,
+  "asof": "2027-01-01 12:23",
+  "ageHours": 0.03,
   "hazard": [
    "dust",
    "rain",
@@ -2487,7 +2487,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2027-01-01 11:50",
+  "refreshed": "2027-01-01 12:25",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2496,16 +2496,16 @@
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 3.5,
+   "listAgeH": 4.08,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2027-01-01T07:48:55Z",
+    "lastOk": "2027-01-01T08:23:35Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2027-01-01 11:48; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2027-01-01 12:23; it reads the list and the ticker every 30 minutes"
  }
 }
