@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01 22:15",
+ "asof": "2027-01-01 22:39",
  "tz": "Asia/Dubai",
  "source": "Open-Meteo best match model (ECMWF and others), model forecast, not an official warning",
  "writer": "GitHub Actions, every 30 minutes",
@@ -2448,35 +2448,34 @@
   }
  ],
  "ncm": {
-  "level": "orange",
+  "level": "yellow",
   "levels": {
-   "rain": "orange",
+   "rain": "yellow",
    "fog": "none",
    "dust": "yellow"
   },
-  "levelAtReading": "orange",
+  "levelAtReading": "yellow",
   "levelsAtReading": {
-   "rain": "orange",
+   "rain": "yellow",
    "fog": "none",
    "dust": "yellow"
   },
-  "levelInForce": "orange",
+  "levelInForce": "yellow",
   "levelsInForce": {
-   "rain": "orange",
+   "rain": "yellow",
    "fog": "none",
    "dust": "yellow"
   },
   "inForce": [
-   "2822",
    "2819",
    "2821"
   ],
   "upcoming": [],
-  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 01 Jan 22:11, list 2.19 h old.",
+  "text": "NCM live reader: WARNING, highest orange, dust, rain, sea, wind, RAK touched, read 01 Jan 22:29, list 0.25 h old.",
   "source": "https://www.ncm.gov.ae/maps-warnings?lang=en",
   "via": "NCM live reader on GitHub Actions, wm004/ncm_state.json",
-  "asof": "2027-01-01 22:11",
-  "ageHours": 0.06,
+  "asof": "2027-01-01 22:29",
+  "ageHours": 0.18,
   "hazard": [
    "dust",
    "rain",
@@ -2488,7 +2487,7 @@
   "by": "live reader",
   "auto": true,
   "kind": "warning",
-  "refreshed": "2027-01-01 22:15",
+  "refreshed": "2027-01-01 22:39",
   "reader": {
    "state": "WARNING",
    "reason": "list_items",
@@ -2497,16 +2496,16 @@
    "rak": "touched",
    "named": false,
    "city": true,
-   "listAgeH": 2.19,
+   "listAgeH": 0.25,
    "limitH": 72,
    "tickerRead": true,
    "health": {
-    "lastOk": "2027-01-01T18:11:57Z",
+    "lastOk": "2027-01-01T18:29:16Z",
     "consecutiveFailures": 0,
     "failingSince": null
    },
    "status": "Reported"
   },
-  "note": "the colours are those of the NCM live reader at 2027-01-01 22:11; it reads the list and the ticker every 30 minutes"
+  "note": "the colours are those of the NCM live reader at 2027-01-01 22:29; it reads the list and the ticker every 30 minutes"
  }
 }
