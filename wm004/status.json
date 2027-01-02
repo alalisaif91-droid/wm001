@@ -1,20 +1,20 @@
 {
- "written": "2027-01-02 03:36",
+ "written": "2027-01-02 05:17",
  "tz": "Asia/Dubai",
  "stage": "Routine readiness",
  "stageWhy": "The weather alone under the plan triggers: no input calls a stage",
  "stageNote": "The stage the record supports; the rain committee sets it",
- "feedAsof": "2027-01-02 03:33",
+ "feedAsof": "2027-01-02 05:13",
  "modelLevel": "none",
- "worstMax6": 2.1,
+ "worstMax6": 0.6,
  "thresholds": {
   "watch": 10.0,
   "high": 25.0
  },
  "ncm": {
   "level": "none",
-  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 02 Jan 03:33, list 3.37 h old.",
-  "asof": "2027-01-02 03:33",
+  "text": "NCM live reader: WARNING, highest orange, sea, wind, RAK touched, read 02 Jan 05:10, list 5.0 h old.",
+  "asof": "2027-01-02 05:10",
   "levels": {
    "rain": "none",
    "fog": "none",
@@ -51,16 +51,16 @@
   },
   {
    "name": "Jebel Jais road, Wadi Shehah (1C)",
-   "next24": 2.1,
-   "next72": 2.1,
-   "max6": 2.1,
+   "next24": 0.6,
+   "next72": 0.6,
+   "max6": 0.6,
    "error": false
   },
   {
    "name": "Khatt, Wadi Naqab front (5A)",
-   "next24": 0.1,
-   "next72": 0.1,
-   "max6": 0.1,
+   "next24": 0.0,
+   "next72": 0.0,
+   "max6": 0.0,
    "error": false
   },
   {
@@ -86,7 +86,7 @@
   }
  ],
  "pumps": {
-  "captured": "2027-01-02 03:35",
+  "captured": "2027-01-02 05:16",
   "total": 83,
   "standby": 68,
   "working": 0,
@@ -136,14 +136,14 @@
  "highAlerts": [],
  "engine": {
   "ok": true,
-  "lastRun": "2027-01-02 03:35",
-  "lastGoodAsof": "2027-01-02 03:35",
+  "lastRun": "2027-01-02 05:16",
+  "lastGoodAsof": "2027-01-02 05:16",
   "readingQuality": "full",
   "pointsRead": 8,
   "pointsTotal": 8,
   "alertCount": 5,
   "modelFailuresInARow": 0,
-  "ncmWarningsReadingAgeHours": 3.4
+  "ncmWarningsReadingAgeHours": 5.1
  },
  "writer": "GitHub standby: the plan registers are read on the laptop only"
 }
